@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "title": "LocalBoost — Get found on Google Maps and in AI search",
+    "description": "We help cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "whatsappLabel": "Chat on WhatsApp",
+    "whatsappMessage": "Hi! I'd like a free check of my Google profile."
+  },
+  "nav": {
+    "services": "Services",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Free check",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "home": "LocalBoost home"
+  },
+  "hero": {
+    "badge": "For cafés, restaurants, salons, clinics and shops in Cyprus",
+    "title": "Get found on Google Maps <accent>and in AI search.</accent>",
+    "subtitle": "Locals and tourists search “best coffee near me” or ask ChatGPT where to go. We make sure your business is the answer — with a complete Google profile, genuine reviews and AI visibility.",
+    "ctaPrimary": "Free visibility check",
+    "ctaWhatsapp": "Chat on WhatsApp",
+    "micro": "Free · takes 30 seconds · no sign-up needed",
+    "exampleLabel": "Example listing",
+    "phone": {
+      "search": "best coffee near me",
+      "name": "Kafé Thalassa",
+      "category": "Café · Limassol seafront",
+      "status": "Open",
+      "closes": "Closes 22:00",
+      "reviews": "(312)",
+      "directions": "Directions",
+      "call": "Call",
+      "website": "Website"
+    },
+    "ai": {
+      "label": "AI answer",
+      "text": "For coffee with a sea view in Limassol, locals often recommend Kafé Thalassa — rated 4.8 with over 300 reviews.",
+      "note": "Illustrative"
+    }
+  },
+  "problem": {
+    "title": "A tourist in Limassol searches “best coffee near me”. Who shows up first — you, or the place next door?",
+    "body": "Most people decide where to go in seconds, based on what Google and AI assistants show them. If your profile is incomplete or out of date, they walk past without ever knowing you exist.",
+    "points": {
+      "hours": "No opening hours, or a wrong phone number",
+      "photos": "Old, blurry or missing photos",
+      "reviews": "Reviews nobody has replied to",
+      "ai": "Never recommended by ChatGPT or Google AI"
+    }
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Three things that bring customers through your door",
+    "items": {
+      "maps": {
+        "title": "Google Maps profile",
+        "body": "Complete, correct and active: hours, services and prices, photos, weekly updates, Q&A and a booking button."
+      },
+      "reviews": {
+        "title": "Genuine reviews",
+        "body": "A simple system to ask every customer for a review, and a thoughtful reply to every review. Never fake, never bought."
+      },
+      "ai": {
+        "title": "AI search visibility",
+        "body": "Make sure ChatGPT, Claude, Gemini and Google AI answers know who you are and recommend you."
+      }
+    },
+    "soon": "Coming soon: websites, social media and chatbots."
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Simple, from day one",
+    "steps": {
+      "check": {
+        "title": "Free check",
+        "body": "Enter your business name. In 30 seconds you see your score and how you compare with competitors nearby."
+      },
+      "plan": {
+        "title": "A clear plan",
+        "body": "We explain exactly what to fix, in plain words and in your language. No jargon, no pressure."
+      },
+      "customers": {
+        "title": "More customers",
+        "body": "We do the work every month, and you see the results in a short monthly report."
+      }
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Before and after",
+    "title": "What a few weeks of care looks like",
+    "label": "Illustrative example — not a real client.",
+    "scoreLabel": "Visibility score",
+    "before": {
+      "title": "Before",
+      "items": [
+        "No opening hours",
+        "3 old photos",
+        "12 reviews, none answered",
+        "Not mentioned by AI assistants"
+      ]
+    },
+    "after": {
+      "title": "After",
+      "items": [
+        "Correct hours, phone and booking link",
+        "25 fresh photos",
+        "Steady new reviews, every one answered",
+        "Recommended in AI answers"
+      ]
+    }
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Clear prices, no surprises",
+    "popular": "Most popular",
+    "once": "one-time",
+    "perMonth": "/month",
+    "placeholder": "€[PRICE]",
+    "cta": "Get started",
+    "footnote": "No long contracts. Cancel any time.",
+    "plans": {
+      "start": {
+        "name": "Start",
+        "description": "Fix the basics, once.",
+        "features": [
+          "Full profile audit",
+          "Hours, contacts and categories fixed",
+          "Description in 3 languages",
+          "Review link + QR code for the counter"
+        ]
+      },
+      "grow": {
+        "name": "Grow",
+        "description": "We look after your profile every month.",
+        "features": [
+          "Everything in Start",
+          "A reply to every review",
+          "Weekly posts and photo updates",
+          "Monthly report"
+        ]
+      },
+      "lead": {
+        "name": "Lead",
+        "description": "Stay ahead of the competition.",
+        "features": [
+          "Everything in Grow",
+          "AI search visibility work",
+          "Competitor tracking",
+          "Monthly call"
+        ]
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Hi, I'm [Your name]",
+    "bio": "[Short bio placeholder: who you are, why you started LocalBoost, and your connection to Cyprus.]",
+    "languages": "You talk to one person, not a call centre — in English, Greek or Russian.",
+    "photoAlt": "Owner photo placeholder"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions owners ask us",
+    "items": [
+      {
+        "q": "How quickly will I see results?",
+        "a": "Profile fixes go live within days. More reviews and better positions on Maps usually build over the first 1–3 months. We show you the progress in your monthly report."
+      },
+      {
+        "q": "Do I have to give you my password?",
+        "a": "No. You add us as a manager on your Google Business Profile. You stay the owner and can remove us at any time."
+      },
+      {
+        "q": "Do you write fake reviews?",
+        "a": "Never. We help you ask all your real customers for a review and reply to every one. Fake or bought reviews break Google's rules and can get your profile suspended."
+      },
+      {
+        "q": "Is there a long contract?",
+        "a": "No. Monthly plans can be cancelled any time."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "How visible is your business?",
+    "subtitle": "Find out in 30 seconds.",
+    "businessLabel": "Business name",
+    "businessPlaceholder": "e.g. Kafé Thalassa",
+    "cityLabel": "City",
+    "cityPlaceholder": "e.g. Limassol",
+    "submit": "Check now",
+    "or": "or",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Helping local businesses in Cyprus get found on Google Maps and in AI search.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "audit": {
+    "title": "Free visibility check",
+    "comingSoon": "The audit tool is being built. Soon you'll see your score here for:",
+    "back": "Back to home"
+  }
+}

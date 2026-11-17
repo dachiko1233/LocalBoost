@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Design tokens (brief §6.1). Phase 2 builds the full design system on these. */
+/* Design tokens (brief §6.1), "B — warm Mediterranean". */
 @theme {
   --color-sand: #f7f1e8;
   --color-sand-2: #efe5d5;
@@ -18,9 +18,64 @@
   --color-terracotta-light: #f2b79c;
   --color-whatsapp: #1e8a4c;
   --color-star: #e3a008;
+
+  --radius-card: 24px;
+  --radius-card-sm: 18px;
 }
 
-body {
-  background-color: var(--color-sand);
-  color: var(--color-body);
+@theme inline {
+  --font-sans: var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1248px; /* 1200px content + 2 × 24px padding */
+  padding-inline: 24px;
+}
+
+@utility h1 {
+  font-size: clamp(40px, 5.4vw, 68px);
+  line-height: 1.04;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+@utility h2 {
+  font-size: clamp(30px, 3.6vw, 44px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-body);
+    line-height: 1.55;
+  }
+  h1,
+  h2,
+  h3 {
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-sea);
+    outline-offset: 2px;
+  }
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
 }
