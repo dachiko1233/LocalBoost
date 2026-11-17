@@ -1,0 +1,6 @@
+tmp
+bin
+coverage.out
+Dockerfile
+.dockerignore
+.air.toml

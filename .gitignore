@@ -1,0 +1,21 @@
+# env
+.env
+.env.*
+!.env.example
+
+# frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo
+frontend/coverage/
+
+# backend
+backend/tmp/
+backend/bin/
+backend/coverage.out
+
+# misc
+.DS_Store
+*.log

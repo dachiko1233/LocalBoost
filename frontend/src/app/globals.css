@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Design tokens (brief §6.1). Phase 2 builds the full design system on these. */
+@theme {
+  --color-sand: #f7f1e8;
+  --color-sand-2: #efe5d5;
+  --color-surface: #fffdf9;
+  --color-line: #e6dccb;
+  --color-line-strong: #d9ccb6;
+  --color-ink: #1e2a33;
+  --color-ink-deep: #141d23;
+  --color-body: #4a5560;
+  --color-muted: #5b6670;
+  --color-sea: #1d5c7a;
+  --color-sea-tint: #e3eef2;
+  --color-terracotta: #b04a24;
+  --color-terracotta-tint: #f6e2d8;
+  --color-terracotta-light: #f2b79c;
+  --color-whatsapp: #1e8a4c;
+  --color-star: #e3a008;
+}
+
+body {
+  background-color: var(--color-sand);
+  color: var(--color-body);
+}
