@@ -1,5 +1,5 @@
 // Package config loads environment variables once into a typed, validated struct.
-// Phase 0 covers only what the scaffold needs; Phase 1 adds Google, email, admin and rate-limit settings.
+// Email and admin settings are added with those features.
 package config
 
 import (
@@ -16,6 +16,10 @@ type Config struct {
 	Port        string
 	DatabaseURL string
 	FrontendURL string
+
+	GooglePlacesAPIKey    string
+	IPHashSalt            string
+	RateLimitAuditPerHour int
 }
 
 func (c Config) IsProduction() bool { return c.AppEnv == "production" }
@@ -27,7 +31,15 @@ func Load() (Config, error) {
 		Port:        getenv("PORT", "8080"),
 		DatabaseURL: os.Getenv("DATABASE_URL"),
 		FrontendURL: getenv("FRONTEND_URL", "http://localhost:3000"),
+
+		GooglePlacesAPIKey: os.Getenv("GOOGLE_PLACES_API_KEY"),
+		IPHashSalt:         os.Getenv("IP_HASH_SALT"),
 	}
+	limit, err := strconv.Atoi(getenv("RATE_LIMIT_AUDIT_PER_HOUR", "10"))
+	if err != nil || limit < 1 {
+		return cfg, fmt.Errorf("invalid config: RATE_LIMIT_AUDIT_PER_HOUR must be a positive integer")
+	}
+	cfg.RateLimitAuditPerHour = limit
 	return cfg, cfg.validate()
 }
 
@@ -46,6 +58,14 @@ func (c Config) validate() error {
 	}
 	if u, err := url.Parse(c.FrontendURL); err != nil || u.Scheme == "" || u.Host == "" {
 		errs = append(errs, fmt.Errorf("FRONTEND_URL must be an absolute URL, got %q", c.FrontendURL))
+	}
+	if c.IsProduction() {
+		if c.GooglePlacesAPIKey == "" {
+			errs = append(errs, errors.New("GOOGLE_PLACES_API_KEY is required in production"))
+		}
+		if len(c.IPHashSalt) < 16 {
+			errs = append(errs, errors.New("IP_HASH_SALT must be at least 16 characters in production"))
+		}
 	}
 	if err := errors.Join(errs...); err != nil {
 		return fmt.Errorf("invalid config: %w", err)

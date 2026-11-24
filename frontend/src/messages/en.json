@@ -10,38 +10,47 @@
   },
   "nav": {
     "services": "Services",
-    "how": "How it works",
+    "how": "How we work",
     "pricing": "Pricing",
     "faq": "FAQ",
-    "cta": "Free check",
+    "cta": "Get in touch",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Language",
-    "home": "LocalBoost home"
+    "home": "LocalBoost home",
+    "about": "About"
   },
   "hero": {
     "badge": "For cafés, restaurants, salons, clinics and shops in Cyprus",
-    "title": "Get found on Google Maps <accent>and in AI search.</accent>",
-    "subtitle": "Locals and tourists search “best coffee near me” or ask ChatGPT where to go. We make sure your business is the answer — with a complete Google profile, genuine reviews and AI visibility.",
-    "ctaPrimary": "Free visibility check",
-    "ctaWhatsapp": "Chat on WhatsApp",
-    "micro": "Free · takes 30 seconds · no sign-up needed",
-    "exampleLabel": "Example listing",
-    "phone": {
-      "search": "best coffee near me",
-      "name": "Kafé Thalassa",
-      "category": "Café · Limassol seafront",
-      "status": "Open",
-      "closes": "Closes 22:00",
-      "reviews": "(312)",
-      "directions": "Directions",
-      "call": "Call",
-      "website": "Website"
-    },
-    "ai": {
-      "label": "AI answer",
-      "text": "For coffee with a sea view in Limassol, locals often recommend Kafé Thalassa — rated 4.8 with over 300 reviews.",
-      "note": "Illustrative"
+    "title": "Your Google profile, <accent>looked after for you.</accent>",
+    "subtitle": "We set up your Google Maps listing, answer your reviews and keep everything fresh every month, so locals and tourists find you first. You run your business. We do the rest.",
+    "ctaPrimary": "Message us on WhatsApp",
+    "micro": "We reply the same day, in English, Greek or Russian.",
+    "marquee": [
+      "Cafés",
+      "Limassol",
+      "Restaurants",
+      "Paphos",
+      "Salons",
+      "Larnaca",
+      "Clinics",
+      "Nicosia",
+      "Shops",
+      "Ayia Napa"
+    ],
+    "ctaSecondary": "Free online check",
+    "note": {
+      "label": "This month at",
+      "business": "Kafé Thalassa, Limassol",
+      "items": [
+        "Fixed opening hours and phone number",
+        "Uploaded 14 new photos",
+        "Replied to 9 new reviews",
+        "Posted 4 weekly updates",
+        "Sent the monthly report"
+      ],
+      "sign": "— LocalBoost",
+      "disclaimer": "Example"
     }
   },
   "problem": {
@@ -56,38 +65,62 @@
   },
   "services": {
     "eyebrow": "What we do",
-    "title": "Three things that bring customers through your door",
+    "title": "We do the work. You serve your customers.",
+    "soon": "Also coming soon: websites, social media and chatbots.",
+    "intro": "No software to learn and no logins to manage. We look after three things that bring people through your door.",
+    "weDo": "We take care of",
+    "yourPart": "Your part:",
     "items": {
       "maps": {
-        "title": "Google Maps profile",
-        "body": "Complete, correct and active: hours, services and prices, photos, weekly updates, Q&A and a booking button."
+        "title": "Your Google Maps profile",
+        "body": "So it is complete, correct and active, and Google shows it to more people.",
+        "tasks": [
+          "Hours, phone, services and prices",
+          "Fresh photos and weekly posts",
+          "Questions, booking link and categories"
+        ],
+        "yours": "add us as a manager on your profile. Takes 2 minutes."
       },
       "reviews": {
         "title": "Genuine reviews",
-        "body": "A simple system to ask every customer for a review, and a thoughtful reply to every review. Never fake, never bought."
+        "body": "More real reviews from your real customers, and a kind reply to every one. Never fake, never bought.",
+        "tasks": [
+          "A QR card for your counter",
+          "A short message to send customers",
+          "A reply to every review, in their language"
+        ],
+        "yours": "hand out the card or send the message."
       },
       "ai": {
-        "title": "AI search visibility",
-        "body": "Make sure ChatGPT, Claude, Gemini and Google AI answers know who you are and recommend you."
+        "title": "Showing up in AI answers",
+        "body": "So ChatGPT, Gemini and Google's AI know your business and recommend it.",
+        "tasks": [
+          "Consistent details across the web",
+          "Descriptions in 3 languages",
+          "Checking what AI says about you"
+        ],
+        "yours": "nothing."
       }
-    },
-    "soon": "Coming soon: websites, social media and chatbots."
+    }
   },
   "how": {
-    "eyebrow": "How it works",
-    "title": "Simple, from day one",
+    "eyebrow": "How we work",
+    "title": "Working with us is simple",
     "steps": {
-      "check": {
-        "title": "Free check",
-        "body": "Enter your business name. In 30 seconds you see your score and how you compare with competitors nearby."
+      "talk": {
+        "when": "Day 1",
+        "title": "We talk",
+        "body": "Message us or call. We look at your profile together, or visit you in person, and tell you honestly what would help."
       },
-      "plan": {
-        "title": "A clear plan",
-        "body": "We explain exactly what to fix, in plain words and in your language. No jargon, no pressure."
+      "fix": {
+        "when": "First week",
+        "title": "We fix everything",
+        "body": "We correct and complete your profile, add photos and set up your review card. You don't need to do anything technical."
       },
-      "customers": {
-        "title": "More customers",
-        "body": "We do the work every month, and you see the results in a short monthly report."
+      "care": {
+        "when": "Every month",
+        "title": "We look after it",
+        "body": "We reply to reviews, post updates and send you a short report in plain words. Questions? Just message us."
       }
     }
   },
@@ -95,7 +128,6 @@
     "eyebrow": "Before and after",
     "title": "What a few weeks of care looks like",
     "label": "Illustrative example — not a real client.",
-    "scoreLabel": "Visibility score",
     "before": {
       "title": "Before",
       "items": [
@@ -116,14 +148,12 @@
     }
   },
   "pricing": {
-    "eyebrow": "Pricing",
-    "title": "Clear prices, no surprises",
-    "popular": "Most popular",
+    "eyebrow": "Prices",
+    "title": "Simple prices for honest work",
     "once": "one-time",
     "perMonth": "/month",
     "placeholder": "€[PRICE]",
-    "cta": "Get started",
-    "footnote": "No long contracts. Cancel any time.",
+    "footnote": "No contracts. Pay monthly and stop any time.",
     "plans": {
       "start": {
         "name": "Start",
@@ -155,7 +185,10 @@
           "Monthly call"
         ]
       }
-    }
+    },
+    "intro": "Start with a one-time setup, or let us look after your profile every month. Not sure which fits? Ask us and we'll tell you honestly.",
+    "ask": "Ask about this",
+    "askMessage": "Hi! I'd like to know more about the {plan} service."
   },
   "about": {
     "eyebrow": "About",
@@ -187,15 +220,16 @@
     ]
   },
   "finalCta": {
-    "title": "How visible is your business?",
-    "subtitle": "Find out in 30 seconds.",
+    "title": "Let's talk about your business.",
+    "subtitle": "Send us a message and we'll reply the same day. A first look at your profile is always free.",
     "businessLabel": "Business name",
     "businessPlaceholder": "e.g. Kafé Thalassa",
     "cityLabel": "City",
     "cityPlaceholder": "e.g. Limassol",
     "submit": "Check now",
-    "or": "or",
-    "whatsapp": "Chat on WhatsApp"
+    "whatsapp": "Message us on WhatsApp",
+    "checkTitle": "Prefer to look first?",
+    "checkBody": "Run a free online check of your Google profile. It takes about 30 seconds."
   },
   "footer": {
     "tagline": "Helping local businesses in Cyprus get found on Google Maps and in AI search.",
@@ -206,7 +240,76 @@
   },
   "audit": {
     "title": "Free visibility check",
-    "comingSoon": "The audit tool is being built. Soon you'll see your score here for:",
-    "back": "Back to home"
+    "intro": "Find your business on Google, and in about 30 seconds see how visible it is and how you compare with places nearby.",
+    "back": "Back to home",
+    "searchAgain": "Search",
+    "pickTitle": "Which one is your business?",
+    "pickHint": "Pick your business from the list below.",
+    "pick": "This is mine",
+    "noResults": "We couldn't find a match. Check the spelling or add your town.",
+    "searching": "Searching Google…",
+    "steps": [
+      "Finding your business on Google…",
+      "Checking your profile…",
+      "Comparing with places nearby…"
+    ],
+    "scoreLabel": "Visibility score",
+    "bands": {
+      "low": "Needs attention",
+      "mid": "A good start, with room to grow",
+      "high": "Strong profile"
+    },
+    "summary": "{count, plural, =0 {Nothing to fix. Nice work!} one {# thing to improve} other {# things to improve}}",
+    "openMaps": "View on Google Maps",
+    "checklistTitle": "Your checklist",
+    "status": {
+      "passed": "Done",
+      "partial": "Partly",
+      "failed": "Missing",
+      "unknown": "Could not check"
+    },
+    "checks": {
+      "operational": "Shown as open for business",
+      "phone": "Phone number listed",
+      "website": "Website or booking link",
+      "hours": "Opening hours",
+      "description": "Business description",
+      "photos": "10+ photos",
+      "rating": "Rating of 4.5 or higher",
+      "reviews": "100+ reviews",
+      "competitors": "As many reviews as places nearby"
+    },
+    "unknownHint": "Google didn't share this data, so it doesn't count for or against you.",
+    "recommendations": {
+      "NOT_OPERATIONAL": "Google shows your business as closed. If you're open, fix the status in your Business Profile today.",
+      "NO_PHONE": "Add a phone number so people can call you straight from Maps.",
+      "NO_WEBSITE": "Link a website or booking page. Even a simple one-page site helps.",
+      "NO_HOURS": "Add your opening hours, including holidays. People skip places that might be closed.",
+      "NO_DESCRIPTION": "Google has no summary of your business. Fill in your description, services and attributes so Google and AI assistants can describe you.",
+      "FEW_PHOTOS": "Add at least 10 recent, bright photos: the entrance, inside, your team and your best products.",
+      "LOW_RATING": "Reply to every review and fix what customers mention. Ask happy customers to leave a review too.",
+      "LOW_REVIEW_COUNT": "Ask every customer for a review: a QR code at the counter and a link after each visit.",
+      "BEHIND_COMPETITORS": "Places nearby have more reviews than you. A steady review routine will close the gap."
+    },
+    "competitorsTitle": "You vs places nearby",
+    "competitorsEmpty": "We couldn't find similar places nearby to compare with.",
+    "you": "You",
+    "colName": "Business",
+    "colRating": "Rating",
+    "colReviews": "Reviews",
+    "colScore": "Score",
+    "ctaTitle": "Want us to fix this for you?",
+    "ctaBody": "We handle your Google profile, reviews and AI visibility every month, in English, Greek or Russian.",
+    "ctaPricing": "See prices",
+    "checkAnother": "Check another business",
+    "attribution": "Business data from Google Maps",
+    "errors": {
+      "RATE_LIMITED": "You've run a lot of checks. Please try again in a few minutes.",
+      "NOT_FOUND": "We couldn't find that business on Google any more. Please search again.",
+      "NOT_CONFIGURED": "The check isn't available right now. Please contact us on WhatsApp.",
+      "generic": "Something went wrong. Please try again.",
+      "network": "We couldn't reach our server. Check your connection and try again."
+    },
+    "retry": "Try again"
   }
 }

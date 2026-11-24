@@ -1,30 +1,39 @@
 @import "tailwindcss";
 
-/* Design tokens (brief §6.1), "B — warm Mediterranean". */
+/* Design tokens — "natural Cyprus": olive, carob, stone and paper. */
 @theme {
-  --color-sand: #f7f1e8;
-  --color-sand-2: #efe5d5;
-  --color-surface: #fffdf9;
-  --color-line: #e6dccb;
-  --color-line-strong: #d9ccb6;
-  --color-ink: #1e2a33;
-  --color-ink-deep: #141d23;
-  --color-body: #4a5560;
-  --color-muted: #5b6670;
-  --color-sea: #1d5c7a;
-  --color-sea-tint: #e3eef2;
-  --color-terracotta: #b04a24;
-  --color-terracotta-tint: #f6e2d8;
-  --color-terracotta-light: #f2b79c;
+  --color-paper: #f7f5ef;
+  --color-paper-2: #eeebe2;
+  --color-surface: #fdfcf9;
+  --color-line: #e2ded3;
+  --color-line-strong: #cdc8ba;
+  --color-ink: #1f231d;
+  --color-ink-deep: #171a15;
+  --color-body: #4a4f45;
+  --color-muted: #5f6459;
+  --color-leaf: #3d6337;
+  --color-leaf-dark: #2f4f2a;
+  --color-forest: #243322;
+  --color-leaf-tint: #e7ede0;
+  --color-clay: #9c4a2c;
+  --color-clay-dark: #7f3b22;
+  --color-clay-tint: #f2e4dc;
+  --color-clay-light: #e6b9a4;
+  --color-wheat: #dcc07a;
   --color-whatsapp: #1e8a4c;
-  --color-star: #e3a008;
+  --color-whatsapp-tint: #dcefe3;
+  --color-star: #d39b1c;
 
-  --radius-card: 24px;
-  --radius-card-sm: 18px;
+  --radius-card: 20px;
+  --radius-card-sm: 14px;
+
+  --shadow-soft: 0 1px 2px rgb(31 35 29 / 0.05);
+  --shadow-lift: 0 1px 2px rgb(31 35 29 / 0.05), 0 8px 24px -12px rgb(31 35 29 / 0.15);
 }
 
 @theme inline {
   --font-sans: var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-serif), ui-serif, Georgia, serif;
 }
 
 @utility container-page {
@@ -35,17 +44,41 @@
 }
 
 @utility h1 {
-  font-size: clamp(40px, 5.4vw, 68px);
-  line-height: 1.04;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 6vw, 80px);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
 @utility h2 {
-  font-size: clamp(30px, 3.6vw, 44px);
-  line-height: 1.1;
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.2vw, 54px);
+  line-height: 1.06;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Scroll-linked fade-up. Progressive: only where supported and motion is welcome. */
+@utility reveal {
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @layer base {
@@ -59,23 +92,49 @@
     }
   }
   body {
-    background-color: var(--color-sand);
+    background-color: var(--color-paper);
     color: var(--color-body);
-    line-height: 1.55;
+    line-height: 1.6;
   }
   h1,
   h2,
   h3 {
     color: var(--color-ink);
+    text-wrap: balance;
+  }
+  /* Relies on the correct <html lang> for each locale. */
+  main p,
+  main li {
+    hyphens: auto;
   }
   :focus-visible {
-    outline: 3px solid var(--color-sea);
+    outline: 3px solid var(--color-leaf);
     outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--color-clay-tint);
+    color: var(--color-ink);
   }
   summary {
     list-style: none;
   }
   summary::-webkit-details-marker {
     display: none;
+  }
+}
+
+/* Endless horizontal strip (content is duplicated twice; -50% loops seamlessly). */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@utility marquee {
+  animation: marquee 40s linear infinite;
+  &:hover {
+    animation-play-state: paused;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
   }
 }

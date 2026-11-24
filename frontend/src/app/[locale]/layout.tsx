@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Commissioner } from "next/font/google";
+import { Commissioner, Noto_Serif_Display } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -12,10 +12,17 @@ import { site } from "@/lib/site";
 import "../globals.css";
 
 const commissioner = Commissioner({
-  subsets: ["latin", "greek", "cyrillic"],
+  subsets: ["latin", "latin-ext", "greek", "cyrillic"],
   weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   variable: "--font-commissioner",
+});
+
+const display = Noto_Serif_Display({
+  subsets: ["latin", "latin-ext", "greek", "cyrillic"],
+  style: ["normal", "italic"],
+  display: "swap",
+  variable: "--font-display-serif",
 });
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
@@ -45,7 +52,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const t = await getTranslations({ locale, namespace: "common" });
 
   return (
-    <html lang={locale} className={commissioner.variable}>
+    <html lang={locale} className={`${commissioner.variable} ${display.variable}`}>
       <body className="font-sans antialiased">
         <NextIntlClientProvider>
           <a

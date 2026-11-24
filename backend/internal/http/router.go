@@ -1,4 +1,4 @@
-// Package http wires the Gin router. Phase 0: health only. Phase 1 adds middleware and the audit/contact endpoints.
+// Package http wires the Gin router, middleware and handlers.
 package http
 
 import (
@@ -11,6 +11,8 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/localboost/backend/internal/config"
+	"github.com/localboost/backend/internal/db"
+	"github.com/localboost/backend/internal/google"
 )
 
 // Pinger is the slice of the DB pool the health check needs (lets tests use a fake).
@@ -18,11 +20,24 @@ type Pinger interface {
 	Ping(ctx context.Context) error
 }
 
-func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.Handler {
-	return newRouter(cfg, logger, pool)
+// Deps are the collaborators the router needs. Interfaces so tests can pass fakes.
+type Deps struct {
+	DB     Pinger
+	Audits AuditStore
+	Places google.Client // nil disables the audit endpoints (503)
 }
 
-func newRouter(cfg config.Config, logger *slog.Logger, db Pinger) *gin.Engine {
+func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.Handler {
+	deps := Deps{DB: pool, Audits: db.New(pool)}
+	if cfg.GooglePlacesAPIKey != "" {
+		deps.Places = google.NewHTTPClient(cfg.GooglePlacesAPIKey)
+	} else {
+		logger.Warn("GOOGLE_PLACES_API_KEY is empty: audit endpoints will answer 503")
+	}
+	return newRouter(cfg, logger, deps)
+}
+
+func newRouter(cfg config.Config, logger *slog.Logger, deps Deps) *gin.Engine {
 	if cfg.IsProduction() {
 		gin.SetMode(gin.ReleaseMode)
 	} else if cfg.AppEnv == "test" {
@@ -30,10 +45,22 @@ func newRouter(cfg config.Config, logger *slog.Logger, db Pinger) *gin.Engine {
 	}
 
 	r := gin.New()
-	r.Use(gin.Recovery())
+	// Client IP comes from the TCP connection. Configure trusted proxies when deploying behind one.
+	_ = r.SetTrustedProxies(nil)
+	r.Use(requestID(), requestLogger(logger), gin.Recovery(), securityHeaders(), cors(cfg.FrontendURL), bodyLimit())
 
 	v1 := r.Group("/api/v1")
-	v1.GET("/health", healthHandler(logger, db))
+	v1.GET("/health", healthHandler(logger, deps.DB))
+
+	perHour := cfg.RateLimitAuditPerHour
+	if perHour < 1 {
+		perHour = 10
+	}
+	ah := &auditHandlers{logger: logger, places: deps.Places, store: deps.Audits, salt: cfg.IPHashSalt}
+	// Each step costs Google API calls, so both are rate-limited per IP.
+	// Searching is cheaper and users may retry spellings, so it gets a larger budget.
+	v1.GET("/audit/search", newIPLimiter(perHour*3).middleware(), ah.search)
+	v1.POST("/audit", newIPLimiter(perHour).middleware(), ah.create)
 
 	return r
 }

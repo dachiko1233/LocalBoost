@@ -1,30 +1,44 @@
 import { useTranslations } from "next-intl";
-import { section } from "@/lib/ui";
+import { eyebrowOnDark, section, sectionTitle } from "@/lib/ui";
 
-const steps = ["check", "plan", "customers"] as const;
+const steps = ["talk", "fix", "care"] as const;
 
 export function HowItWorks() {
   const t = useTranslations("how");
 
   return (
-    <section id="how" className={`${section} bg-sea text-white`} aria-labelledby="how-title">
-      <div className="container-page">
-        <p className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[13px] font-semibold text-white">
-          {t("eyebrow")}
-        </p>
-        <h2 id="how-title" className="h2 mt-4 text-white!">
+    <section
+      id="how"
+      className={`${section} relative overflow-hidden bg-forest text-white`}
+      aria-labelledby="how-title"
+    >
+      <div className="container-page relative">
+        <p className={eyebrowOnDark}>{t("eyebrow")}</p>
+        <h2 id="how-title" className={`${sectionTitle} text-white!`}>
           {t("title")}
         </h2>
-        <ol className="mt-12 grid gap-5 md:grid-cols-3">
+
+        <ol className="mt-16 grid gap-12 md:grid-cols-3 md:gap-8">
           {steps.map((s, i) => (
-            <li key={s} className="rounded-[24px] border border-white/15 bg-white/[0.06] p-7">
-              <span className="grid size-12 place-items-center rounded-full bg-white text-xl font-extrabold text-sea">
-                {i + 1}
-              </span>
-              <h3 className="mt-6 text-xl font-extrabold tracking-tight text-white!">
+            <li key={s} className="reveal relative">
+              <div className="flex items-center gap-4">
+                <span className="font-display text-[64px] leading-none font-medium text-wheat tabular-nums">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                {i < steps.length - 1 && (
+                  <span
+                    aria-hidden="true"
+                    className="hidden h-px flex-1 border-t border-dashed border-white/30 md:block"
+                  />
+                )}
+              </div>
+              <p className="mt-6 text-[13px] font-semibold tracking-wide text-wheat/80 uppercase">
+                {t(`steps.${s}.when`)}
+              </p>
+              <h3 className="mt-2 font-display text-[26px] leading-tight font-semibold text-white!">
                 {t(`steps.${s}.title`)}
               </h3>
-              <p className="mt-3 text-white/85">{t(`steps.${s}.body`)}</p>
+              <p className="mt-3 max-w-[340px] text-white/80">{t(`steps.${s}.body`)}</p>
             </li>
           ))}
         </ol>

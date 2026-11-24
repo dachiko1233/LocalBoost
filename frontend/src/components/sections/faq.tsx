@@ -1,6 +1,6 @@
-import { ChevronDown } from "lucide-react";
+import { Plus } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { eyebrow, section } from "@/lib/ui";
+import { eyebrow, section, sectionTitle } from "@/lib/ui";
 
 type Item = { q: string; a: string };
 
@@ -10,27 +10,23 @@ export function Faq() {
 
   return (
     <section id="faq" className={`${section} bg-surface`} aria-labelledby="faq-title">
-      <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+      <div className="container-page grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div>
           <p className={eyebrow}>{t("eyebrow")}</p>
-          <h2 id="faq-title" className="h2 mt-4">
+          <h2 id="faq-title" className={sectionTitle}>
             {t("title")}
           </h2>
         </div>
-        <div className="grid gap-3">
+        <div className="border-t border-line">
           {items.map((item) => (
-            <details
-              key={item.q}
-              className="group rounded-[18px] border border-line bg-sand open:bg-surface open:shadow-[0_16px_32px_-24px_rgba(30,42,51,0.4)]"
-            >
-              <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-6 py-4 text-[17px] font-bold text-ink">
+            <details key={item.q} className="group border-b border-line">
+              <summary className="flex min-h-[calc(2lh+2.5rem)] cursor-pointer items-center justify-between gap-6 py-5 text-[18px] font-semibold text-ink transition-colors hover:text-leaf sm:min-h-[76px]">
                 {item.q}
-                <ChevronDown
-                  className="size-5 shrink-0 text-muted transition-transform group-open:rotate-180"
-                  aria-hidden
-                />
+                <span className="grid size-10 shrink-0 place-items-center rounded-full border border-line-strong text-ink transition-[transform,background-color,color,border-color] duration-300 group-open:rotate-45 group-open:border-ink group-open:bg-ink group-open:text-white">
+                  <Plus className="size-4.5" aria-hidden />
+                </span>
               </summary>
-              <p className="px-6 pb-5">{item.a}</p>
+              <p className="max-w-[640px] pr-16 pb-6 text-[17px]">{item.a}</p>
             </details>
           ))}
         </div>

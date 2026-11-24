@@ -18,10 +18,10 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <Hero />
       <Problem />
       <Services />
+      <About />
       <HowItWorks />
       <BeforeAfter />
       <Pricing />
-      <About />
       <Faq />
       <FinalCta />
     </>

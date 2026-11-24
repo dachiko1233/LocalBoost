@@ -1,9 +1,10 @@
-import { Check } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
 import { currency, plans } from "@/lib/pricing";
-import { btn, eyebrow, section } from "@/lib/ui";
+import { eyebrow, section, sectionTitle } from "@/lib/ui";
+import { whatsappHref } from "@/lib/whatsapp";
+import { Link } from "@/i18n/navigation";
 
+/** Prices laid out like a menu board: one row per service, price on the right. */
 export function Pricing() {
   const t = useTranslations("pricing");
   const locale = useLocale();
@@ -15,67 +16,63 @@ export function Pricing() {
 
   return (
     <section id="pricing" className={`${section} bg-surface`} aria-labelledby="pricing-title">
-      <div className="container-page">
-        <p className={eyebrow}>{t("eyebrow")}</p>
-        <h2 id="pricing-title" className="h2 mt-4">
-          {t("title")}
-        </h2>
-
-        <div className="mt-12 grid items-stretch gap-5 lg:grid-cols-3">
-          {plans.map((plan) => {
-            const dark = plan.featured;
-            const features = t.raw(`plans.${plan.id}.features`) as string[];
-            return (
-              <article
-                key={plan.id}
-                className={`relative flex flex-col rounded-[24px] border p-8 ${
-                  dark ? "border-ink bg-ink text-white" : "border-line bg-sand"
-                }`}
-              >
-                {dark && (
-                  <span className="absolute -top-3.5 left-8 rounded-full bg-terracotta px-3 py-1 text-[12px] font-bold text-white">
-                    {t("popular")}
-                  </span>
-                )}
-                <h3 className={`text-xl font-extrabold ${dark ? "text-white!" : ""}`}>
-                  {t(`plans.${plan.id}.name`)}
-                </h3>
-                <p className={`mt-1 ${dark ? "text-white/75" : "text-muted"}`}>
-                  {t(`plans.${plan.id}.description`)}
-                </p>
-                <p className="mt-6 flex items-baseline gap-1.5">
-                  <span
-                    className={`text-[44px] leading-none font-extrabold tracking-tight ${
-                      dark ? "text-white" : "text-ink"
-                    }`}
-                  >
-                    {plan.price === null ? t("placeholder") : fmt.format(plan.price)}
-                  </span>
-                  <span className={dark ? "text-white/75" : "text-muted"}>
-                    {plan.billing === "once" ? t("once") : t("perMonth")}
-                  </span>
-                </p>
-                <ul className="mt-7 grid gap-3">
-                  {features.map((f) => (
-                    <li key={f} className="flex items-start gap-3">
-                      <Check
-                        className={`mt-0.5 size-5 shrink-0 ${dark ? "text-terracotta-light" : "text-whatsapp"}`}
-                        aria-hidden
-                      />
-                      <span className={dark ? "text-white/90" : "text-ink"}>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-                <div className="mt-auto pt-8">
-                  <Link href="/#check" className={`${dark ? btn.primary : btn.outline} w-full`}>
-                    {t("cta")}
-                  </Link>
-                </div>
-              </article>
-            );
-          })}
+      <div className="container-page grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div>
+          <p className={eyebrow}>{t("eyebrow")}</p>
+          <h2 id="pricing-title" className={sectionTitle}>
+            {t("title")}
+          </h2>
+          <p className="mt-6 max-w-[420px] text-lg">{t("intro")}</p>
         </div>
-        <p className="mt-8 text-center text-[15px] font-medium text-muted">{t("footnote")}</p>
+
+        <div>
+          <ul className="border-t border-ink">
+            {plans.map((plan) => {
+              const features = t.raw(`plans.${plan.id}.features`) as string[];
+              const name = t(`plans.${plan.id}.name`);
+              const wa = whatsappHref(t("askMessage", { plan: name }));
+              return (
+                <li key={plan.id} className="reveal border-b border-line py-8">
+                  <div className="flex items-baseline gap-4">
+                    <h3 className="font-display text-[28px] leading-tight font-semibold">{name}</h3>
+                    <span
+                      aria-hidden="true"
+                      className="mb-2 hidden flex-1 border-b-2 border-dotted border-line-strong sm:block"
+                    />
+                    <p className="ml-auto shrink-0 text-right sm:ml-0">
+                      <span className="font-display text-[34px] leading-none font-semibold text-ink tabular-nums">
+                        {plan.price === null ? t("placeholder") : fmt.format(plan.price)}
+                      </span>
+                      <span className="ml-1 text-[15px] text-muted">
+                        {plan.billing === "once" ? t("once") : t("perMonth")}
+                      </span>
+                    </p>
+                  </div>
+                  <p className="mt-1 font-medium text-ink">{t(`plans.${plan.id}.description`)}</p>
+                  <p className="mt-3 max-w-[600px] text-[15px]">{features.join(" · ")}</p>
+                  {wa ? (
+                    <a
+                      href={wa}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex min-h-6 items-center text-[15px] font-semibold text-leaf underline decoration-leaf/30 underline-offset-4 transition-colors hover:decoration-leaf"
+                    >
+                      {t("ask")}
+                    </a>
+                  ) : (
+                    <Link
+                      href="/#contact"
+                      className="mt-4 inline-flex min-h-6 items-center text-[15px] font-semibold text-leaf underline decoration-leaf/30 underline-offset-4 transition-colors hover:decoration-leaf"
+                    >
+                      {t("ask")}
+                    </Link>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+          <p className="mt-6 text-[15px] font-medium text-muted">{t("footnote")}</p>
+        </div>
       </div>
     </section>
   );
