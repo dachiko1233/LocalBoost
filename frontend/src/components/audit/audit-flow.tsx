@@ -60,48 +60,95 @@ export function AuditFlow({ q, city }: { q: string; city: string }) {
     }
   }
 
+  if (state.step === "result") {
+    return (
+      <div ref={topRef} className="scroll-mt-28">
+        <AuditReport result={state.result} />
+      </div>
+    );
+  }
+
   return (
-    <div ref={topRef} className="scroll-mt-28">
-      {state.step !== "result" && state.step !== "auditing" && (
-        <AuditForm id="audit" className="max-w-[720px]" defaults={{ q, city }} />
-      )}
-
-      <div className="mt-10" aria-live="polite">
-        {state.step === "searching" && (
-          <p className="flex items-center gap-3 text-lg text-body">
-            <Loader2 className="size-5 animate-spin text-leaf" aria-hidden />
-            {t("searching")}
-          </p>
-        )}
-
-        {state.step === "pick" && <PickList candidates={state.candidates} onPick={audit} />}
-
-        {state.step === "auditing" && <AuditProgress name={state.candidate.name} />}
-
-        {state.step === "result" && <AuditReport result={state.result} />}
-
-        {state.step === "error" && (
-          <div
-            role="alert"
-            className="max-w-[720px] rounded-[var(--radius-card-sm)] border border-clay-tint bg-surface p-6"
-          >
-            <p className="font-semibold text-ink">
-              {t.has(`errors.${state.code}`) ? t(`errors.${state.code}`) : t("errors.generic")}
-            </p>
-            {state.code !== "NOT_CONFIGURED" && (
-              <button
-                type="button"
-                onClick={() => retry(state.failed)}
-                className="mt-4 inline-flex h-11 cursor-pointer items-center gap-2 rounded-full border border-line-strong bg-surface px-5 text-[15px] font-semibold text-ink transition-colors hover:bg-paper-2"
-              >
-                <RotateCcw className="size-4" aria-hidden />
-                {t("retry")}
-              </button>
-            )}
+    <div
+      ref={topRef}
+      className="grid scroll-mt-28 items-start gap-10 lg:grid-cols-[1fr_380px] lg:gap-14"
+    >
+      <div className="min-w-0">
+        {state.step === "auditing" ? (
+          <AuditProgress name={state.candidate.name} />
+        ) : (
+          <div className="rounded-[32px] bg-wheat p-3 sm:p-4">
+            <AuditForm id="audit" className="border-transparent" defaults={{ q, city }} />
           </div>
         )}
+
+        <div className="mt-10 empty:hidden" aria-live="polite">
+          {state.step === "searching" && (
+            <p className="flex items-center gap-3 text-lg text-ink">
+              <Loader2 className="size-5 animate-spin text-leaf" aria-hidden />
+              {t("searching")}
+            </p>
+          )}
+
+          {state.step === "pick" && <PickList candidates={state.candidates} onPick={audit} />}
+
+          {state.step === "error" && (
+            <div role="alert" className="rounded-[24px] bg-clay-tint p-6">
+              <p className="font-semibold text-ink">
+                {t.has(`errors.${state.code}`) ? t(`errors.${state.code}`) : t("errors.generic")}
+              </p>
+              {state.code !== "NOT_CONFIGURED" && (
+                <button
+                  type="button"
+                  onClick={() => retry(state.failed)}
+                  className="mt-4 inline-flex h-11 cursor-pointer items-center gap-2 rounded-full bg-ink px-5 text-[15px] font-semibold text-white transition-colors hover:bg-leaf"
+                >
+                  <RotateCcw className="size-4" aria-hidden />
+                  {t("retry")}
+                </button>
+              )}
+            </div>
+          )}
+        </div>
       </div>
+
+      <WhatWeCheck />
     </div>
+  );
+}
+
+const checkIds = [
+  "operational",
+  "phone",
+  "website",
+  "hours",
+  "description",
+  "photos",
+  "rating",
+  "reviews",
+  "competitors",
+] as const;
+
+/** Receipt listing the nine checks, so people know what they are about to get. */
+function WhatWeCheck() {
+  const t = useTranslations("audit");
+  return (
+    <aside className="relative mx-auto w-full max-w-[380px]" aria-labelledby="look-title">
+      <div className="receipt-edge rotate-1 bg-surface px-7 pt-7 pb-11 shadow-[0_30px_50px_-28px_rgb(28_26_23/0.45)] ring-1 ring-line">
+        <h2 id="look-title" className="text-[22px] font-bold tracking-tight">
+          {t("lookTitle")}
+        </h2>
+        <p className="mt-1 text-[14px] text-muted">{t("lookNote")}</p>
+        <ul className="mt-4 border-t-2 border-dashed border-line-strong pt-2">
+          {checkIds.map((id) => (
+            <li key={id} className="flex items-start gap-3 py-1.5 text-[15px] text-ink">
+              <MapPin className="mt-1 size-4 shrink-0 text-clay" aria-hidden />
+              {t(`checks.${id}`)}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </aside>
   );
 }
 
@@ -114,30 +161,30 @@ function PickList({
 }) {
   const t = useTranslations("audit");
   if (candidates.length === 0) {
-    return <p className="max-w-[720px] text-lg text-ink">{t("noResults")}</p>;
+    return <p className="text-lg text-ink">{t("noResults")}</p>;
   }
   return (
-    <section aria-labelledby="pick-title" className="max-w-[720px]">
-      <h2 id="pick-title" className="font-display text-[28px] font-semibold">
+    <section aria-labelledby="pick-title">
+      <h2 id="pick-title" className="text-[28px] font-bold tracking-tight">
         {t("pickTitle")}
       </h2>
       <p className="mt-1 text-body">{t("pickHint")}</p>
-      <ul className="mt-6 divide-y divide-line overflow-hidden rounded-[var(--radius-card)] border border-line bg-surface">
+      <ul className="mt-6 grid gap-3">
         {candidates.map((c) => (
           <li key={c.placeId}>
             <button
               type="button"
               onClick={() => onPick(c)}
-              className="group flex w-full cursor-pointer items-center gap-4 px-5 py-4 text-left transition-colors hover:bg-leaf-tint/50"
+              className="group flex w-full cursor-pointer items-center gap-4 rounded-[22px] bg-paper-2 p-4 text-left transition-colors hover:bg-leaf-tint sm:p-5"
             >
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-leaf-tint text-leaf">
-                <MapPin className="size-5" aria-hidden />
+              <span className="grid size-12 shrink-0 place-items-center rounded-[16px] bg-leaf text-white">
+                <MapPin className="size-6" aria-hidden />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-semibold text-ink">{c.name}</span>
+                <span className="block text-[17px] font-semibold text-ink">{c.name}</span>
                 <span className="block text-[14px] text-muted">{c.address}</span>
               </span>
-              <span className="hidden shrink-0 items-center gap-1.5 text-[14px] font-semibold text-leaf sm:inline-flex">
+              <span className="hidden h-10 shrink-0 items-center gap-1.5 rounded-full bg-ink px-4 text-[14px] font-semibold text-white transition-colors group-hover:bg-leaf sm:inline-flex">
                 {t("pick")}
                 <ArrowRight
                   className="size-4 transition-transform group-hover:translate-x-0.5"
@@ -164,13 +211,13 @@ function AuditProgress({ name }: { name: string }) {
   }, [steps.length]);
 
   return (
-    <div className="max-w-[720px] rounded-[var(--radius-card)] border border-line bg-surface p-8">
-      <p className="font-display text-[26px] font-semibold text-ink">{name}</p>
+    <div className="rounded-[32px] bg-wheat p-8 sm:p-10">
+      <p className="text-[28px] font-bold tracking-tight text-ink">{name}</p>
       <ol className="mt-6 grid gap-3">
         {steps.map((s, i) => (
           <li
             key={s}
-            className={`flex items-center gap-3 transition-colors ${i <= active ? "text-ink" : "text-muted/60"}`}
+            className={`flex items-center gap-3 transition-colors ${i <= active ? "font-medium text-ink" : "text-ink/45"}`}
           >
             {i < active ? (
               <span className="grid size-5 place-items-center rounded-full bg-leaf text-white">
@@ -179,7 +226,7 @@ function AuditProgress({ name }: { name: string }) {
             ) : i === active ? (
               <Loader2 className="size-5 animate-spin text-leaf" aria-hidden />
             ) : (
-              <span className="size-5 rounded-full border-2 border-line-strong" />
+              <span className="size-5 rounded-full border-2 border-ink/25" />
             )}
             {s}
           </li>

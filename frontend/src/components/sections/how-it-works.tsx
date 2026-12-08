@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { eyebrowOnDark, section, sectionTitle } from "@/lib/ui";
+import { section, sectionTitle } from "@/lib/ui";
 
 const steps = ["talk", "fix", "care"] as const;
 
@@ -7,38 +7,23 @@ export function HowItWorks() {
   const t = useTranslations("how");
 
   return (
-    <section
-      id="how"
-      className={`${section} relative overflow-hidden bg-forest text-white`}
-      aria-labelledby="how-title"
-    >
-      <div className="container-page relative">
-        <p className={eyebrowOnDark}>{t("eyebrow")}</p>
+    <section id="how" className={`${section} bg-forest text-white`} aria-labelledby="how-title">
+      <div className="container-page">
         <h2 id="how-title" className={`${sectionTitle} text-white!`}>
           {t("title")}
         </h2>
 
-        <ol className="mt-16 grid gap-12 md:grid-cols-3 md:gap-8">
+        <ol className="mt-14 grid gap-5 md:grid-cols-3">
           {steps.map((s, i) => (
-            <li key={s} className="reveal relative">
-              <div className="flex items-center gap-4">
-                <span className="font-display text-[64px] leading-none font-medium text-wheat tabular-nums">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                {i < steps.length - 1 && (
-                  <span
-                    aria-hidden="true"
-                    className="hidden h-px flex-1 border-t border-dashed border-white/30 md:block"
-                  />
-                )}
-              </div>
-              <p className="mt-6 text-[13px] font-semibold tracking-wide text-wheat/80 uppercase">
-                {t(`steps.${s}.when`)}
-              </p>
-              <h3 className="mt-2 font-display text-[26px] leading-tight font-semibold text-white!">
+            <li key={s} className="rounded-[28px] bg-white/[0.06] p-8 ring-1 ring-white/10">
+              <span className="grid size-14 place-items-center rounded-full bg-wheat text-[24px] font-bold text-ink tabular-nums">
+                {i + 1}
+              </span>
+              <p className="mt-7 text-[15px] font-medium text-wheat">{t(`steps.${s}.when`)}</p>
+              <h3 className="mt-1 text-[26px] leading-tight font-bold tracking-tight text-white!">
                 {t(`steps.${s}.title`)}
               </h3>
-              <p className="mt-3 max-w-[340px] text-white/80">{t(`steps.${s}.body`)}</p>
+              <p className="mt-3 text-white/85">{t(`steps.${s}.body`)}</p>
             </li>
           ))}
         </ol>

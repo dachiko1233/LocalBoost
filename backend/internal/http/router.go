@@ -25,10 +25,15 @@ type Deps struct {
 	DB     Pinger
 	Audits AuditStore
 	Places google.Client // nil disables the audit endpoints (503)
+	Admin  AdminStore    // nil disables the admin endpoints (503)
 }
 
 func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.Handler {
-	deps := Deps{DB: pool, Audits: db.New(pool)}
+	q := db.New(pool)
+	deps := Deps{DB: pool, Audits: q, Admin: q}
+	if !cfg.AdminEnabled() {
+		logger.Warn("ADMIN_EMAIL / ADMIN_PASSWORD_HASH not set: admin endpoints will answer 503")
+	}
 	if cfg.GooglePlacesAPIKey != "" {
 		deps.Places = google.NewHTTPClient(cfg.GooglePlacesAPIKey)
 	} else {
@@ -61,6 +66,8 @@ func newRouter(cfg config.Config, logger *slog.Logger, deps Deps) *gin.Engine {
 	// Searching is cheaper and users may retry spellings, so it gets a larger budget.
 	v1.GET("/audit/search", newIPLimiter(perHour*3).middleware(), ah.search)
 	v1.POST("/audit", newIPLimiter(perHour).middleware(), ah.create)
+
+	newAdminHandlers(cfg, logger, deps.Admin).register(v1)
 
 	return r
 }

@@ -88,7 +88,7 @@ export function Header() {
   return (
     <header
       className={`sticky top-0 z-40 border-b transition-colors duration-300 ${
-        solid ? "border-line bg-paper/95 backdrop-blur" : "border-transparent bg-paper"
+        solid ? "border-line bg-surface/95 backdrop-blur" : "border-transparent bg-surface"
       }`}
     >
       <div className="container-page flex h-[72px] items-center gap-10">
@@ -96,7 +96,7 @@ export function Header() {
           <Logo />
         </Link>
 
-        <nav aria-label="Main" className="hidden min-w-0 flex-1 lg:block">
+        <nav aria-label="Main" className="hidden min-w-0 flex-1 xl:block">
           <ul className="flex items-center gap-7 whitespace-nowrap">
             {links.map((l) => {
               const isActive = active === l.id;
@@ -106,7 +106,7 @@ export function Header() {
                     href={`/#${l.id}`}
                     onClick={(e) => goTo(e, l.id)}
                     aria-current={isActive ? "true" : undefined}
-                    className={`relative inline-flex h-10 items-center text-[15px] font-medium transition-colors after:absolute after:inset-x-0 after:bottom-1.5 after:h-0.5 after:origin-left after:rounded-full after:bg-leaf after:transition-transform after:duration-300 ${
+                    className={`relative inline-flex h-10 items-center text-[15px] font-medium transition-colors after:absolute after:inset-x-0 after:bottom-1.5 after:h-0.5 after:origin-left after:rounded-full after:bg-clay after:transition-transform after:duration-300 ${
                       isActive
                         ? "text-ink after:scale-x-100"
                         : "text-body after:scale-x-0 hover:text-ink hover:after:scale-x-100"
@@ -120,13 +120,13 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="ml-auto hidden shrink-0 items-center gap-5 lg:flex">
+        <div className="ml-auto hidden shrink-0 items-center gap-5 xl:flex">
           <LanguageSwitch />
           <span aria-hidden="true" className="h-6 w-px bg-line-strong" />
           <Link
             href="/#contact"
             onClick={(e) => goTo(e, "contact")}
-            className="group inline-flex h-11 items-center gap-2 rounded-full bg-leaf px-5 text-[15px] font-semibold whitespace-nowrap text-white transition-colors hover:bg-leaf-dark"
+            className="group inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 text-[15px] font-semibold whitespace-nowrap text-white transition-colors hover:bg-leaf"
           >
             {t("cta")}
             <ArrowRight
@@ -138,7 +138,7 @@ export function Header() {
 
         <button
           type="button"
-          className="-mr-2 ml-auto grid size-12 shrink-0 cursor-pointer place-items-center rounded-full text-ink transition-colors hover:bg-paper-2 lg:hidden"
+          className="-mr-2 ml-auto grid size-12 shrink-0 cursor-pointer place-items-center rounded-full text-ink transition-colors hover:bg-paper-2 xl:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? t("closeMenu") : t("openMenu")}
@@ -151,7 +151,7 @@ export function Header() {
       {open && (
         <div
           id="mobile-menu"
-          className="fixed inset-x-0 top-[73px] bottom-0 overflow-y-auto bg-paper lg:hidden"
+          className="fixed inset-x-0 top-[73px] bottom-0 overflow-y-auto bg-surface xl:hidden"
         >
           <nav aria-label="Mobile" className="container-page flex min-h-full flex-col py-6">
             <ul className="flex flex-col border-t border-line">
@@ -160,7 +160,7 @@ export function Header() {
                   <Link
                     href={`/#${l.id}`}
                     onClick={(e) => goTo(e, l.id)}
-                    className="flex min-h-16 items-center justify-between font-display text-[28px] font-semibold text-ink"
+                    className="flex min-h-16 items-center justify-between text-[28px] font-bold tracking-tight text-ink"
                   >
                     {t(l.key)}
                     <ArrowRight className="size-5 text-muted" aria-hidden />
@@ -173,7 +173,7 @@ export function Header() {
               <Link
                 href="/#contact"
                 onClick={(e) => goTo(e, "contact")}
-                className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-leaf text-base font-semibold text-white transition-colors hover:bg-leaf-dark"
+                className="inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-ink text-base font-semibold text-white transition-colors hover:bg-leaf"
               >
                 {t("cta")}
                 <ArrowRight className="size-4" aria-hidden />

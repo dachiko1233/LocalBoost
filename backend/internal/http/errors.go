@@ -10,6 +10,8 @@ const (
 	codeUpstream      = "UPSTREAM_ERROR"
 	codeNotConfigured = "NOT_CONFIGURED"
 	codeInternal      = "INTERNAL_ERROR"
+	codeUnauthorized  = "UNAUTHORIZED"
+	codeForbidden     = "FORBIDDEN"
 )
 
 func writeError(c *gin.Context, status int, code, message string, details map[string]any) {

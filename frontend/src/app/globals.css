@@ -1,39 +1,39 @@
 @import "tailwindcss";
 
-/* Design tokens — "natural Cyprus": olive, carob, stone and paper. */
+/* Design tokens — shopfront awning: bottle green, tomato, butter, white. */
 @theme {
-  --color-paper: #f7f5ef;
-  --color-paper-2: #eeebe2;
-  --color-surface: #fdfcf9;
-  --color-line: #e2ded3;
-  --color-line-strong: #cdc8ba;
-  --color-ink: #1f231d;
-  --color-ink-deep: #171a15;
-  --color-body: #4a4f45;
-  --color-muted: #5f6459;
-  --color-leaf: #3d6337;
-  --color-leaf-dark: #2f4f2a;
-  --color-forest: #243322;
-  --color-leaf-tint: #e7ede0;
-  --color-clay: #9c4a2c;
-  --color-clay-dark: #7f3b22;
-  --color-clay-tint: #f2e4dc;
-  --color-clay-light: #e6b9a4;
-  --color-wheat: #dcc07a;
+  --color-paper: #ffffff;
+  --color-paper-2: #eef0ec;
+  --color-surface: #ffffff;
+  --color-line: #e3e4df;
+  --color-line-strong: #c9cbc4;
+  --color-ink: #1c1a17;
+  --color-ink-deep: #141310;
+  --color-body: #45443f;
+  --color-muted: #5f5e58;
+  --color-leaf: #1d6b45;
+  --color-leaf-dark: #155535;
+  --color-forest: #123d2b;
+  --color-leaf-tint: #e2efe6;
+  --color-clay: #d33d27;
+  --color-clay-dark: #b0301d;
+  --color-clay-tint: #fde4df;
+  --color-clay-light: #f6b2a6;
+  --color-wheat: #ffd84d;
   --color-whatsapp: #1e8a4c;
   --color-whatsapp-tint: #dcefe3;
-  --color-star: #d39b1c;
+  --color-star: #f5a623;
 
   --radius-card: 20px;
   --radius-card-sm: 14px;
 
-  --shadow-soft: 0 1px 2px rgb(31 35 29 / 0.05);
-  --shadow-lift: 0 1px 2px rgb(31 35 29 / 0.05), 0 8px 24px -12px rgb(31 35 29 / 0.15);
+  --shadow-soft: 0 1px 2px rgb(28 26 23 / 0.06);
+  --shadow-lift: 0 1px 2px rgb(28 26 23 / 0.06), 0 8px 24px -12px rgb(28 26 23 / 0.18);
 }
 
 @theme inline {
-  --font-sans: var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-display-serif), ui-serif, Georgia, serif;
+  --font-sans: var(--font-poppins), var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins), var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
 }
 
 @utility container-page {
@@ -45,18 +45,33 @@
 
 @utility h1 {
   font-family: var(--font-display);
-  font-size: clamp(42px, 6vw, 80px);
-  line-height: 1.02;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  font-size: clamp(40px, 6.4vw, 88px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
 }
 
 @utility h2 {
   font-family: var(--font-display);
-  font-size: clamp(32px, 4.2vw, 54px);
-  line-height: 1.06;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-size: clamp(30px, 4.2vw, 56px);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+/* Striped shop awning: red and white stripes ending in scallops. */
+@utility awning {
+  height: 52px;
+  background:
+    repeating-linear-gradient(90deg, var(--color-clay) 0 48px, var(--color-paper-2) 48px 96px)
+      top / 100% 12px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='40' viewBox='0 0 96 40'><path d='M0 0H48V16A24 24 0 0 1 0 16Z' fill='%23d33d27'/><path d='M48 0H96V16A24 24 0 0 1 48 16Z' fill='%23eef0ec'/></svg>") 0 12px / 96px 40px repeat-x;
+}
+
+/* Torn-receipt zigzag along the bottom edge. */
+@utility receipt-edge {
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
+  mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
 }
 
 /* Scroll-linked fade-up. Progressive: only where supported and motion is welcome. */
@@ -83,6 +98,10 @@
 
 @layer base {
   html {
+    /* Browsers can use a different default size per script (e.g. Firefox: Latin 20px,
+       Greek/Cyrillic 16px), which made rem-sized parts bigger in EN than in EL/RU.
+       Pin the base so every language renders identically; page zoom still works. */
+    font-size: 16px;
     scroll-behavior: smooth;
     scroll-padding-top: 88px;
   }
@@ -137,4 +156,10 @@
   @media (prefers-reduced-motion: reduce) {
     animation: none;
   }
+}
+
+/* Greek and Cyrillic letters are wider and denser than Latin: the tight Latin
+   tracking makes those headings look cramped and heavier, so loosen it. */
+:is(:lang(el), :lang(ru)) :is(.h1, .h2) {
+  letter-spacing: -0.008em;
 }

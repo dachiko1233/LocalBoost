@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Commissioner, Noto_Serif_Display } from "next/font/google";
+import { Commissioner, Poppins } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -18,11 +18,13 @@ const commissioner = Commissioner({
   variable: "--font-commissioner",
 });
 
-const display = Noto_Serif_Display({
-  subsets: ["latin", "latin-ext", "greek", "cyrillic"],
+// Poppins has no Greek/Cyrillic glyphs; Commissioner covers EL/RU as fallback.
+const poppins = Poppins({
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500", "600", "700", "800"],
   style: ["normal", "italic"],
   display: "swap",
-  variable: "--font-display-serif",
+  variable: "--font-poppins",
 });
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
@@ -52,7 +54,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const t = await getTranslations({ locale, namespace: "common" });
 
   return (
-    <html lang={locale} className={`${commissioner.variable} ${display.variable}`}>
+    <html lang={locale} className={`${poppins.variable} ${commissioner.variable}`}>
       <body className="font-sans antialiased">
         <NextIntlClientProvider>
           <a

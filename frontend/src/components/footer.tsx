@@ -8,7 +8,7 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-ink-deep py-12 text-white/75">
+    <footer className="bg-forest py-12 text-white/80">
       <div className="container-page flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div className="max-w-[420px]">
           <Logo inverted />

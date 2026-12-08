@@ -97,7 +97,6 @@ func (c *HTTPClient) Search(ctx context.Context, query, lang string) ([]Candidat
 	body := map[string]any{
 		"textQuery":      query,
 		"languageCode":   lang,
-		"regionCode":     "CY",
 		"maxResultCount": 5,
 	}
 	var resp struct {

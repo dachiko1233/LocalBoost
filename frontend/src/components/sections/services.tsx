@@ -1,7 +1,12 @@
+import { MapPin, Sparkles, Star, type LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { eyebrow, section, sectionTitle } from "@/lib/ui";
+import { section, sectionTitle } from "@/lib/ui";
 
-const items = ["maps", "reviews", "ai"] as const;
+const items: { id: "maps" | "ai" | "reviews"; icon: LucideIcon; tile: string }[] = [
+  { id: "maps", icon: MapPin, tile: "bg-leaf text-white" },
+  { id: "ai", icon: Sparkles, tile: "bg-wheat text-ink" },
+  { id: "reviews", icon: Star, tile: "bg-clay text-white" },
+];
 
 export function Services() {
   const t = useTranslations("services");
@@ -10,47 +15,46 @@ export function Services() {
     <section id="services" className={section} aria-labelledby="services-title">
       <div className="container-page">
         <div className="grid gap-6 lg:grid-cols-[1fr_1fr] lg:items-end">
-          <div>
-            <p className={eyebrow}>{t("eyebrow")}</p>
-            <h2 id="services-title" className={`${sectionTitle} max-w-[640px]`}>
-              {t("title")}
-            </h2>
-          </div>
+          <h2 id="services-title" className={`${sectionTitle} max-w-[640px]`}>
+            {t("title")}
+          </h2>
           <p className="max-w-[520px] text-lg lg:justify-self-end">{t("intro")}</p>
         </div>
 
-        <ol className="mt-14 border-t border-ink">
-          {items.map((id, i) => {
+        <ul className="mt-14 grid gap-5">
+          {items.map(({ id, icon: Icon, tile }) => {
             const tasks = t.raw(`items.${id}.tasks`) as string[];
             return (
               <li
                 key={id}
-                className="reveal grid gap-6 border-b border-line py-10 md:grid-cols-[80px_1fr_1fr] md:gap-10 md:py-12"
+                className="grid gap-6 rounded-[28px] bg-paper-2 p-7 md:grid-cols-[88px_1fr_1fr] md:gap-10 md:p-10"
               >
-                <span className="font-display text-[40px] leading-none text-clay italic tabular-nums">
-                  {String(i + 1).padStart(2, "0")}
+                <span
+                  aria-hidden="true"
+                  className={`grid size-[72px] place-items-center rounded-[22px] md:size-[88px] ${tile}`}
+                >
+                  <Icon className="size-9" strokeWidth={2} />
                 </span>
                 <div>
-                  <h3 className="font-display text-[30px] leading-tight font-semibold md:text-[34px]">
+                  <h3 className="text-[26px] leading-tight font-bold tracking-tight md:text-[30px]">
                     {t(`items.${id}.title`)}
                   </h3>
                   <p className="mt-3 max-w-[460px] text-[17px]">{t(`items.${id}.body`)}</p>
                 </div>
                 <div>
-                  <p className="text-[13px] font-semibold tracking-wide text-muted uppercase">
-                    {t("weDo")}
-                  </p>
+                  <p className="text-[15px] font-semibold text-ink">{t("weDo")}</p>
                   <ul className="mt-3 grid gap-2">
                     {tasks.map((task) => (
                       <li key={task} className="flex gap-3 text-ink">
-                        <span aria-hidden="true" className="text-leaf">
-                          —
-                        </span>
+                        <span
+                          aria-hidden="true"
+                          className="mt-[9px] size-2 shrink-0 rounded-full bg-clay"
+                        />
                         {task}
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-5 border-l-2 border-wheat pl-4 text-[15px]">
+                  <p className="mt-5 rounded-[14px] bg-surface px-4 py-3 text-[15px]">
                     <span className="font-semibold text-ink">{t("yourPart")}</span>{" "}
                     {t(`items.${id}.yours`)}
                   </p>
@@ -58,7 +62,7 @@ export function Services() {
               </li>
             );
           })}
-        </ol>
+        </ul>
 
         <p className="mt-8 text-[15px] font-medium text-muted">{t("soon")}</p>
       </div>

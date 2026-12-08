@@ -1,5 +1,5 @@
 // Package config loads environment variables once into a typed, validated struct.
-// Email and admin settings are added with those features.
+// Email settings are added with that feature.
 package config
 
 import (
@@ -8,6 +8,7 @@ import (
 	"net/url"
 	"os"
 	"strconv"
+	"strings"
 )
 
 type Config struct {
@@ -20,7 +21,15 @@ type Config struct {
 	GooglePlacesAPIKey    string
 	IPHashSalt            string
 	RateLimitAuditPerHour int
+
+	// Admin area. Empty AdminPasswordHash disables /admin (503).
+	AdminEmail        string
+	AdminPasswordHash string
+	SessionSecret     string
 }
+
+// AdminEnabled reports whether admin login is configured.
+func (c Config) AdminEnabled() bool { return c.AdminEmail != "" && c.AdminPasswordHash != "" }
 
 func (c Config) IsProduction() bool { return c.AppEnv == "production" }
 
@@ -34,6 +43,10 @@ func Load() (Config, error) {
 
 		GooglePlacesAPIKey: os.Getenv("GOOGLE_PLACES_API_KEY"),
 		IPHashSalt:         os.Getenv("IP_HASH_SALT"),
+
+		AdminEmail:        os.Getenv("ADMIN_EMAIL"),
+		AdminPasswordHash: os.Getenv("ADMIN_PASSWORD_HASH"),
+		SessionSecret:     os.Getenv("SESSION_SECRET"),
 	}
 	limit, err := strconv.Atoi(getenv("RATE_LIMIT_AUDIT_PER_HOUR", "10"))
 	if err != nil || limit < 1 {
@@ -56,12 +69,22 @@ func (c Config) validate() error {
 	if c.DatabaseURL == "" {
 		errs = append(errs, errors.New("DATABASE_URL is required"))
 	}
+	if c.AdminPasswordHash != "" && !strings.HasPrefix(c.AdminPasswordHash, "$argon2id$") {
+		errs = append(errs, errors.New("ADMIN_PASSWORD_HASH must be an argon2id hash (run `make hash-password`); "+
+			"in .env wrap it in single quotes so the $ signs are kept"))
+	}
 	if u, err := url.Parse(c.FrontendURL); err != nil || u.Scheme == "" || u.Host == "" {
 		errs = append(errs, fmt.Errorf("FRONTEND_URL must be an absolute URL, got %q", c.FrontendURL))
 	}
 	if c.IsProduction() {
 		if c.GooglePlacesAPIKey == "" {
 			errs = append(errs, errors.New("GOOGLE_PLACES_API_KEY is required in production"))
+		}
+		if !c.AdminEnabled() {
+			errs = append(errs, errors.New("ADMIN_EMAIL and ADMIN_PASSWORD_HASH are required in production"))
+		}
+		if len(c.SessionSecret) < 32 {
+			errs = append(errs, errors.New("SESSION_SECRET must be at least 32 characters in production"))
 		}
 		if len(c.IPHashSalt) < 16 {
 			errs = append(errs, errors.New("IP_HASH_SALT must be at least 16 characters in production"))

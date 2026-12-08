@@ -44,7 +44,7 @@ export function LanguageSwitch({ large = false }: { large?: boolean }) {
                 large ? "h-12 min-w-12 text-base" : "h-10 min-w-10 text-[14px]"
               } ${
                 active
-                  ? "font-bold text-ink underline decoration-leaf decoration-2"
+                  ? "font-bold text-ink underline decoration-clay decoration-2"
                   : "font-medium text-muted hover:text-ink"
               }`}
             >

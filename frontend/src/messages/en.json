@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "LocalBoost — Get found on Google Maps and in AI search",
-    "description": "We help cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
+    "description": "We help cafés, restaurants, salons, clinics and shops anywhere in the world get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
   },
   "common": {
     "skipToContent": "Skip to content",
     "whatsappLabel": "Chat on WhatsApp",
-    "whatsappMessage": "Hi! I'd like a free check of my Google profile."
+    "whatsappMessage": "Hi! I'd like a free check of how my business shows up on Google Maps and in AI answers."
   },
   "nav": {
     "services": "Services",
@@ -21,32 +21,32 @@
     "about": "About"
   },
   "hero": {
-    "badge": "For cafés, restaurants, salons, clinics and shops in Cyprus",
-    "title": "Your Google profile, <accent>looked after for you.</accent>",
-    "subtitle": "We set up your Google Maps listing, answer your reviews and keep everything fresh every month, so locals and tourists find you first. You run your business. We do the rest.",
+    "badge": "For cafés, restaurants, salons, clinics and shops — wherever you are",
+    "title": "Found on Google Maps. <accent>Recommended by AI.</accent>",
+    "subtitle": "We look after your Google Maps listing and make sure ChatGPT, Gemini and Google's AI know your business and recommend it. Every month, done for you. You run your business. We do the rest.",
     "ctaPrimary": "Message us on WhatsApp",
     "micro": "We reply the same day, in English, Greek or Russian.",
     "marquee": [
       "Cafés",
-      "Limassol",
+      "Lisbon",
       "Restaurants",
-      "Paphos",
+      "Dubai",
       "Salons",
-      "Larnaca",
+      "London",
       "Clinics",
-      "Nicosia",
+      "Athens",
       "Shops",
-      "Ayia Napa"
+      "Toronto"
     ],
     "ctaSecondary": "Free online check",
     "note": {
       "label": "This month at",
-      "business": "Kafé Thalassa, Limassol",
+      "business": "Café Aurora, Lisbon",
       "items": [
         "Fixed opening hours and phone number",
         "Uploaded 14 new photos",
         "Replied to 9 new reviews",
-        "Posted 4 weekly updates",
+        "Now suggested by ChatGPT for “brunch in Lisbon”",
         "Sent the monthly report"
       ],
       "sign": "— LocalBoost",
@@ -54,8 +54,8 @@
     }
   },
   "problem": {
-    "title": "A tourist in Limassol searches “best coffee near me”. Who shows up first — you, or the place next door?",
-    "body": "Most people decide where to go in seconds, based on what Google and AI assistants show them. If your profile is incomplete or out of date, they walk past without ever knowing you exist.",
+    "title": "A tourist searches Google Maps for “best coffee near me”, or asks ChatGPT. Who comes up — you, or the place next door?",
+    "body": "More and more people decide where to go from what Google Maps and AI assistants tell them. If your details are incomplete, out of date or missing online, they choose someone else without ever knowing you exist.",
     "points": {
       "hours": "No opening hours, or a wrong phone number",
       "photos": "Old, blurry or missing photos",
@@ -67,7 +67,7 @@
     "eyebrow": "What we do",
     "title": "We do the work. You serve your customers.",
     "soon": "Also coming soon: websites, social media and chatbots.",
-    "intro": "No software to learn and no logins to manage. We look after three things that bring people through your door.",
+    "intro": "No software to learn and no logins to manage. We look after the two places people find you today, Google Maps and AI assistants, plus the reviews that both of them trust.",
     "weDo": "We take care of",
     "yourPart": "Your part:",
     "items": {
@@ -92,12 +92,12 @@
         "yours": "hand out the card or send the message."
       },
       "ai": {
-        "title": "Showing up in AI answers",
-        "body": "So ChatGPT, Gemini and Google's AI know your business and recommend it.",
+        "title": "Getting recommended by AI",
+        "body": "When someone asks ChatGPT, Gemini or Google's AI where to go, we make sure your business is one of the answers.",
         "tasks": [
-          "Consistent details across the web",
-          "Descriptions in 3 languages",
-          "Checking what AI says about you"
+          "The same correct details everywhere online",
+          "Clear answers to what customers ask AI",
+          "A monthly check of what AI says about you"
         ],
         "yours": "nothing."
       }
@@ -110,17 +110,17 @@
       "talk": {
         "when": "Day 1",
         "title": "We talk",
-        "body": "Message us or call. We look at your profile together, or visit you in person, and tell you honestly what would help."
+        "body": "Message us or call. We look at your profile together, or on a quick video call, and tell you honestly what would help."
       },
       "fix": {
         "when": "First week",
         "title": "We fix everything",
-        "body": "We correct and complete your profile, add photos and set up your review card. You don't need to do anything technical."
+        "body": "We correct and complete your profile, add photos, set up your review card and make sure AI assistants have the right facts about you. Nothing technical for you to do."
       },
       "care": {
         "when": "Every month",
         "title": "We look after it",
-        "body": "We reply to reviews, post updates and send you a short report in plain words. Questions? Just message us."
+        "body": "We reply to reviews, post updates, check what AI says about you and send a short report in plain words. Questions? Just message us."
       }
     }
   },
@@ -153,26 +153,26 @@
     "once": "one-time",
     "perMonth": "/month",
     "placeholder": "€[PRICE]",
-    "footnote": "No contracts. Pay monthly and stop any time.",
+    "footnote": "No contracts. Billed monthly, cancel any time.",
     "plans": {
       "start": {
         "name": "Start",
-        "description": "Fix the basics, once.",
+        "description": "We keep the basics right, every month.",
         "features": [
-          "Full profile audit",
+          "Full Google Maps and AI check",
           "Hours, contacts and categories fixed",
-          "Description in 3 languages",
+          "Your details made AI-ready",
           "Review link + QR code for the counter"
         ]
       },
       "grow": {
         "name": "Grow",
-        "description": "We look after your profile every month.",
+        "description": "We look after your Maps profile and AI presence every month.",
         "features": [
           "Everything in Start",
           "A reply to every review",
           "Weekly posts and photo updates",
-          "Monthly report"
+          "Monthly report: Google Maps and AI"
         ]
       },
       "lead": {
@@ -180,22 +180,25 @@
         "description": "Stay ahead of the competition.",
         "features": [
           "Everything in Grow",
-          "AI search visibility work",
-          "Competitor tracking",
+          "Work to get recommended by AI for your top searches",
+          "Competitor tracking on Maps and in AI",
           "Monthly call"
         ]
       }
     },
-    "intro": "Start with a one-time setup, or let us look after your profile every month. Not sure which fits? Ask us and we'll tell you honestly.",
+    "intro": "Three monthly plans. Pick one, pay securely online, and we get to work. Not sure which fits? Ask us and we'll tell you honestly.",
     "ask": "Ask about this",
-    "askMessage": "Hi! I'd like to know more about the {plan} service."
+    "askMessage": "Hi! I'd like to know more about the {plan} service.",
+    "subscribe": "Subscribe",
+    "secure": "Secure checkout by Dodo Payments. Taxes calculated at checkout.",
+    "popular": "Most chosen"
   },
   "about": {
     "eyebrow": "About",
-    "title": "Hi, I'm [Your name]",
-    "bio": "[Short bio placeholder: who you are, why you started LocalBoost, and your connection to Cyprus.]",
+    "title": "Hi, I'm Dachi",
+    "bio": "[Short bio placeholder: who you are, why you started LocalBoost,.]",
     "languages": "You talk to one person, not a call centre — in English, Greek or Russian.",
-    "photoAlt": "Owner photo placeholder"
+    "photoAlt": "Dachi Maisashvili"
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -204,6 +207,10 @@
       {
         "q": "How quickly will I see results?",
         "a": "Profile fixes go live within days. More reviews and better positions on Maps usually build over the first 1–3 months. We show you the progress in your monthly report."
+      },
+      {
+        "q": "How do you get my business recommended by AI?",
+        "a": "ChatGPT, Gemini and Google's AI build their answers from what they find online: your Google profile, your reviews, your website and other listings. We make those facts complete and the same everywhere, and every month we check what AI says about you. Nobody can buy a place in AI answers, so be careful with anyone who promises one."
       },
       {
         "q": "Do I have to give you my password?",
@@ -223,16 +230,16 @@
     "title": "Let's talk about your business.",
     "subtitle": "Send us a message and we'll reply the same day. A first look at your profile is always free.",
     "businessLabel": "Business name",
-    "businessPlaceholder": "e.g. Kafé Thalassa",
+    "businessPlaceholder": "e.g. Café Aurora",
     "cityLabel": "City",
-    "cityPlaceholder": "e.g. Limassol",
+    "cityPlaceholder": "e.g. Lisbon, Portugal",
     "submit": "Check now",
     "whatsapp": "Message us on WhatsApp",
     "checkTitle": "Prefer to look first?",
     "checkBody": "Run a free online check of your Google profile. It takes about 30 seconds."
   },
   "footer": {
-    "tagline": "Helping local businesses in Cyprus get found on Google Maps and in AI search.",
+    "tagline": "Helping local businesses around the world get found on Google Maps and recommended by AI.",
     "privacy": "Privacy Policy",
     "terms": "Terms",
     "contact": "Contact",
@@ -310,6 +317,32 @@
       "generic": "Something went wrong. Please try again.",
       "network": "We couldn't reach our server. Check your connection and try again."
     },
-    "retry": "Try again"
+    "retry": "Try again",
+    "lookTitle": "What we check",
+    "lookNote": "Straight from your public Google Maps listing. No login needed.",
+    "toFix": "To fix",
+    "allGood": "Already good",
+    "notChecked": "Couldn't check",
+    "outOf": "out of 100",
+    "reviewsWord": "reviews",
+    "scoreWord": "score",
+    "photos": {
+      "title": "Check your photos",
+      "intro": "Photos are the first thing people look at on Google Maps. Google doesn't share them with us, so take one minute: open your photos and tick what you already have.",
+      "open": "Open my photos on Google Maps",
+      "shots": {
+        "outside": "Outside and entrance, so people recognise you",
+        "inside": "Inside, in daylight",
+        "products": "Your best dishes or products",
+        "menu": "Menu or price list",
+        "team": "You and your team at work",
+        "fresh": "At least 5 photos from the last 3 months"
+      },
+      "progress": "{done} of {total}",
+      "allDone": "Great, your photos cover everything customers look for.",
+      "missing": "Missing photos cost you customers. We can take and post new ones for you.",
+      "ask": "Ask us about new photos",
+      "askMessage": "Hi! I checked {name} and my Google photos are missing: {list}. Can you help?"
+    }
   }
 }

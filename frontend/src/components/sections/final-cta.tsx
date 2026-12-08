@@ -10,14 +10,15 @@ export function FinalCta() {
   const wa = whatsappHref(tc("whatsappMessage"));
 
   return (
-    <section id="contact" className="py-20 md:py-28" aria-labelledby="contact-title">
+    <section id="contact" className="pb-20 md:pb-28" aria-labelledby="contact-title">
       <div className="container-page">
-        <div className="rounded-[24px] bg-forest px-6 py-14 text-white sm:px-12 md:py-20 lg:px-16">
-          <div>
-            <h2 id="contact-title" className="h2 max-w-[720px] text-white!">
+        <div className="overflow-hidden rounded-[36px] bg-wheat text-ink">
+          <div aria-hidden="true" className="awning" />
+          <div className="px-6 pt-10 pb-14 sm:px-12 md:pb-20 lg:px-16">
+            <h2 id="contact-title" className="h2 max-w-[760px]">
               {t("title")}
             </h2>
-            <p className="mt-5 max-w-[480px] text-lg text-white/80">{t("subtitle")}</p>
+            <p className="mt-5 max-w-[500px] text-lg text-ink">{t("subtitle")}</p>
             {wa && (
               <a
                 href={wa}
@@ -29,19 +30,19 @@ export function FinalCta() {
                 {t("whatsapp")}
               </a>
             )}
-          </div>
 
-          <div
-            id="check"
-            className="mt-14 grid gap-6 border-t border-white/15 pt-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-12"
-          >
-            <div>
-              <h3 className="font-display text-[24px] leading-tight font-semibold text-white!">
-                {t("checkTitle")}
-              </h3>
-              <p className="mt-2 text-white/75">{t("checkBody")}</p>
+            <div
+              id="check"
+              className="mt-14 grid gap-6 border-t-2 border-dashed border-ink/20 pt-10 lg:grid-cols-[0.75fr_1.25fr] lg:items-center lg:gap-12"
+            >
+              <div>
+                <h3 className="text-[24px] leading-tight font-bold tracking-tight">
+                  {t("checkTitle")}
+                </h3>
+                <p className="mt-2 text-ink">{t("checkBody")}</p>
+              </div>
+              <AuditForm id="cta" className="border-transparent" />
             </div>
-            <AuditForm id="cta" className="border-transparent" />
           </div>
         </div>
       </div>
