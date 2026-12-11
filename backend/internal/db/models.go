@@ -22,6 +22,8 @@ type Audit struct {
 	Locale    string             `json:"locale"`
 	IpHash    pgtype.Text        `json:"ip_hash"`
 	CreatedAt pgtype.Timestamptz `json:"created_at"`
+	TypedName pgtype.Text        `json:"typed_name"`
+	TypedCity pgtype.Text        `json:"typed_city"`
 }
 
 type Lead struct {

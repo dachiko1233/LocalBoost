@@ -90,9 +90,10 @@ export function searchPlaces(q: string, city: string, locale: string) {
   return request<{ candidates: Candidate[] }>(`/audit/search?${params}`).then((r) => r.candidates);
 }
 
-export function runAudit(placeId: string, locale: string) {
+/** `query` / `city` are what the visitor typed; the backend saves them for the admin list. */
+export function runAudit(placeId: string, locale: string, query = "", city = "") {
   return request<AuditResult>("/audit", {
     method: "POST",
-    body: JSON.stringify({ placeId, locale }),
+    body: JSON.stringify({ placeId, locale, query, city }),
   });
 }

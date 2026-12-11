@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/localboost/backend/internal/google"
+	"github.com/rankinglocal/backend/internal/google"
 )
 
 func TestWeightsSumTo100(t *testing.T) {

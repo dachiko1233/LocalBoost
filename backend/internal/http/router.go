@@ -10,9 +10,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/localboost/backend/internal/config"
-	"github.com/localboost/backend/internal/db"
-	"github.com/localboost/backend/internal/google"
+	"github.com/rankinglocal/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/google"
 )
 
 // Pinger is the slice of the DB pool the health check needs (lets tests use a fake).

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "LocalBoost — Get found on Google Maps and in AI search",
+    "title": "RankingLocal — Get found on Google Maps and in AI search",
     "description": "We help cafés, restaurants, salons, clinics and shops anywhere in the world get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
   },
   "common": {
@@ -17,7 +17,7 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Language",
-    "home": "LocalBoost home",
+    "home": "RankingLocal home",
     "about": "About"
   },
   "hero": {
@@ -49,7 +49,7 @@
         "Now suggested by ChatGPT for “brunch in Lisbon”",
         "Sent the monthly report"
       ],
-      "sign": "— LocalBoost",
+      "sign": "— RankingLocal",
       "disclaimer": "Example"
     }
   },
@@ -196,7 +196,7 @@
   "about": {
     "eyebrow": "About",
     "title": "Hi, I'm Dachi",
-    "bio": "[Short bio placeholder: who you are, why you started LocalBoost,.]",
+    "bio": "[Short bio placeholder: who you are, why you started RankingLocal,.]",
     "languages": "You talk to one person, not a call centre — in English, Greek or Russian.",
     "photoAlt": "Dachi Maisashvili"
   },

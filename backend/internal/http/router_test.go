@@ -9,7 +9,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/localboost/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/config"
 )
 
 type fakePinger struct{ err error }

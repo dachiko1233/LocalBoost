@@ -1,4 +1,4 @@
-// Command api is the LocalBoost backend.
+// Command api is the RankingLocal backend.
 //
 // Subcommands:
 //
@@ -21,11 +21,11 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/localboost/backend/internal/auth"
-	"github.com/localboost/backend/internal/config"
-	"github.com/localboost/backend/internal/db"
-	apihttp "github.com/localboost/backend/internal/http"
-	"github.com/localboost/backend/migrations"
+	"github.com/rankinglocal/backend/internal/auth"
+	"github.com/rankinglocal/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/db"
+	apihttp "github.com/rankinglocal/backend/internal/http"
+	"github.com/rankinglocal/backend/migrations"
 )
 
 func main() {
@@ -65,6 +65,16 @@ func serve() error {
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
+
+	// On platforms without a separate migration step (e.g. Railway), apply migrations before serving.
+	if os.Getenv("MIGRATE_ON_START") == "true" {
+		mctx, mcancel := context.WithTimeout(ctx, 2*time.Minute)
+		err := migrations.Run(mctx, cfg.DatabaseURL, "up")
+		mcancel()
+		if err != nil {
+			return fmt.Errorf("migrate on start: %w", err)
+		}
+	}
 
 	pool, err := db.Connect(ctx, cfg.DatabaseURL)
 	if err != nil {

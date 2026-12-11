@@ -11,9 +11,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/localboost/backend/internal/config"
-	"github.com/localboost/backend/internal/db"
-	"github.com/localboost/backend/internal/google"
+	"github.com/rankinglocal/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/google"
 )
 
 type fakePlaces struct {
@@ -92,7 +92,7 @@ func TestAuditCreate(t *testing.T) {
 	store := &fakeStore{}
 	h := testRouter(fp, store, 10)
 
-	rec := do(h, http.MethodPost, "/api/v1/audit", `{"placeId":"p1","locale":"ru"}`)
+	rec := do(h, http.MethodPost, "/api/v1/audit", `{"placeId":"p1","locale":"ru","query":"  Kafe Thalassa ","city":"Limassol"}`)
 	if rec.Code != http.StatusOK {
 		t.Fatalf("status %d: %s", rec.Code, rec.Body)
 	}
@@ -121,6 +121,9 @@ func TestAuditCreate(t *testing.T) {
 		t.Fatalf("saved %d audits", len(store.saved))
 	}
 	s := store.saved[0]
+	if s.TypedName.String != "Kafe Thalassa" || s.TypedCity.String != "Limassol" {
+		t.Errorf("typed name/city = %q / %q", s.TypedName.String, s.TypedCity.String)
+	}
 	if s.PlaceID != "p1" || s.Score != 80 || s.Locale != "ru" || !s.IpHash.Valid || s.IpHash.String == "" {
 		t.Errorf("saved %+v", s)
 	}

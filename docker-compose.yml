@@ -30,7 +30,7 @@ services:
   migrate:
     build:
       context: ./backend
-    image: localboost-backend:dev
+    image: rankinglocal-backend:dev
     command: ["migrate", "up"]
     env_file: .env
     depends_on:
@@ -38,7 +38,7 @@ services:
         condition: service_healthy
 
   backend:
-    image: localboost-backend:dev
+    image: rankinglocal-backend:dev
     command: ["serve"]
     restart: unless-stopped
     env_file: .env
@@ -65,7 +65,7 @@ services:
         NEXT_PUBLIC_DODO_CHECKOUT_START: ${NEXT_PUBLIC_DODO_CHECKOUT_START}
         NEXT_PUBLIC_DODO_CHECKOUT_GROW: ${NEXT_PUBLIC_DODO_CHECKOUT_GROW}
         NEXT_PUBLIC_DODO_CHECKOUT_LEAD: ${NEXT_PUBLIC_DODO_CHECKOUT_LEAD}
-    image: localboost-frontend:dev
+    image: rankinglocal-frontend:dev
     restart: unless-stopped
     ports:
       - "127.0.0.1:3000:3000"

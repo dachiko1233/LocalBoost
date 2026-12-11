@@ -31,11 +31,11 @@ export function AuditFlow({ q, city }: { q: string; city: string }) {
     (candidate: Candidate) => {
       setState({ step: "auditing", candidate });
       topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-      runAudit(candidate.placeId, locale)
+      runAudit(candidate.placeId, locale, q, city)
         .then((result) => setState({ step: "result", result }))
         .catch((err) => setState({ step: "error", code: errorCode(err), failed: candidate }));
     },
-    [locale],
+    [locale, q, city],
   );
 
   useEffect(() => {

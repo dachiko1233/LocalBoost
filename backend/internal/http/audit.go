@@ -14,9 +14,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/jackc/pgx/v5/pgtype"
 
-	"github.com/localboost/backend/internal/audit"
-	"github.com/localboost/backend/internal/db"
-	"github.com/localboost/backend/internal/google"
+	"github.com/rankinglocal/backend/internal/audit"
+	"github.com/rankinglocal/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/google"
 )
 
 // AuditStore is the slice of the DB the audit endpoints need (lets tests use a fake).
@@ -74,6 +74,9 @@ func (h *auditHandlers) search(c *gin.Context) {
 type auditRequest struct {
 	PlaceID string `json:"placeId" binding:"required,max=300"`
 	Locale  string `json:"locale"`
+	// What the visitor typed in the search form; saved so the admin sees who checked.
+	Query string `json:"query" binding:"max=200"`
+	City  string `json:"city" binding:"max=100"`
 }
 
 type competitorView struct {
@@ -141,11 +144,13 @@ func (h *auditHandlers) create(c *gin.Context) {
 	}
 
 	row, err := h.store.CreateAudit(ctx, db.CreateAuditParams{
-		PlaceID: place.ID,
-		Score:   int16(result.Score),
-		Issues:  result.Issues,
-		Locale:  locale,
-		IpHash:  pgtype.Text{String: h.hashIP(c.ClientIP()), Valid: h.salt != ""},
+		PlaceID:   place.ID,
+		Score:     int16(result.Score),
+		Issues:    result.Issues,
+		Locale:    locale,
+		IpHash:    pgtype.Text{String: h.hashIP(c.ClientIP()), Valid: h.salt != ""},
+		TypedName: optText(typedName(req.Query)),
+		TypedCity: optText(strings.TrimSpace(req.City)),
 	})
 	if err != nil {
 		h.logger.ErrorContext(ctx, "save audit failed", "err", err)
@@ -166,6 +171,17 @@ func (h *auditHandlers) create(c *gin.Context) {
 		"competitors": compViews,
 	})
 }
+
+// typedName returns the business name the visitor typed (a pasted Maps link becomes its name).
+func typedName(q string) string {
+	q = strings.TrimSpace(q)
+	if name := nameFromMapsURL(q); name != "" {
+		return name
+	}
+	return q
+}
+
+func optText(s string) pgtype.Text { return pgtype.Text{String: s, Valid: s != ""} }
 
 func (h *auditHandlers) configured(c *gin.Context) bool {
 	if h.places == nil {

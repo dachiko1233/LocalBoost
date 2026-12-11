@@ -36,7 +36,7 @@ func (c Config) IsProduction() bool { return c.AppEnv == "production" }
 func Load() (Config, error) {
 	cfg := Config{
 		AppEnv:      getenv("APP_ENV", "development"),
-		AppName:     getenv("APP_NAME", "LocalBoost"),
+		AppName:     getenv("APP_NAME", "RankingLocal"),
 		Port:        getenv("PORT", "8080"),
 		DatabaseURL: os.Getenv("DATABASE_URL"),
 		FrontendURL: getenv("FRONTEND_URL", "http://localhost:3000"),

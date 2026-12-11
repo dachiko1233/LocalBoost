@@ -20,9 +20,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgtype"
 
-	"github.com/localboost/backend/internal/auth"
-	"github.com/localboost/backend/internal/config"
-	"github.com/localboost/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/auth"
+	"github.com/rankinglocal/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/db"
 )
 
 // AdminStore is the slice of the DB the admin endpoints need (lets tests use a fake).
@@ -39,6 +39,9 @@ type AdminStore interface {
 	UpdateLead(ctx context.Context, arg db.UpdateLeadParams) (db.UpdateLeadRow, error)
 	DeleteLead(ctx context.Context, id pgtype.UUID) (int64, error)
 	ExportLeads(ctx context.Context) ([]db.ExportLeadsRow, error)
+
+	ListAudits(ctx context.Context, arg db.ListAuditsParams) ([]db.ListAuditsRow, error)
+	CountAudits(ctx context.Context) (int64, error)
 }
 
 const (
@@ -90,6 +93,7 @@ func (h *adminHandlers) register(v1 *gin.RouterGroup) {
 	in.GET("/leads/:id", h.getLead)
 	in.PATCH("/leads/:id", h.updateLead)
 	in.DELETE("/leads/:id", h.deleteLead)
+	in.GET("/audits", h.listAudits)
 }
 
 // --- middleware ---
@@ -299,6 +303,46 @@ func (h *adminHandlers) listLeads(c *gin.Context) {
 	c.JSON(http.StatusOK, gin.H{
 		"leads": items, "total": total, "page": page, "pageSize": leadsPageSize, "counts": counts,
 	})
+}
+
+type auditListItem struct {
+	ID        string   `json:"id"`
+	TypedName *string  `json:"typedName"`
+	TypedCity *string  `json:"typedCity"`
+	Score     int      `json:"score"`
+	Issues    []string `json:"issues"`
+	Locale    string   `json:"locale"`
+	MapsURL   string   `json:"mapsUrl"`
+	CreatedAt string   `json:"createdAt"`
+}
+
+// GET /admin/audits?page=  every free check run on the site, newest first.
+func (h *adminHandlers) listAudits(c *gin.Context) {
+	page, err := strconv.Atoi(c.DefaultQuery("page", "1"))
+	if err != nil || page < 1 || page > 100000 {
+		page = 1
+	}
+	ctx := c.Request.Context()
+	rows, err := h.store.ListAudits(ctx, db.ListAuditsParams{Lim: leadsPageSize, Off: int32((page - 1) * leadsPageSize)})
+	if err != nil {
+		h.internal(c, "list audits", err)
+		return
+	}
+	total, err := h.store.CountAudits(ctx)
+	if err != nil {
+		h.internal(c, "count audits", err)
+		return
+	}
+	items := make([]auditListItem, 0, len(rows))
+	for _, r := range rows {
+		items = append(items, auditListItem{
+			ID: uuidString(r.ID), TypedName: textPtr(r.TypedName), TypedCity: textPtr(r.TypedCity),
+			Score: int(r.Score), Issues: r.Issues, Locale: r.Locale,
+			MapsURL:   "https://www.google.com/maps/place/?q=place_id:" + url.QueryEscape(r.PlaceID),
+			CreatedAt: timeString(r.CreatedAt),
+		})
+	}
+	c.JSON(http.StatusOK, gin.H{"audits": items, "total": total, "page": page, "pageSize": leadsPageSize})
 }
 
 type leadAudit struct {

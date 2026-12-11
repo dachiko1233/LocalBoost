@@ -1,4 +1,5 @@
-import { Languages, User } from "lucide-react";
+import Image from "next/image";
+import { Languages } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { section, sectionTitle } from "@/lib/ui";
 
@@ -8,20 +9,19 @@ export function About() {
   return (
     <section id="about" className={section} aria-labelledby="about-title">
       <div className="container-page grid items-center gap-12 md:grid-cols-[340px_1fr] md:gap-20">
-        {/* Arch-shaped photo frame; swap the placeholder for <Image> when the photo is ready. */}
-        <div className="relative mx-auto w-full max-w-[340px]">
-          <div
-            aria-hidden="true"
-            className="absolute -inset-3 translate-x-4 translate-y-4 rounded-t-full rounded-b-[28px] bg-wheat"
-          />
-          <div
-            role="img"
-            aria-label={t("photoAlt")}
-            className="relative grid aspect-[4/5] w-full place-items-center rounded-t-full rounded-b-[28px] border-2 border-dashed border-line-strong bg-paper-2 text-muted"
-          >
-            <User className="size-20" aria-hidden />
+        {/* Printed-snapshot look: white border, soft shadow, slight tilt that settles on hover. */}
+        <figure className="mx-auto w-full max-w-[340px] -rotate-2 rounded-[6px] bg-white p-3 pb-4 shadow-[0_2px_4px_rgb(28_26_23/0.08),0_18px_40px_-16px_rgb(28_26_23/0.35)] ring-1 ring-line transition-transform duration-500 ease-out hover:rotate-0 motion-reduce:transition-none">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[3px] bg-paper-2">
+            <Image
+              src="/dachi.jpg"
+              alt={t("photoAlt")}
+              fill
+              sizes="(min-width: 768px) 340px, 100vw"
+              className="object-cover object-[45%_30%]"
+            />
           </div>
-        </div>
+          <figcaption className="mt-3 text-center text-[15px] font-semibold text-ink">{t("photoAlt")}</figcaption>
+        </figure>
         <div>
           <h2 id="about-title" className={sectionTitle}>
             {t("title")}

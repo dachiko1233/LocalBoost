@@ -1,4 +1,4 @@
-module github.com/localboost/backend
+module github.com/rankinglocal/backend
 
 go 1.27.4
 

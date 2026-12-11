@@ -15,9 +15,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgtype"
 
-	"github.com/localboost/backend/internal/auth"
-	"github.com/localboost/backend/internal/config"
-	"github.com/localboost/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/auth"
+	"github.com/rankinglocal/backend/internal/config"
+	"github.com/rankinglocal/backend/internal/db"
 )
 
 // fakeAdminStore keeps sessions and leads in memory.
@@ -128,6 +128,12 @@ func (f *fakeAdminStore) DeleteLead(_ context.Context, id pgtype.UUID) (int64, e
 	delete(f.leads, id)
 	return 1, nil
 }
+
+func (f *fakeAdminStore) ListAudits(context.Context, db.ListAuditsParams) ([]db.ListAuditsRow, error) {
+	return []db.ListAuditsRow{}, nil
+}
+
+func (f *fakeAdminStore) CountAudits(context.Context) (int64, error) { return 0, nil }
 
 func (f *fakeAdminStore) ExportLeads(context.Context) ([]db.ExportLeadsRow, error) {
 	f.mu.Lock()

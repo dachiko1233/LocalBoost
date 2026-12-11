@@ -50,6 +50,19 @@ export type LeadDetail = {
   } | null;
 };
 
+export type AuditListItem = {
+  id: string;
+  typedName: string | null;
+  typedCity: string | null;
+  score: number;
+  issues: string[];
+  locale: string;
+  mapsUrl: string;
+  createdAt: string;
+};
+
+export type AuditList = { audits: AuditListItem[]; total: number; page: number; pageSize: number };
+
 /** Thrown when the session is missing or expired; pages redirect to the login screen. */
 export class UnauthorizedError extends ApiError {}
 
@@ -101,5 +114,6 @@ export const adminApi = {
     }),
   deleteLead: (id: string) =>
     request<void>(`/leads/${encodeURIComponent(id)}`, { method: "DELETE" }),
+  audits: (page: number) => request<AuditList>(`/audits?page=${page}`),
   exportUrl: `${site.apiUrl}/admin/leads/export.csv`,
 };

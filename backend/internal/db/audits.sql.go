@@ -11,18 +11,31 @@ import (
 	"github.com/jackc/pgx/v5/pgtype"
 )
 
+const countAudits = `-- name: CountAudits :one
+SELECT count(*) FROM audits
+`
+
+func (q *Queries) CountAudits(ctx context.Context) (int64, error) {
+	row := q.db.QueryRow(ctx, countAudits)
+	var count int64
+	err := row.Scan(&count)
+	return count, err
+}
+
 const createAudit = `-- name: CreateAudit :one
-INSERT INTO audits (place_id, score, issues, locale, ip_hash)
-VALUES ($1, $2, $3, $4, $5)
+INSERT INTO audits (place_id, score, issues, locale, ip_hash, typed_name, typed_city)
+VALUES ($1, $2, $3, $4, $5, $6, $7)
 RETURNING id, created_at
 `
 
 type CreateAuditParams struct {
-	PlaceID string      `json:"place_id"`
-	Score   int16       `json:"score"`
-	Issues  []string    `json:"issues"`
-	Locale  string      `json:"locale"`
-	IpHash  pgtype.Text `json:"ip_hash"`
+	PlaceID   string      `json:"place_id"`
+	Score     int16       `json:"score"`
+	Issues    []string    `json:"issues"`
+	Locale    string      `json:"locale"`
+	IpHash    pgtype.Text `json:"ip_hash"`
+	TypedName pgtype.Text `json:"typed_name"`
+	TypedCity pgtype.Text `json:"typed_city"`
 }
 
 type CreateAuditRow struct {
@@ -30,7 +43,8 @@ type CreateAuditRow struct {
 	CreatedAt pgtype.Timestamptz `json:"created_at"`
 }
 
-// Only place_id, score and issue codes are stored (Google Maps Platform Terms).
+// From Google only place_id, score and issue codes are stored (Google Maps Platform Terms).
+// typed_name / typed_city are what the visitor typed themselves.
 func (q *Queries) CreateAudit(ctx context.Context, arg CreateAuditParams) (CreateAuditRow, error) {
 	row := q.db.QueryRow(ctx, createAudit,
 		arg.PlaceID,
@@ -38,6 +52,8 @@ func (q *Queries) CreateAudit(ctx context.Context, arg CreateAuditParams) (Creat
 		arg.Issues,
 		arg.Locale,
 		arg.IpHash,
+		arg.TypedName,
+		arg.TypedCity,
 	)
 	var i CreateAuditRow
 	err := row.Scan(&i.ID, &i.CreatedAt)
@@ -71,4 +87,56 @@ func (q *Queries) GetAudit(ctx context.Context, id pgtype.UUID) (GetAuditRow, er
 		&i.CreatedAt,
 	)
 	return i, err
+}
+
+const listAudits = `-- name: ListAudits :many
+SELECT id, place_id, score, issues, locale, typed_name, typed_city, created_at
+FROM audits
+ORDER BY created_at DESC
+LIMIT $2::int OFFSET $1::int
+`
+
+type ListAuditsParams struct {
+	Off int32 `json:"off"`
+	Lim int32 `json:"lim"`
+}
+
+type ListAuditsRow struct {
+	ID        pgtype.UUID        `json:"id"`
+	PlaceID   string             `json:"place_id"`
+	Score     int16              `json:"score"`
+	Issues    []string           `json:"issues"`
+	Locale    string             `json:"locale"`
+	TypedName pgtype.Text        `json:"typed_name"`
+	TypedCity pgtype.Text        `json:"typed_city"`
+	CreatedAt pgtype.Timestamptz `json:"created_at"`
+}
+
+func (q *Queries) ListAudits(ctx context.Context, arg ListAuditsParams) ([]ListAuditsRow, error) {
+	rows, err := q.db.Query(ctx, listAudits, arg.Off, arg.Lim)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	items := []ListAuditsRow{}
+	for rows.Next() {
+		var i ListAuditsRow
+		if err := rows.Scan(
+			&i.ID,
+			&i.PlaceID,
+			&i.Score,
+			&i.Issues,
+			&i.Locale,
+			&i.TypedName,
+			&i.TypedCity,
+			&i.CreatedAt,
+		); err != nil {
+			return nil, err
+		}
+		items = append(items, i)
+	}
+	if err := rows.Err(); err != nil {
+		return nil, err
+	}
+	return items, nil
 }

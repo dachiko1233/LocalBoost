@@ -1,4 +1,4 @@
-# LocalBoost
+# RankingLocal
 
 Marketing website + free Google visibility audit for local businesses in Cyprus.
 See `PROJECT_BRIEF.md` for the full spec and `VERSIONS.md` for pinned versions.

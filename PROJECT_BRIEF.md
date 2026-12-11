@@ -1,4 +1,4 @@
-# Project Brief: LocalBoost — Local Visibility Platform (MVP)
+# Project Brief: RankingLocal — Local Visibility Platform (MVP)
 
 > This document is the build brief for an AI coding assistant (Claude Code).
 > Read it fully before writing any code. Work in the phases described in section 15 and **stop for review after each phase**.
@@ -19,7 +19,7 @@ The platform has two parts:
 - **Part 1: Public marketing website + free audit tool (THIS MVP).** Attracts business owners and turns them into leads.
 - **Part 2: Client dashboard (LATER, do not build yet).** See section 14.
 
-Product name: **`LocalBoost`**. Keep it in one config constant so it can be renamed easily.
+Product name: **`RankingLocal`**. Keep it in one config constant so it can be renamed easily.
 
 ---
 
@@ -220,7 +220,7 @@ All text/background pairs above meet WCAG AA (verify any new pair: ≥4.5:1 for 
 - Touch targets ≥ 44px. No gradient washes.
 
 ### 6.2 Sections, top to bottom
-1. **Header**: logo (map-pin icon in a sea-colored rounded square + "LocalBoost"), nav (Services, How it works, Pricing, FAQ), language switch pill (EN / ΕΛ / РУ), terracotta CTA "Free check". Mobile: collapsible menu.
+1. **Header**: logo (map-pin icon in a sea-colored rounded square + "RankingLocal"), nav (Services, How it works, Pricing, FAQ), language switch pill (EN / ΕΛ / РУ), terracotta CTA "Free check". Mobile: collapsible menu.
 2. **Hero**: badge "For cafés, restaurants, salons, clinics and shops in Cyprus"; H1 "Get found on Google Maps **and in AI search.**" (second part in terracotta); subtext about locals and tourists searching "best coffee near me" or asking ChatGPT; buttons **Free visibility check** (terracotta, primary) and **Chat on WhatsApp** (outline); microcopy "Free · takes 30 seconds · no sign-up needed". Right side: phone illustration (pure HTML/CSS, generic map + listing card for a fictional "Kafé Thalassa", clearly labeled "Example listing") and a small floating card with an AI-answer snippet. Do not copy Google's UI exactly; keep it generic.
 3. **Problem**: "A tourist in Limassol searches 'best coffee near me'. Who shows up first — you, or the place next door?" + short paragraph + 4 pain points with ✕ icons (no hours / wrong phone, old blurry photos, unanswered reviews, never recommended by AI).
 4. **Services**: 3 cards (Google Maps profile, Genuine reviews, AI search visibility) + "Coming soon: websites, social media and chatbots."
@@ -315,7 +315,7 @@ Indexes: `leads(status, created_at desc)`, `audits(created_at)`.
 ```
 # general
 APP_ENV=development
-APP_NAME=LocalBoost
+APP_NAME=RankingLocal
 FRONTEND_URL=http://localhost:3000
 BACKEND_URL=http://localhost:8080
 
@@ -331,7 +331,7 @@ RATE_LIMIT_AUDIT_PER_HOUR=10
 
 # email
 EMAIL_PROVIDER=smtp            # smtp (dev, Mailpit) | resend (production) | log
-EMAIL_FROM="LocalBoost <hello@example.com>"
+EMAIL_FROM="RankingLocal <hello@example.com>"
 NOTIFY_EMAIL=
 RESEND_API_KEY=
 SMTP_HOST=mailpit

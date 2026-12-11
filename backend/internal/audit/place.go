@@ -1,6 +1,6 @@
 package audit
 
-import "github.com/localboost/backend/internal/google"
+import "github.com/rankinglocal/backend/internal/google"
 
 // InputFromPlace turns Places data into scoring input.
 //

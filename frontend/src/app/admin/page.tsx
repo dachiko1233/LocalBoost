@@ -149,6 +149,12 @@ export default function AdminLeadsPage() {
         <div>
           <p className="text-sm font-medium text-muted">{hello}</p>
           <h1 className="mt-0.5 text-3xl font-extrabold tracking-tight sm:text-4xl">Leads</h1>
+          <Link
+            href="/admin/checks"
+            className="mt-1 inline-block text-sm font-medium text-leaf underline-offset-2 hover:underline lg:hidden"
+          >
+            Free checks →
+          </Link>
         </div>
         <a
           href={adminApi.exportUrl}
