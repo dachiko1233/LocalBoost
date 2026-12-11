@@ -344,5 +344,45 @@
       "ask": "Ask us about new photos",
       "askMessage": "Hi! I checked {name} and my Google photos are missing: {list}. Can you help?"
     }
+  },
+  "landing": {
+    "home": "Home",
+    "cityEyebrow": "Local SEO · {city}",
+    "industryEyebrow": "Who we help",
+    "cityMetaTitle": "Google Maps & AI search for businesses {in}",
+    "cityMetaDescription": "We get cafés, restaurants, salons, clinics and shops {in} found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from {price} a month.",
+    "cityH1": "Get found on Google Maps {in}",
+    "industryMetaTitle": "Google Maps & AI visibility {for}",
+    "industryMetaDescription": "Your Google Maps profile, genuine reviews and AI recommendations {for}, done for you every month. In English, Greek or Russian. Plans from {price} a month.",
+    "industryH1": "More customers from Google Maps {for}",
+    "citySearchesTitle": "What people search for {in}",
+    "industrySearchesTitle": "What your customers search for",
+    "searchesNote": "Typical searches. We make sure your profile is a good answer to them.",
+    "areasTitle": "Areas we cover",
+    "checklistTitle": "What we set up on your profile",
+    "servicesTitle": "What you get every month",
+    "industriesTitle": "Businesses we work with",
+    "citiesTitle": "Cities we cover",
+    "pricingLine": "Plans from {price} a month.",
+    "seePricing": "See pricing",
+    "breadcrumb": "Breadcrumb"
+  },
+  "blog": {
+    "title": "Blog",
+    "metaTitle": "Blog: Google Maps, reviews and AI search for local businesses",
+    "description": "Practical guides for local business owners: Google Maps profiles, genuine reviews and getting recommended by ChatGPT and Gemini.",
+    "intro": "Short, practical guides for owners. No jargon, nothing you need to buy.",
+    "readMore": "Read the article",
+    "by": "By {author}",
+    "updated": "Updated {date}",
+    "readingTime": "{minutes} min read",
+    "allPosts": "All articles",
+    "empty": "No articles in this language yet."
+  },
+  "footerNav": {
+    "cities": "Cities",
+    "industries": "Who we help",
+    "blog": "Blog",
+    "company": "Company"
   }
 }

@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   output: "standalone",
   poweredByHeader: false,
   reactStrictMode: true,
+  // Read from disk by the blog and OG image code; keep them in the standalone bundle too.
+  outputFileTracingIncludes: { "/**": ["./content/**/*", "./assets/fonts/*"] },
   // When API_PROXY_TARGET is set (production), the browser calls /api/v1 on this same origin and
   // Next forwards it to the backend. Same-origin keeps the admin session cookie first-party.
   async rewrites() {

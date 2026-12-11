@@ -340,5 +340,45 @@
       "ask": "Спросить про новые фото",
       "askMessage": "Здравствуйте! Я проверил(а) {name}, и в моих фото в Google не хватает: {list}. Поможете?"
     }
+  },
+  "landing": {
+    "home": "Главная",
+    "cityEyebrow": "Локальное SEO · {city}",
+    "industryEyebrow": "Кому мы помогаем",
+    "cityMetaTitle": "Google Maps и AI-поиск для бизнеса {in}",
+    "cityMetaDescription": "Помогаем кафе, ресторанам, салонам, клиникам и магазинам {in} попасть в Google Maps, получать настоящие отзывы и рекомендации от ChatGPT и Gemini. Тарифы от {price} в месяц.",
+    "cityH1": "Ваш бизнес на Google Maps {in}",
+    "industryMetaTitle": "Google Maps и рекомендации AI {for}",
+    "industryMetaDescription": "Профиль в Google Maps, настоящие отзывы и рекомендации AI {for} — каждый месяц делаем всё за вас. На английском, греческом или русском. Тарифы от {price} в месяц.",
+    "industryH1": "Больше клиентов из Google Maps {for}",
+    "citySearchesTitle": "Что ищут люди {in}",
+    "industrySearchesTitle": "Что ищут ваши клиенты",
+    "searchesNote": "Типичные запросы. Мы делаем так, чтобы ваш профиль был хорошим ответом на них.",
+    "areasTitle": "Районы, где мы работаем",
+    "checklistTitle": "Что мы настраиваем в вашем профиле",
+    "servicesTitle": "Что вы получаете каждый месяц",
+    "industriesTitle": "С кем мы работаем",
+    "citiesTitle": "Города, где мы работаем",
+    "pricingLine": "Тарифы от {price} в месяц.",
+    "seePricing": "Смотреть тарифы",
+    "breadcrumb": "Навигационная цепочка"
+  },
+  "blog": {
+    "title": "Блог",
+    "metaTitle": "Блог: Google Maps, отзывы и AI-поиск для местного бизнеса",
+    "description": "Практические руководства для владельцев местного бизнеса: профиль в Google Maps, настоящие отзывы и рекомендации от ChatGPT и Gemini.",
+    "intro": "Короткие практические руководства для владельцев. Без жаргона и без необходимости что-то покупать.",
+    "readMore": "Читать статью",
+    "by": "Автор: {author}",
+    "updated": "Обновлено {date}",
+    "readingTime": "{minutes} мин чтения",
+    "allPosts": "Все статьи",
+    "empty": "На этом языке статей пока нет."
+  },
+  "footerNav": {
+    "cities": "Города",
+    "industries": "Кому мы помогаем",
+    "blog": "Блог",
+    "company": "Компания"
   }
 }

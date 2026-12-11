@@ -36,14 +36,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Omit<Props, "children">): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
+  // Defaults only; every indexable page sets its own canonical, hreflang and OpenGraph via pageMetadata().
   return {
     metadataBase: new URL(site.url),
-    title: t("title"),
+    title: { default: t("title"), template: `%s · ${site.name}` },
     description: t("description"),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
-    },
+    applicationName: site.name,
+    openGraph: { siteName: site.name, type: "website" },
+    twitter: { card: "summary_large_image" },
   };
 }
 

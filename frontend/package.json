@@ -14,9 +14,12 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
+    "@mdx-js/mdx": "3.1.1",
+    "gray-matter": "4.0.3",
     "lucide-react": "1.74.0",
     "next": "16.4.6",
     "next-intl": "4.15.1",

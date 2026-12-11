@@ -20,7 +20,7 @@
   --color-clay-tint: #fde4df;
   --color-clay-light: #f6b2a6;
   --color-wheat: #ffd84d;
-  --color-whatsapp: #1e8a4c;
+  --color-whatsapp: #1a7d45; /* 5.2:1 with white text (WCAG AA) */
   --color-whatsapp-tint: #dcefe3;
   --color-star: #f5a623;
 
@@ -33,7 +33,8 @@
 
 @theme inline {
   --font-sans: var(--font-poppins), var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-poppins), var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
+  --font-display:
+    var(--font-poppins), var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
 }
 
 @utility container-page {
@@ -63,14 +64,16 @@
 @utility awning {
   height: 52px;
   background:
-    repeating-linear-gradient(90deg, var(--color-clay) 0 48px, var(--color-paper-2) 48px 96px)
-      top / 100% 12px no-repeat,
-    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='40' viewBox='0 0 96 40'><path d='M0 0H48V16A24 24 0 0 1 0 16Z' fill='%23d33d27'/><path d='M48 0H96V16A24 24 0 0 1 48 16Z' fill='%23eef0ec'/></svg>") 0 12px / 96px 40px repeat-x;
+    repeating-linear-gradient(90deg, var(--color-clay) 0 48px, var(--color-paper-2) 48px 96px) top /
+      100% 12px no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='40' viewBox='0 0 96 40'><path d='M0 0H48V16A24 24 0 0 1 0 16Z' fill='%23d33d27'/><path d='M48 0H96V16A24 24 0 0 1 48 16Z' fill='%23eef0ec'/></svg>")
+      0 12px / 96px 40px repeat-x;
 }
 
 /* Torn-receipt zigzag along the bottom edge. */
 @utility receipt-edge {
-  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% /
+    18px 100%;
   mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
 }
 

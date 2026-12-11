@@ -21,3 +21,14 @@ export const plans: readonly Plan[] = [
 ];
 
 export const currency = "EUR";
+
+/** Lowest plan price, formatted for the locale ("€39"), or "" when no price is set. */
+export function fromPrice(locale: string): string {
+  const prices = plans.map((p) => p.price).filter((p): p is number => p !== null);
+  if (!prices.length) return "";
+  return new Intl.NumberFormat(locale, {
+    style: "currency",
+    currency,
+    maximumFractionDigits: 0,
+  }).format(Math.min(...prices));
+}
