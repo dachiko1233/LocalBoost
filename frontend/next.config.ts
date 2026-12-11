@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import createNextIntlPlugin from "next-intl/plugin";
+import { normalizeSiteUrl, productionSiteUrl } from "./src/lib/site";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
@@ -18,4 +20,21 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default withNextIntl(nextConfig);
+// NEXT_PUBLIC_SITE_URL is baked into every canonical/OG/sitemap URL at build time. A wrong value
+// (e.g. the *.up.railway.app domain) silently tells Google the canonical site is elsewhere, so
+// refuse to build production with anything but the real domain.
+function assertProductionSiteUrl() {
+  const raw = process.env.NEXT_PUBLIC_SITE_URL;
+  if (normalizeSiteUrl(raw) !== productionSiteUrl) {
+    throw new Error(
+      `NEXT_PUBLIC_SITE_URL must be "${productionSiteUrl}" for a production build, got ${
+        raw === undefined ? "nothing (unset)" : `"${raw}"`
+      }. Set it on the frontend service (it is a build-time variable) and rebuild.`,
+    );
+  }
+}
+
+export default function config(phase: string): NextConfig {
+  if (phase === PHASE_PRODUCTION_BUILD) assertProductionSiteUrl();
+  return withNextIntl(nextConfig);
+}
