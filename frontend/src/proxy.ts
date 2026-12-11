@@ -12,8 +12,22 @@ const canonical = new URL(site.url);
 // Pages only: not API proxying, admin, Next internals, or files with an extension.
 const pageRoute = /^\/(?!api(?:\/|$)|admin(?:\/|$)|_next|_vercel)(?!.*\.[^/]*$).*$/;
 
-// Railway's deploy healthcheck calls the container with this Host and needs a 2xx, not a redirect.
-const exemptHosts = new Set(["healthcheck.railway.app"]);
+// Never redirected:
+// - Railway's deploy healthcheck, which needs a 2xx;
+// - the server's own bind/loopback addresses. next/image fetches local files like /dachi.jpg from
+//   its own server with X-Forwarded-Host set to HOSTNAME (0.0.0.0 in Docker); a 301 there breaks
+//   every optimized image. Public traffic always arrives with the real domain from the edge.
+const exemptHosts = new Set([
+  "healthcheck.railway.app",
+  "0.0.0.0",
+  "localhost",
+  "127.0.0.1",
+  "[::1]",
+  ...(process.env.HOSTNAME ? [process.env.HOSTNAME.toLowerCase()] : []),
+]);
+
+/** "host:port" → "host", keeping bracketed IPv6 literals intact. */
+const hostname = (host: string) => host.replace(/:\d+$/, "");
 
 function requestHost(req: NextRequest): string {
   const raw = req.headers.get("x-forwarded-host") ?? req.headers.get("host") ?? "";
@@ -23,7 +37,7 @@ function requestHost(req: NextRequest): string {
 export default function proxy(req: NextRequest) {
   if (process.env.NODE_ENV === "production") {
     const host = requestHost(req);
-    if (host && host !== canonical.host && !exemptHosts.has(host.split(":")[0] ?? host)) {
+    if (host && host !== canonical.host && !exemptHosts.has(hostname(host))) {
       const target = new URL(req.nextUrl.pathname + req.nextUrl.search, canonical.origin);
       return NextResponse.redirect(target, 301);
     }
