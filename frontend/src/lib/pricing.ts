@@ -10,7 +10,10 @@ export type Plan = {
   price: number | null;
   billing: "once" | "monthly";
   featured: boolean;
-  /** Dodo Payments checkout link for this plan; empty hides the Subscribe button. */
+  /**
+   * NEXT_PUBLIC_DODO_CHECKOUT_<PLAN>: a Dodo product ID ("pdt_…", checkout created by our backend)
+   * or a full Dodo payment link. Empty: "Get started" opens WhatsApp instead.
+   */
   checkoutUrl: string;
 };
 
@@ -21,6 +24,15 @@ export const plans: readonly Plan[] = [
 ];
 
 export const currency = "EUR";
+
+/** Where "Get started" sends the visitor to pay, or "" when the plan has no checkout. */
+export function checkoutHref(plan: Plan, locale: string): string {
+  const v = plan.checkoutUrl;
+  if (v.startsWith("https://")) return v;
+  // The backend turns the product ID into a Dodo checkout session and redirects to it.
+  if (v.startsWith("pdt_")) return `${site.apiUrl}/checkout/${plan.id}?locale=${locale}`;
+  return "";
+}
 
 /** Lowest plan price, formatted for the locale ("€39"), or "" when no price is set. */
 export function fromPrice(locale: string): string {

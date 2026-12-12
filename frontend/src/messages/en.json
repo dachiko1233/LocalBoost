@@ -391,5 +391,24 @@
     "industries": "Who we help",
     "blog": "Blog",
     "company": "Company"
+  },
+  "thanks": {
+    "metaTitle": "Thank you",
+    "success": {
+      "title": "Thank you! Your plan is active.",
+      "body": "Your payment went through. We'll message you the same day to get started, on WhatsApp or by email."
+    },
+    "failed": {
+      "title": "The payment didn't go through",
+      "body": "You can try again from the prices, or message us and we'll sort it out together."
+    },
+    "unavailable": {
+      "title": "Online payment isn't available right now",
+      "body": "Message us on WhatsApp and we'll send you a payment link and get you started."
+    },
+    "whatsapp": "Message us on WhatsApp",
+    "prices": "Back to prices",
+    "home": "Back to home",
+    "whatsappMessage": "Hi! I'd like to start a RankingLocal plan."
   }
 }

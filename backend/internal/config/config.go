@@ -34,6 +34,8 @@ type Config struct {
 	DodoAPIKey        string
 	DodoWebhookSecret string
 	DodoMode          string // "test" or "live": picks the API base URL
+	// Dodo product ID per pricing plan ("start", "grow", "lead"); a plan with an ID gets a checkout.
+	DodoProducts map[string]string
 }
 
 // AdminEnabled reports whether admin login is configured.
@@ -59,6 +61,7 @@ func Load() (Config, error) {
 		DodoAPIKey:        strings.TrimSpace(os.Getenv("DODO_API_KEY")),
 		DodoWebhookSecret: strings.TrimSpace(os.Getenv("DODO_WEBHOOK_SECRET")),
 		DodoMode:          strings.TrimSpace(os.Getenv("DODO_ENVIRONMENT")),
+		DodoProducts:      dodoProducts(),
 	}
 	limit, err := strconv.Atoi(getenv("RATE_LIMIT_AUDIT_PER_HOUR", "10"))
 	if err != nil || limit < 1 {
@@ -130,6 +133,25 @@ func (c Config) validate() error {
 		return fmt.Errorf("invalid config: %w", err)
 	}
 	return nil
+}
+
+// dodoProducts reads DODO_PRODUCT_<PLAN>, or else a product ID ("pdt_…") put in the frontend's
+// NEXT_PUBLIC_DODO_CHECKOUT_<PLAN>, so one value in .env is enough locally.
+func dodoProducts() map[string]string {
+	out := map[string]string{}
+	for _, plan := range []string{"start", "grow", "lead"} {
+		up := strings.ToUpper(plan)
+		id := strings.TrimSpace(os.Getenv("DODO_PRODUCT_" + up))
+		if id == "" {
+			if v := strings.TrimSpace(os.Getenv("NEXT_PUBLIC_DODO_CHECKOUT_" + up)); strings.HasPrefix(v, "pdt_") {
+				id = v
+			}
+		}
+		if id != "" {
+			out[plan] = id
+		}
+	}
+	return out
 }
 
 func getenv(key, fallback string) string {

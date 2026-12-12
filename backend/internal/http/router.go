@@ -30,6 +30,7 @@ type Deps struct {
 
 	Payments PaymentStore        // nil (or no DODO_WEBHOOK_SECRET) disables the Dodo webhook (503)
 	DodoAPI  SubscriptionFetcher // nil: subscription state comes from the webhook payload
+	Checkout CheckoutCreator     // nil: "Get started" can't open a Dodo checkout
 }
 
 func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.Handler {
@@ -51,7 +52,8 @@ func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.
 		if cfg.DodoMode == "live" {
 			base = dodo.LiveBaseURL
 		}
-		deps.DodoAPI = dodo.NewClient(cfg.DodoAPIKey, base)
+		client := dodo.NewClient(cfg.DodoAPIKey, base)
+		deps.DodoAPI, deps.Checkout = client, client
 		logger.Info("Dodo API enabled", "mode", cfg.DodoMode)
 	}
 	return newRouter(cfg, logger, deps)
@@ -90,6 +92,9 @@ func newRouter(cfg config.Config, logger *slog.Logger, deps Deps) *gin.Engine {
 	}
 	// Configure in Dodo: Developer → Webhooks → https://rankinglocal.co/api/v1/webhooks/dodo
 	v1.POST("/webhooks/dodo", ph.webhook)
+
+	ch := &checkoutHandlers{logger: logger, api: deps.Checkout, products: cfg.DodoProducts, frontendURL: cfg.FrontendURL}
+	v1.GET("/checkout/:plan", newIPLimiter(30).middleware(), ch.start)
 
 	return r
 }
