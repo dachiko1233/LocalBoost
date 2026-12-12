@@ -25,9 +25,8 @@ export function Footer() {
       title: tn("company"),
       links: [
         { href: "/blog", label: tb("title") },
-        // TODO: /privacy and /terms pages don't exist yet; not prefetched so they don't 404 in the console.
-        { href: "/privacy", label: t("privacy"), prefetch: false },
-        { href: "/terms", label: t("terms"), prefetch: false },
+        { href: "/privacy", label: t("privacy") },
+        { href: "/terms", label: t("terms") },
         { href: "/#contact", label: t("contact") },
       ],
     },
@@ -48,11 +47,7 @@ export function Footer() {
             <ul className="mt-4 space-y-1 text-[15px] font-medium">
               {col.links.map((l) => (
                 <li key={l.href}>
-                  <Link
-                    href={l.href}
-                    prefetch={"prefetch" in l ? l.prefetch : undefined}
-                    className="inline-flex min-h-8 items-center hover:text-white"
-                  >
+                  <Link href={l.href} className="inline-flex min-h-8 items-center hover:text-white">
                     {l.label}
                   </Link>
                 </li>

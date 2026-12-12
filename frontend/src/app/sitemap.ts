@@ -27,6 +27,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const pages: Page[] = [
     { path: "/", priority: 1 },
     { path: "/blog", priority: 0.6 },
+    { path: "/privacy", priority: 0.2 },
+    { path: "/terms", priority: 0.2 },
     ...cities.map((c) => ({ path: `/cities/${c.slug}`, priority: 0.8 })),
     ...industries.map((i) => ({ path: `/industries/${i.slug}`, priority: 0.8 })),
   ];
