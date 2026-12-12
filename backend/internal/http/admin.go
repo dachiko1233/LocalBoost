@@ -42,6 +42,10 @@ type AdminStore interface {
 
 	ListAudits(ctx context.Context, arg db.ListAuditsParams) ([]db.ListAuditsRow, error)
 	CountAudits(ctx context.Context) (int64, error)
+
+	ListSubscriptions(ctx context.Context, arg db.ListSubscriptionsParams) ([]db.ListSubscriptionsRow, error)
+	CountSubscriptions(ctx context.Context) (int64, error)
+	ListPaymentEvents(ctx context.Context, lim int32) ([]db.ListPaymentEventsRow, error)
 }
 
 const (
@@ -94,6 +98,7 @@ func (h *adminHandlers) register(v1 *gin.RouterGroup) {
 	in.PATCH("/leads/:id", h.updateLead)
 	in.DELETE("/leads/:id", h.deleteLead)
 	in.GET("/audits", h.listAudits)
+	in.GET("/subscriptions", h.listSubscriptions)
 }
 
 // --- middleware ---

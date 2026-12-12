@@ -43,3 +43,26 @@ type Lead struct {
 	CreatedAt    pgtype.Timestamptz `json:"created_at"`
 	UpdatedAt    pgtype.Timestamptz `json:"updated_at"`
 }
+
+type PaymentEvent struct {
+	WebhookID  string             `json:"webhook_id"`
+	Type       string             `json:"type"`
+	Payload    []byte             `json:"payload"`
+	ReceivedAt pgtype.Timestamptz `json:"received_at"`
+}
+
+type Subscription struct {
+	SubscriptionID  string             `json:"subscription_id"`
+	CustomerID      string             `json:"customer_id"`
+	CustomerEmail   string             `json:"customer_email"`
+	CustomerName    string             `json:"customer_name"`
+	ProductID       string             `json:"product_id"`
+	Status          string             `json:"status"`
+	Amount          int32              `json:"amount"`
+	Currency        string             `json:"currency"`
+	NextBillingDate pgtype.Timestamptz `json:"next_billing_date"`
+	CancelledAt     pgtype.Timestamptz `json:"cancelled_at"`
+	StateAt         pgtype.Timestamptz `json:"state_at"`
+	CreatedAt       pgtype.Timestamptz `json:"created_at"`
+	UpdatedAt       pgtype.Timestamptz `json:"updated_at"`
+}

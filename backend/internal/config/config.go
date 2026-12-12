@@ -9,6 +9,8 @@ import (
 	"os"
 	"strconv"
 	"strings"
+
+	"github.com/rankinglocal/backend/internal/dodo"
 )
 
 type Config struct {
@@ -26,6 +28,12 @@ type Config struct {
 	AdminEmail        string
 	AdminPasswordHash string
 	SessionSecret     string
+
+	// Dodo Payments. An empty DodoWebhookSecret disables the webhook (503); an empty DodoAPIKey
+	// stores subscription state from the webhook payload instead of re-reading it from the API.
+	DodoAPIKey        string
+	DodoWebhookSecret string
+	DodoMode          string // "test" or "live": picks the API base URL
 }
 
 // AdminEnabled reports whether admin login is configured.
@@ -47,12 +55,29 @@ func Load() (Config, error) {
 		AdminEmail:        os.Getenv("ADMIN_EMAIL"),
 		AdminPasswordHash: os.Getenv("ADMIN_PASSWORD_HASH"),
 		SessionSecret:     os.Getenv("SESSION_SECRET"),
+
+		DodoAPIKey:        strings.TrimSpace(os.Getenv("DODO_API_KEY")),
+		DodoWebhookSecret: strings.TrimSpace(os.Getenv("DODO_WEBHOOK_SECRET")),
+		DodoMode:          strings.TrimSpace(os.Getenv("DODO_ENVIRONMENT")),
 	}
 	limit, err := strconv.Atoi(getenv("RATE_LIMIT_AUDIT_PER_HOUR", "10"))
 	if err != nil || limit < 1 {
 		return cfg, fmt.Errorf("invalid config: RATE_LIMIT_AUDIT_PER_HOUR must be a positive integer")
 	}
 	cfg.RateLimitAuditPerHour = limit
+	// Keys made since Dodo added prefixes say which mode they belong to; that wins over DODO_ENVIRONMENT.
+	switch {
+	case strings.HasPrefix(cfg.DodoAPIKey, "dodo_test_"):
+		if cfg.DodoMode == "live" {
+			return cfg, errors.New("invalid config: DODO_API_KEY is a test key but DODO_ENVIRONMENT=live")
+		}
+		cfg.DodoMode = "test"
+	case strings.HasPrefix(cfg.DodoAPIKey, "dodo_live_"):
+		if cfg.DodoMode == "test" {
+			return cfg, errors.New("invalid config: DODO_API_KEY is a live key but DODO_ENVIRONMENT=test")
+		}
+		cfg.DodoMode = "live"
+	}
 	return cfg, cfg.validate()
 }
 
@@ -75,6 +100,17 @@ func (c Config) validate() error {
 	}
 	if u, err := url.Parse(c.FrontendURL); err != nil || u.Scheme == "" || u.Host == "" {
 		errs = append(errs, fmt.Errorf("FRONTEND_URL must be an absolute URL, got %q", c.FrontendURL))
+	}
+	if c.DodoMode != "" && c.DodoMode != "test" && c.DodoMode != "live" {
+		errs = append(errs, fmt.Errorf("DODO_ENVIRONMENT must be test or live, got %q", c.DodoMode))
+	}
+	if c.DodoAPIKey != "" && c.DodoMode == "" {
+		errs = append(errs, errors.New("DODO_ENVIRONMENT (test or live) is required for a DODO_API_KEY without a dodo_test_/dodo_live_ prefix"))
+	}
+	if c.DodoWebhookSecret != "" {
+		if _, err := dodo.DecodeSecret(c.DodoWebhookSecret); err != nil {
+			errs = append(errs, fmt.Errorf("DODO_WEBHOOK_SECRET: %w", err))
+		}
 	}
 	if c.IsProduction() {
 		if c.GooglePlacesAPIKey == "" {

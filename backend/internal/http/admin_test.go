@@ -135,6 +135,16 @@ func (f *fakeAdminStore) ListAudits(context.Context, db.ListAuditsParams) ([]db.
 
 func (f *fakeAdminStore) CountAudits(context.Context) (int64, error) { return 0, nil }
 
+func (f *fakeAdminStore) ListSubscriptions(context.Context, db.ListSubscriptionsParams) ([]db.ListSubscriptionsRow, error) {
+	return nil, nil
+}
+
+func (f *fakeAdminStore) CountSubscriptions(context.Context) (int64, error) { return 0, nil }
+
+func (f *fakeAdminStore) ListPaymentEvents(context.Context, int32) ([]db.ListPaymentEventsRow, error) {
+	return nil, nil
+}
+
 func (f *fakeAdminStore) ExportLeads(context.Context) ([]db.ExportLeadsRow, error) {
 	f.mu.Lock()
 	defer f.mu.Unlock()

@@ -63,6 +63,36 @@ export type AuditListItem = {
 
 export type AuditList = { audits: AuditListItem[]; total: number; page: number; pageSize: number };
 
+export type SubscriptionItem = {
+  subscriptionId: string;
+  customerEmail: string;
+  customerName: string;
+  productId: string;
+  /** Dodo status: pending, active, on_hold, paused, cancelled, failed, expired or past_due. */
+  status: string;
+  /** Recurring pre-tax amount in the smallest currency unit (cents). */
+  amount: number;
+  currency: string;
+  nextBillingDate: string | null;
+  cancelledAt: string | null;
+  createdAt: string;
+  updatedAt: string;
+};
+
+export type PaymentEventItem = {
+  type: string;
+  customerEmail: string;
+  subscriptionId: string;
+  paymentId: string;
+  receivedAt: string;
+};
+
+export type Payments = {
+  subscriptions: SubscriptionItem[];
+  total: number;
+  events: PaymentEventItem[];
+};
+
 /** Thrown when the session is missing or expired; pages redirect to the login screen. */
 export class UnauthorizedError extends ApiError {}
 
@@ -115,5 +145,6 @@ export const adminApi = {
   deleteLead: (id: string) =>
     request<void>(`/leads/${encodeURIComponent(id)}`, { method: "DELETE" }),
   audits: (page: number) => request<AuditList>(`/audits?page=${page}`),
+  payments: () => request<Payments>("/subscriptions"),
   exportUrl: `${site.apiUrl}/admin/leads/export.csv`,
 };

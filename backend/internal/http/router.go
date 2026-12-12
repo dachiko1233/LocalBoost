@@ -12,6 +12,7 @@ import (
 
 	"github.com/rankinglocal/backend/internal/config"
 	"github.com/rankinglocal/backend/internal/db"
+	"github.com/rankinglocal/backend/internal/dodo"
 	"github.com/rankinglocal/backend/internal/google"
 )
 
@@ -26,11 +27,14 @@ type Deps struct {
 	Audits AuditStore
 	Places google.Client // nil disables the audit endpoints (503)
 	Admin  AdminStore    // nil disables the admin endpoints (503)
+
+	Payments PaymentStore        // nil (or no DODO_WEBHOOK_SECRET) disables the Dodo webhook (503)
+	DodoAPI  SubscriptionFetcher // nil: subscription state comes from the webhook payload
 }
 
 func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.Handler {
 	q := db.New(pool)
-	deps := Deps{DB: pool, Audits: q, Admin: q}
+	deps := Deps{DB: pool, Audits: q, Admin: q, Payments: pgPaymentStore{pool}}
 	if !cfg.AdminEnabled() {
 		logger.Warn("ADMIN_EMAIL / ADMIN_PASSWORD_HASH not set: admin endpoints will answer 503")
 	}
@@ -38,6 +42,17 @@ func NewRouter(cfg config.Config, logger *slog.Logger, pool *pgxpool.Pool) http.
 		deps.Places = google.NewHTTPClient(cfg.GooglePlacesAPIKey)
 	} else {
 		logger.Warn("GOOGLE_PLACES_API_KEY is empty: audit endpoints will answer 503")
+	}
+	if cfg.DodoWebhookSecret == "" {
+		logger.Warn("DODO_WEBHOOK_SECRET is empty: the Dodo webhook will answer 503")
+	}
+	if cfg.DodoAPIKey != "" {
+		base := dodo.TestBaseURL
+		if cfg.DodoMode == "live" {
+			base = dodo.LiveBaseURL
+		}
+		deps.DodoAPI = dodo.NewClient(cfg.DodoAPIKey, base)
+		logger.Info("Dodo API enabled", "mode", cfg.DodoMode)
 	}
 	return newRouter(cfg, logger, deps)
 }
@@ -68,6 +83,13 @@ func newRouter(cfg config.Config, logger *slog.Logger, deps Deps) *gin.Engine {
 	v1.POST("/audit", newIPLimiter(perHour).middleware(), ah.create)
 
 	newAdminHandlers(cfg, logger, deps.Admin).register(v1)
+
+	ph := &paymentHandlers{logger: logger, store: deps.Payments, api: deps.DodoAPI, now: time.Now}
+	if cfg.DodoWebhookSecret != "" {
+		ph.key, _ = dodo.DecodeSecret(cfg.DodoWebhookSecret) // validated in config.Load
+	}
+	// Configure in Dodo: Developer → Webhooks → https://rankinglocal.co/api/v1/webhooks/dodo
+	v1.POST("/webhooks/dodo", ph.webhook)
 
 	return r
 }

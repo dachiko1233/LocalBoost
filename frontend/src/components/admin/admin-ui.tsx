@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, LogOut, MapPin, SearchCheck, Users } from "lucide-react";
+import { CreditCard, ExternalLink, LogOut, MapPin, SearchCheck, Users } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { type ReactNode, useState } from "react";
@@ -141,6 +141,7 @@ export function AdminShell({ email, children }: { email?: string; children: Reac
   };
   const onLeads = pathname === "/admin" || pathname.startsWith("/admin/leads");
   const onChecks = pathname.startsWith("/admin/checks");
+  const onPayments = pathname.startsWith("/admin/payments");
 
   const navItem = (active: boolean) =>
     `flex h-11 items-center gap-3 rounded-xl px-3 text-sm font-medium transition-colors ${
@@ -174,6 +175,14 @@ export function AdminShell({ email, children }: { email?: string; children: Reac
               >
                 <SearchCheck className="size-[18px]" aria-hidden />
                 Free checks
+              </Link>
+              <Link
+                href="/admin/payments"
+                className={navItem(onPayments)}
+                aria-current={onPayments ? "page" : undefined}
+              >
+                <CreditCard className="size-[18px]" aria-hidden />
+                Payments
               </Link>
               <a href="/" target="_blank" rel="noopener noreferrer" className={navItem(false)}>
                 <ExternalLink className="size-[18px]" aria-hidden />
