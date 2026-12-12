@@ -16,6 +16,9 @@ ARG NEXT_PUBLIC_DODO_CHECKOUT_LEAD
 # Optional: backend origin to proxy /api/v1 to (rewrites are fixed at build time).
 ARG API_PROXY_TARGET
 ENV API_PROXY_TARGET=$API_PROXY_TARGET
+# Set only by docker-compose: skips the production-domain check in next.config.ts for local builds.
+ARG LOCAL_BUILD
+ENV LOCAL_BUILD=$LOCAL_BUILD
 ENV NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL \
     NEXT_PUBLIC_API_URL=$NEXT_PUBLIC_API_URL \
     NEXT_PUBLIC_WHATSAPP_NUMBER=$NEXT_PUBLIC_WHATSAPP_NUMBER \

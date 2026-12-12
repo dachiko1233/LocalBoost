@@ -22,7 +22,8 @@ const nextConfig: NextConfig = {
 
 // NEXT_PUBLIC_SITE_URL is baked into every canonical/OG/sitemap URL at build time. A wrong value
 // (e.g. the *.up.railway.app domain) silently tells Google the canonical site is elsewhere, so
-// refuse to build production with anything but the real domain.
+// refuse to build production with anything but the real domain. The local docker-compose stack sets
+// LOCAL_BUILD=1 so `make up` can build against localhost; Railway never sets it.
 function assertProductionSiteUrl() {
   const raw = process.env.NEXT_PUBLIC_SITE_URL;
   if (normalizeSiteUrl(raw) !== productionSiteUrl) {
@@ -35,6 +36,6 @@ function assertProductionSiteUrl() {
 }
 
 export default function config(phase: string): NextConfig {
-  if (phase === PHASE_PRODUCTION_BUILD) assertProductionSiteUrl();
+  if (phase === PHASE_PRODUCTION_BUILD && process.env.LOCAL_BUILD !== "1") assertProductionSiteUrl();
   return withNextIntl(nextConfig);
 }

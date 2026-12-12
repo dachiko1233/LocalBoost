@@ -65,6 +65,7 @@ services:
         NEXT_PUBLIC_DODO_CHECKOUT_START: ${NEXT_PUBLIC_DODO_CHECKOUT_START}
         NEXT_PUBLIC_DODO_CHECKOUT_GROW: ${NEXT_PUBLIC_DODO_CHECKOUT_GROW}
         NEXT_PUBLIC_DODO_CHECKOUT_LEAD: ${NEXT_PUBLIC_DODO_CHECKOUT_LEAD}
+        LOCAL_BUILD: "1"
     image: rankinglocal-frontend:dev
     restart: unless-stopped
     ports:
