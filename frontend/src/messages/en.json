@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RankingLocal — Get found on Google Maps and in AI search",
-    "description": "We help cafés, restaurants, salons, clinics and shops anywhere in the world get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
+    "description": "We help cafés, restaurants, salons, clinics and shops in Limassol, Nicosia, Larnaca and Paphos get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -21,36 +21,35 @@
     "about": "About"
   },
   "hero": {
-    "badge": "For cafés, restaurants, salons, clinics and shops — wherever you are",
+    "badge": "For cafés, restaurants, salons, clinics and shops across Cyprus",
     "title": "Found on Google Maps. <accent>Recommended by AI.</accent>",
     "subtitle": "We look after your Google Maps listing and make sure ChatGPT, Gemini and Google's AI know your business and recommend it. Every month, done for you. You run your business. We do the rest.",
     "ctaPrimary": "Message us on WhatsApp",
     "micro": "We reply the same day, in English, Greek or Russian.",
     "marquee": [
       "Cafés",
-      "Lisbon",
+      "Limassol",
       "Restaurants",
-      "Dubai",
+      "Nicosia",
       "Salons",
-      "London",
+      "Larnaca",
       "Clinics",
-      "Athens",
-      "Shops",
-      "Toronto"
+      "Paphos",
+      "Shops"
     ],
     "ctaSecondary": "Free online check",
     "note": {
       "label": "This month at",
-      "business": "Café Aurora, Lisbon",
+      "business": "Café Aurora, Limassol",
       "items": [
         "Fixed opening hours and phone number",
         "Uploaded 14 new photos",
         "Replied to 9 new reviews",
-        "Now suggested by ChatGPT for “brunch in Lisbon”",
+        "Now suggested by ChatGPT for “brunch in Limassol”",
         "Sent the monthly report"
       ],
       "sign": "— RankingLocal",
-      "disclaimer": "Example"
+      "example": "Illustrative example — not a real client"
     }
   },
   "problem": {
@@ -127,7 +126,7 @@
   "beforeAfter": {
     "eyebrow": "Before and after",
     "title": "What a few weeks of care looks like",
-    "label": "Illustrative example — not a real client.",
+    "label": "Illustrative example — not a real client",
     "before": {
       "title": "Before",
       "items": [
@@ -152,7 +151,7 @@
     "title": "Simple prices for honest work",
     "once": "one-time",
     "perMonth": "/month",
-    "placeholder": "€[PRICE]",
+    "onRequest": "On request",
     "footnote": "No contracts. Billed monthly, cancel any time.",
     "plans": {
       "start": {
@@ -186,19 +185,27 @@
         ]
       }
     },
-    "intro": "Three monthly plans. Pick one, pay securely online, and we get to work. Not sure which fits? Ask us and we'll tell you honestly.",
+    "intro": "Three monthly plans. Pick one, message us, and we get to work. Not sure which fits? Ask us and we'll tell you honestly.",
     "ask": "Ask about this",
     "askMessage": "Hi! I'd like to know more about the {plan} service.",
-    "subscribe": "Subscribe",
+    "subscribe": "Get started",
     "secure": "Secure checkout by Dodo Payments. Taxes calculated at checkout.",
     "popular": "Most chosen"
   },
   "about": {
     "eyebrow": "About",
     "title": "Hi, I'm Dachi",
-    "bio": "[Short bio placeholder: who you are, why you started RankingLocal,.]",
+    "bio": "",
     "languages": "You talk to one person, not a call centre — in English, Greek or Russian.",
-    "photoAlt": "Dachi Maisashvili"
+    "photoAlt": "Dachi Maisashvili",
+    "why": {
+      "title": "Why work with me",
+      "items": [
+        "One person, no long contract. You deal with me directly and can stop any month.",
+        "You stay the owner of your Google profile. You add me as a manager and can remove me at any time.",
+        "Never fake reviews. Only real customers, and a reply to every review."
+      ]
+    }
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -232,14 +239,14 @@
     "businessLabel": "Business name",
     "businessPlaceholder": "e.g. Café Aurora",
     "cityLabel": "City",
-    "cityPlaceholder": "e.g. Lisbon, Portugal",
+    "cityPlaceholder": "e.g. Limassol",
     "submit": "Check now",
     "whatsapp": "Message us on WhatsApp",
     "checkTitle": "Prefer to look first?",
     "checkBody": "Run a free online check of your Google profile. It takes about 30 seconds."
   },
   "footer": {
-    "tagline": "Helping local businesses around the world get found on Google Maps and recommended by AI.",
+    "tagline": "Helping local businesses in Cyprus get found on Google Maps and recommended by AI.",
     "privacy": "Privacy Policy",
     "terms": "Terms",
     "contact": "Contact",

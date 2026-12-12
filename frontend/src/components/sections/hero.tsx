@@ -59,7 +59,10 @@ export function Hero() {
             className="absolute inset-0 translate-x-3 translate-y-5 -rotate-2 rounded-[36px] bg-wheat sm:translate-x-5 sm:translate-y-6 sm:-rotate-3"
           />
           <figure className="relative rotate-1 sm:rotate-2">
-            <div className="receipt-edge bg-surface px-7 pt-8 pb-12 text-ink shadow-[0_30px_50px_-28px_rgb(28_26_23/0.45)] ring-1 ring-line">
+            <div className="receipt-edge bg-surface px-7 pt-7 pb-12 text-ink shadow-[0_30px_50px_-28px_rgb(28_26_23/0.45)] ring-1 ring-line">
+              <p className="mb-5 inline-flex rounded-full bg-wheat px-3 py-1 text-[13px] font-semibold text-ink-deep">
+                {t("note.example")}
+              </p>
               <p className="text-[14px] text-muted">{t("note.label")}</p>
               <p className="mt-0.5 text-[22px] leading-tight font-bold">{t("note.business")}</p>
               <ul className="mt-5 border-t-2 border-dashed border-line-strong pt-2">
@@ -75,27 +78,36 @@ export function Hero() {
                   </li>
                 ))}
               </ul>
-              <figcaption className="mt-4 flex items-end justify-between gap-4 border-t-2 border-dashed border-line-strong pt-4">
-                <span className="text-[17px] font-semibold text-leaf">{t("note.sign")}</span>
-                <span className="text-[12px] text-muted">{t("note.disclaimer")}</span>
+              <figcaption className="mt-4 border-t-2 border-dashed border-line-strong pt-4 text-[17px] font-semibold text-leaf">
+                {t("note.sign")}
               </figcaption>
             </div>
           </figure>
         </div>
       </div>
 
-      {/* moving strip of business types and towns */}
-      <div aria-hidden="true" className="overflow-hidden bg-forest py-5">
+      {/* Moving strip of business types and towns. The first list is real text; the second copy only
+          closes the loop of the animation, so its words come from CSS (data-label → ::before) and
+          crawlers, text extractors and screen readers see each item once. */}
+      <div className="overflow-hidden bg-forest py-5">
         <div className="marquee flex w-max">
           {[0, 1].map((copy) => (
-            <ul key={copy} className="flex shrink-0 items-center">
+            <ul
+              key={copy}
+              className="flex shrink-0 items-center"
+              {...(copy === 1 ? { "aria-hidden": true, role: "presentation" } : {})}
+            >
               {marquee.map((item) => (
                 <li
                   key={item}
                   className="flex items-center text-[24px] font-semibold whitespace-nowrap text-wheat md:text-[30px]"
                 >
-                  <span className="px-7">{item}</span>
-                  <MapPin className="size-5 text-clay-light" />
+                  {copy === 0 ? (
+                    <span className="px-7">{item}</span>
+                  ) : (
+                    <span className="px-7 before:content-[attr(data-label)]" data-label={item} />
+                  )}
+                  <MapPin className="size-5 text-clay-light" aria-hidden />
                 </li>
               ))}
             </ul>

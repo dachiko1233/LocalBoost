@@ -30,7 +30,7 @@ export function Pricing() {
             <PlanCard
               key={plan.id}
               plan={plan}
-              price={plan.price === null ? t("placeholder") : fmt.format(plan.price)}
+              price={plan.price === null ? t("onRequest") : fmt.format(plan.price)}
             />
           ))}
         </ul>

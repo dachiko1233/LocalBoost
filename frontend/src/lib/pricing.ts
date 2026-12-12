@@ -1,5 +1,5 @@
 // Subscription plans. Edit amounts here; texts live in messages/{locale}.json under "pricing.plans".
-// Use price: null to show "€[PRICE]". Prices are shown in this currency to every visitor.
+// Use price: null to show "On request". Prices are shown in this currency to every visitor.
 // The real charge is whatever the product costs in Dodo Payments — keep the two in sync.
 import { site } from "./site";
 
