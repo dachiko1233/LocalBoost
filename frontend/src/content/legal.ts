@@ -46,7 +46,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) is a local-marketing service based in Cyprus. We are the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) is a local-marketing service run by Dachi Maisashvili, a sole trader based in Cyprus. Dachi Maisashvili is the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
         ],
       },
       {
@@ -61,7 +61,7 @@ const privacy: Record<Locale, LegalDoc> = {
         after: [
           "The business details shown in the check (address, rating, reviews, photos) come live from Google. We keep them in memory for at most 15 minutes and do not store them in our database.",
           "**When you contact us.** If you message us on WhatsApp or by email, we receive your name, phone number or email address and whatever you write to us.",
-          "**When you subscribe.** Payments are handled by Dodo Payments, which acts as merchant of record. We never see your full card details. We receive your name, email address, billing country and the status of your subscription.",
+          "**When you become a client.** We agree the plan and how you pay with you directly. If you pay online, the payment is handled by Dodo Payments, which acts as merchant of record: we never see your full card details and receive only your name, email address, billing country and the status of your subscription.",
           "**When you are a client.** To do the work, we use information about your business and, where you give it, access to your Google Business Profile.",
           "**Server logs.** Our hosting provider keeps short-lived technical logs (IP address, browser, page requested, time) to keep the service secure and running.",
         ],
@@ -124,6 +124,12 @@ const privacy: Record<Locale, LegalDoc> = {
         ],
       },
       {
+        heading: "How to ask for deletion",
+        paragraphs: [
+          "Email hello@rankinglocal.co from the address you used, or tell us the business name or phone number you used, and write “Please delete my data”. We will delete it from our systems, ask our providers to do the same where they hold it, and confirm by email within one month. We only keep what the law makes us keep, such as invoices.",
+        ],
+      },
+      {
         heading: "Security",
         paragraphs: [
           "We use encrypted connections (HTTPS), hash IP addresses and passwords, limit who can access the data and keep our software up to date. No system is perfectly secure, so if we learn of a breach that puts you at risk we will tell you and the authority as the law requires.",
@@ -153,7 +159,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal (rankinglocal.co) είναι υπηρεσία τοπικού μάρκετινγκ με έδρα την Κύπρο. Είμαστε ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
+          "Το RankingLocal (rankinglocal.co) είναι υπηρεσία τοπικού μάρκετινγκ που λειτουργεί ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ελεύθερος επαγγελματίας με έδρα την Κύπρο. Ο Ντάτσι Μαϊσασβίλι είναι ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
         ],
       },
       {
@@ -168,7 +174,7 @@ const privacy: Record<Locale, LegalDoc> = {
         after: [
           "Τα στοιχεία της επιχείρησης που εμφανίζονται στον έλεγχο (διεύθυνση, βαθμολογία, κριτικές, φωτογραφίες) έρχονται απευθείας από τη Google. Τα κρατάμε στη μνήμη για έως 15 λεπτά και δεν τα αποθηκεύουμε στη βάση δεδομένων μας.",
           "**Όταν επικοινωνείτε μαζί μας.** Αν μας στείλετε μήνυμα στο WhatsApp ή με email, λαμβάνουμε το όνομά σας, τον αριθμό τηλεφώνου ή το email σας και ό,τι μας γράψετε.",
-          "**Όταν εγγράφεστε σε πακέτο.** Τις πληρωμές τις διαχειρίζεται η Dodo Payments ως έμπορος καταγραφής (merchant of record). Δεν βλέπουμε ποτέ τα πλήρη στοιχεία της κάρτας σας. Λαμβάνουμε το όνομα, το email, τη χώρα χρέωσης και την κατάσταση της συνδρομής σας.",
+          "**Όταν γίνεστε πελάτης.** Συμφωνούμε μαζί σας απευθείας το πακέτο και τον τρόπο πληρωμής. Αν πληρώσετε online, την πληρωμή τη διαχειρίζεται η Dodo Payments ως έμπορος καταγραφής (merchant of record): δεν βλέπουμε ποτέ τα πλήρη στοιχεία της κάρτας σας και λαμβάνουμε μόνο το όνομα, το email, τη χώρα χρέωσης και την κατάσταση της συνδρομής σας.",
           "**Όταν είστε πελάτης.** Για να κάνουμε τη δουλειά, χρησιμοποιούμε πληροφορίες για την επιχείρησή σας και, όπου μας τη δίνετε, πρόσβαση στο Google Business Profile σας.",
           "**Αρχεία καταγραφής διακομιστή.** Ο πάροχος φιλοξενίας μας κρατά βραχύβια τεχνικά αρχεία (διεύθυνση IP, πρόγραμμα περιήγησης, σελίδα, ώρα) για την ασφάλεια και τη λειτουργία της υπηρεσίας.",
         ],
@@ -231,6 +237,12 @@ const privacy: Record<Locale, LegalDoc> = {
         ],
       },
       {
+        heading: "Πώς να ζητήσετε διαγραφή",
+        paragraphs: [
+          "Στείλτε email στο hello@rankinglocal.co από τη διεύθυνση που χρησιμοποιήσατε, ή πείτε μας το όνομα της επιχείρησης ή το τηλέφωνο που χρησιμοποιήσατε, και γράψτε «Παρακαλώ διαγράψτε τα δεδομένα μου». Θα τα διαγράψουμε από τα συστήματά μας, θα ζητήσουμε το ίδιο από τους παρόχους μας όπου τα διατηρούν και θα σας το επιβεβαιώσουμε με email μέσα σε έναν μήνα. Κρατάμε μόνο ό,τι μας υποχρεώνει ο νόμος, όπως τιμολόγια.",
+        ],
+      },
+      {
         heading: "Ασφάλεια",
         paragraphs: [
           "Χρησιμοποιούμε κρυπτογραφημένες συνδέσεις (HTTPS), κάνουμε hash τις διευθύνσεις IP και τους κωδικούς, περιορίζουμε ποιος έχει πρόσβαση στα δεδομένα και ενημερώνουμε το λογισμικό μας. Κανένα σύστημα δεν είναι απόλυτα ασφαλές· αν μάθουμε για παραβίαση που σας θέτει σε κίνδυνο, θα ενημερώσουμε εσάς και την αρχή όπως ορίζει ο νόμος.",
@@ -260,7 +272,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) — сервис локального маркетинга, работающий на Кипре. Мы являемся контролёром персональных данных, описанных здесь. Связаться с нами можно по адресу hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) — сервис локального маркетинга, которым управляет Дачи Маисашвили (Dachi Maisashvili), индивидуальный предприниматель на Кипре. Контролёром персональных данных, описанных здесь, является Дачи Маисашвили. Связаться с нами можно по адресу hello@rankinglocal.co.",
         ],
       },
       {
@@ -277,7 +289,7 @@ const privacy: Record<Locale, LegalDoc> = {
         after: [
           "Данные о бизнесе в проверке (адрес, рейтинг, отзывы, фотографии) мы получаем напрямую от Google. Мы держим их в памяти не дольше 15 минут и не сохраняем в базе данных.",
           "**Когда вы пишете нам.** Если вы пишете в WhatsApp или по email, мы получаем ваше имя, номер телефона или email и текст сообщения.",
-          "**Когда вы оформляете подписку.** Платежи обрабатывает Dodo Payments в роли продавца (merchant of record). Мы никогда не видим полных данных вашей карты. Мы получаем ваше имя, email, страну плательщика и статус подписки.",
+          "**Когда вы становитесь клиентом.** Тариф и способ оплаты мы согласуем с вами напрямую. Если вы платите онлайн, платёж обрабатывает Dodo Payments в роли продавца (merchant of record): мы никогда не видим полных данных вашей карты и получаем только ваше имя, email, страну плательщика и статус подписки.",
           "**Когда вы наш клиент.** Для работы мы используем информацию о вашем бизнесе и, если вы её предоставите, доступ к вашему профилю Google Business Profile.",
           "**Логи сервера.** Наш хостинг-провайдер хранит краткосрочные технические логи (IP-адрес, браузер, страница, время) для безопасности и стабильной работы сервиса.",
         ],
@@ -340,6 +352,12 @@ const privacy: Record<Locale, LegalDoc> = {
         ],
       },
       {
+        heading: "Как запросить удаление",
+        paragraphs: [
+          "Напишите на hello@rankinglocal.co с адреса, который вы использовали, или укажите название бизнеса или телефон, которые вы использовали, и напишите «Прошу удалить мои данные». Мы удалим их из наших систем, попросим поставщиков сделать то же, где данные хранятся у них, и подтвердим по email в течение месяца. Мы сохраняем только то, что обязаны хранить по закону, например счета.",
+        ],
+      },
+      {
         heading: "Безопасность",
         paragraphs: [
           "Мы используем зашифрованные соединения (HTTPS), хешируем IP-адреса и пароли, ограничиваем доступ к данным и обновляем программное обеспечение. Ни одна система не защищена полностью; если мы узнаем об утечке, которая создаёт риск для вас, мы сообщим вам и надзорному органу, как требует закон.",
@@ -372,7 +390,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          'RankingLocal ("we", "us") is a local-marketing service based in Cyprus. Contact: hello@rankinglocal.co.',
+          'RankingLocal ("we", "us") is a local-marketing service run by Dachi Maisashvili, a sole trader based in Cyprus. Contact: hello@rankinglocal.co.',
         ],
       },
       {
@@ -398,7 +416,7 @@ const terms: Record<Locale, LegalDoc> = {
         heading: "Plans, payment and renewal",
         list: [
           "Plans are billed monthly in advance, in euros, at the price shown when you subscribe.",
-          "Checkout and billing are handled by Dodo Payments as merchant of record, so their checkout terms also apply to the payment. Taxes are calculated at checkout.",
+          "If you pay online, checkout and billing are handled by Dodo Payments as merchant of record, so their checkout terms also apply to the payment, and taxes are calculated at checkout.",
           "Your plan renews automatically each month until you cancel.",
           "If we change a plan's price, we will tell you at least 30 days before it applies to you. You can cancel before then.",
           "If a payment fails, we may pause work until it is settled.",
@@ -469,7 +487,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal («εμείς») είναι υπηρεσία τοπικού μάρκετινγκ με έδρα την Κύπρο. Επικοινωνία: hello@rankinglocal.co.",
+          "Το RankingLocal («εμείς») είναι υπηρεσία τοπικού μάρκετινγκ που λειτουργεί ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ελεύθερος επαγγελματίας με έδρα την Κύπρο. Επικοινωνία: hello@rankinglocal.co.",
         ],
       },
       {
@@ -495,7 +513,7 @@ const terms: Record<Locale, LegalDoc> = {
         heading: "Πακέτα, πληρωμή και ανανέωση",
         list: [
           "Τα πακέτα χρεώνονται μηνιαία και προκαταβολικά, σε ευρώ, στην τιμή που εμφανίζεται κατά την εγγραφή.",
-          "Την πληρωμή και τη χρέωση τις διαχειρίζεται η Dodo Payments ως έμπορος καταγραφής, οπότε για την πληρωμή ισχύουν και οι δικοί της όροι. Οι φόροι υπολογίζονται κατά την πληρωμή.",
+          "Αν πληρώσετε online, την πληρωμή και τη χρέωση τις διαχειρίζεται η Dodo Payments ως έμπορος καταγραφής, οπότε για την πληρωμή ισχύουν και οι δικοί της όροι και οι φόροι υπολογίζονται κατά την πληρωμή.",
           "Το πακέτο σας ανανεώνεται αυτόματα κάθε μήνα μέχρι να το ακυρώσετε.",
           "Αν αλλάξουμε την τιμή ενός πακέτου, θα σας ενημερώσουμε τουλάχιστον 30 ημέρες πριν ισχύσει για εσάς. Μπορείτε να ακυρώσετε πριν από τότε.",
           "Αν μια πληρωμή αποτύχει, μπορεί να σταματήσουμε προσωρινά τη δουλειά μέχρι να τακτοποιηθεί.",
@@ -566,7 +584,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal («мы») — сервис локального маркетинга, работающий на Кипре. Контакт: hello@rankinglocal.co.",
+          "RankingLocal («мы») — сервис локального маркетинга, которым управляет Дачи Маисашвили (Dachi Maisashvili), индивидуальный предприниматель на Кипре. Контакт: hello@rankinglocal.co.",
         ],
       },
       {
@@ -592,7 +610,7 @@ const terms: Record<Locale, LegalDoc> = {
         heading: "Тарифы, оплата и продление",
         list: [
           "Тарифы оплачиваются ежемесячно авансом, в евро, по цене, указанной при оформлении.",
-          "Оплату и счета обрабатывает Dodo Payments в роли продавца (merchant of record), поэтому к платежу также применяются их условия. Налоги рассчитываются при оплате.",
+          "Если вы платите онлайн, оплату и счета обрабатывает Dodo Payments в роли продавца (merchant of record), поэтому к платежу также применяются их условия, а налоги рассчитываются при оплате.",
           "Тариф продлевается автоматически каждый месяц, пока вы его не отмените.",
           "Если мы изменим цену тарифа, мы сообщим вам минимум за 30 дней до того, как она начнёт действовать для вас. До этого вы можете отменить подписку.",
           "Если платёж не прошёл, мы можем приостановить работу до его оплаты.",
