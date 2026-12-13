@@ -1,0 +1,2533 @@
+{
+  "data_source": "unmeasured_discovery",
+  "note": "Free discovery (on-site n-grams + optional autocomplete). Search volume and difficulty are unmeasured; connect GSC, DataForSEO, or Ahrefs for measured metrics.",
+  "autocomplete_status": "disabled",
+  "keywords": [
+    {
+      "keyword": "google maps",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 95,
+      "doc_frequency": 34,
+      "relevance_score": 2085.25,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops",
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "google maps ai",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 190.61,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u03c3\u03c4\u03bf google",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 21,
+      "doc_frequency": 13,
+      "relevance_score": 172.12,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/blog/get-more-google-reviews",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "maps ai",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 13,
+      "relevance_score": 165.75,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u03c3\u03c4\u03bf google maps",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 18,
+      "doc_frequency": 12,
+      "relevance_score": 154.1,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "ai \u03b3\u03b9\u03b1",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 15,
+      "doc_frequency": 10,
+      "relevance_score": 131.25,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 13,
+      "doc_frequency": 12,
+      "relevance_score": 84.0,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "genuine reviews",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "reviews",
+      "urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 12,
+      "relevance_score": 72.0,
+      "cluster": "\u043e\u0442\u0437\u044b\u0432\u044b",
+      "urls": [
+        "https://rankinglocal.co/ru",
+        "https://rankinglocal.co/ru/audit",
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "found on google",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 6,
+      "relevance_score": 70.44,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 12,
+      "doc_frequency": 7,
+      "relevance_score": 70.12,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/ru",
+        "https://rankinglocal.co/ru/audit",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03c0\u03cc \u03c4\u03bf",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 70.0,
+      "cluster": "\u03c4\u03bf",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 60.38,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 60.38,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 60.38,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 60.38,
+      "cluster": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai \u0434\u043b\u044f",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 5,
+      "relevance_score": 58.22,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 52.5,
+      "cluster": "\u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 52.5,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 52.5,
+      "cluster": "\u03b1\u03c0\u03cc",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u043e\u0442\u0437\u044b\u0432\u044b \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 10,
+      "relevance_score": 52.5,
+      "cluster": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "ai \u0434\u043b\u044f",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 10,
+      "doc_frequency": 5,
+      "relevance_score": 50.62,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "39 \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "\u03c4\u03bf\u03bd",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "plans from 39",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "plans",
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03c0\u03cc 39 \u03c4\u03bf\u03bd",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "\u03b1\u03c0\u03cc",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03c0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "\u03b1\u03c0\u03cc",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u043e\u0442 39 \u043c\u0435\u0441\u044f\u0446",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "\u043e\u0442",
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u0442\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 50.46,
+      "cluster": "\u043e\u0442",
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "ai search",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 6,
+      "doc_frequency": 6,
+      "relevance_score": 45.0,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 7,
+      "relevance_score": 44.0,
+      "cluster": "\u03ba\u03b1\u03b9",
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/clinics"
+      ]
+    },
+    {
+      "keyword": "39 month",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "month",
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "keyword": "39 \u03c4\u03bf\u03bd",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u03c4\u03bf\u03bd",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "39 \u043c\u0435\u0441\u044f\u0446",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u043c\u0435\u0441\u044f\u0446",
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03c0\u03cc 39",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u03b1\u03c0\u03cc",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03c0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u03b1\u03c0\u03cc",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u03c4\u03bf\u03bd",
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u043e\u0442 39",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u043e\u0442",
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u0442\u0430\u0440\u0438\u0444\u044b \u043e\u0442",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 9,
+      "doc_frequency": 9,
+      "relevance_score": 43.88,
+      "cluster": "\u043e\u0442",
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "ai \u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "google maps \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "google maps \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "google",
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "maps ai visibility",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "keyword": "maps \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "maps",
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "maps \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 ai \u03b3\u03b9\u03b1",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd ai",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "\u03c3\u03c4\u03b7\u03bd ai \u03b3\u03b9\u03b1",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 5,
+      "doc_frequency": 5,
+      "relevance_score": 38.81,
+      "cluster": "ai",
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "keyword": "chatgpt and gemini",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 6,
+      "relevance_score": 37.38,
+      "cluster": "gemini",
+      "urls": [
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "chatgpt \u03ba\u03b1\u03b9 \u03c4\u03bf",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 6,
+      "relevance_score": 37.38,
+      "cluster": "chatgpt",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ]
+    },
+    {
+      "keyword": "\u03ba\u03b1\u03b9 \u03c4\u03bf gemini",
+      "data_source": "unmeasured_discovery",
+      "source_type": "onsite_ngram",
+      "search_volume": null,
+      "difficulty_score": null,
+      "current_position": null,
+      "frequency": 7,
+      "doc_frequency": 6,
+      "relevance_score": 37.38,
+      "cluster": "gemini",
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does google maps work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops",
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "question": "What is google maps?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops",
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ]
+    },
+    {
+      "question": "How does google maps ai work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "question": "How does maps ai work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "question": "How does \u03c3\u03c4\u03bf google work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/blog/get-more-google-reviews",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "What is google maps ai?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "question": "What is maps ai?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ]
+    },
+    {
+      "question": "What is \u03c3\u03c4\u03bf google?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/blog/get-more-google-reviews",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "How does genuine reviews work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "question": "How does \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "How does \u03c3\u03c4\u03bf google maps work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "What is genuine reviews?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/audit",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ]
+    },
+    {
+      "question": "What is \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "What is \u03c3\u03c4\u03bf google maps?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/audit",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "How does ai \u03b3\u03b9\u03b1 work?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "What is ai \u03b3\u03b9\u03b1?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ]
+    },
+    {
+      "question": "How ChatGPT and Gemini decide which local business to recommend \u00b7 RankingLocal?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses"
+      ]
+    },
+    {
+      "question": "How ChatGPT and Gemini decide which local business to recommend?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses"
+      ]
+    },
+    {
+      "question": "How to get more Google reviews without breaking the rules \u00b7 RankingLocal?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/blog/get-more-google-reviews"
+      ]
+    },
+    {
+      "question": "How to get more Google reviews without breaking the rules?",
+      "data_source": "unmeasured_discovery",
+      "source_type": "inferred_question",
+      "related_urls": [
+        "https://rankinglocal.co/en/blog/get-more-google-reviews"
+      ]
+    }
+  ],
+  "cannibalization_candidates": [
+    {
+      "phrase": "google maps",
+      "page_count": 32,
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops",
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos",
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "google maps ai",
+      "page_count": 13,
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps ai",
+      "page_count": 13,
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos",
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai \u03b3\u03b9\u03b1",
+      "page_count": 10,
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos",
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai search",
+      "page_count": 6,
+      "urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/blog",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c3\u03c4\u03bf google",
+      "page_count": 6,
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/blog/get-more-google-reviews",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai visibility",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai \u043f\u043e\u0438\u0441\u043a",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai \u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "customers from google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "found on google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/en",
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "google maps \u03b3\u03b9\u03b1",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "google maps \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "google maps \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "google maps \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps ai visibility",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/en/industries/beauty-salons",
+        "https://rankinglocal.co/en/industries/cafes",
+        "https://rankinglocal.co/en/industries/clinics",
+        "https://rankinglocal.co/en/industries/restaurants",
+        "https://rankinglocal.co/en/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u03b3\u03b9\u03b1",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "maps \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "maps \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 ai",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 ai \u03b3\u03b9\u03b1",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/blog",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b1\u03c0\u03cc \u03c4\u03bf",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03b1\u03c0\u03cc \u03c4\u03bf google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd ai",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c3\u03c4\u03b7\u03bd ai",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c3\u03c4\u03b7\u03bd ai \u03b3\u03b9\u03b1",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c3\u03c4\u03bf google maps",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el",
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "h1",
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03c4\u03bf google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03c4\u03bf google maps",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/el/industries/beauty-salons",
+        "https://rankinglocal.co/el/industries/cafes",
+        "https://rankinglocal.co/el/industries/clinics",
+        "https://rankinglocal.co/el/industries/restaurants",
+        "https://rankinglocal.co/el/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0431\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0431\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0438\u0437 google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0438\u0437 google maps",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 google",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/blog",
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 ai \u0434\u043b\u044f",
+      "page_count": 5,
+      "urls": [
+        "https://rankinglocal.co/ru/industries/beauty-salons",
+        "https://rankinglocal.co/ru/industries/cafes",
+        "https://rankinglocal.co/ru/industries/clinics",
+        "https://rankinglocal.co/ru/industries/restaurants",
+        "https://rankinglocal.co/ru/industries/shops"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "ai \u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "google maps \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps ai search",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps ai \u043f\u043e\u0438\u0441\u043a",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "maps \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 ai",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "search for businesses",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/en/cities/larnaca",
+        "https://rankinglocal.co/en/cities/limassol",
+        "https://rankinglocal.co/en/cities/nicosia",
+        "https://rankinglocal.co/en/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b5\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03b5\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf google",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia",
+        "https://rankinglocal.co/el/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430 google",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0432\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u043d\u0430 google",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u043d\u0430 google maps",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430",
+      "page_count": 4,
+      "urls": [
+        "https://rankinglocal.co/ru/cities/larnaca",
+        "https://rankinglocal.co/ru/cities/limassol",
+        "https://rankinglocal.co/ru/cities/nicosia",
+        "https://rankinglocal.co/ru/cities/paphos"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "google maps \u03c3\u03c4\u03b7",
+      "page_count": 3,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "maps \u03c3\u03c4\u03b7",
+      "page_count": 3,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia"
+      ],
+      "matched_in": [
+        "h1"
+      ]
+    },
+    {
+      "phrase": "\u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7",
+      "page_count": 3,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    },
+    {
+      "phrase": "\u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7",
+      "page_count": 3,
+      "urls": [
+        "https://rankinglocal.co/el/cities/larnaca",
+        "https://rankinglocal.co/el/cities/limassol",
+        "https://rankinglocal.co/el/cities/nicosia"
+      ],
+      "matched_in": [
+        "title"
+      ]
+    }
+  ]
+}

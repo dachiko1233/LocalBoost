@@ -1,0 +1,2 @@
+# Optional: add to each robots.txt group (Content-Signal is a draft preference; policy is the owner's call)
+Content-Signal: search=yes, ai-input=yes, ai-train=no

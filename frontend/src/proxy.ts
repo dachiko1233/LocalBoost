@@ -42,7 +42,27 @@ export default function proxy(req: NextRequest) {
       return NextResponse.redirect(target, 301);
     }
   }
-  return pageRoute.test(req.nextUrl.pathname) ? intl(req) : NextResponse.next();
+  if (!pageRoute.test(req.nextUrl.pathname)) return NextResponse.next();
+  return permanentForCrawlers(req, intl(req));
+}
+
+// next-intl redirects unprefixed paths ("/" -> "/en") with a temporary 307, because the target
+// depends on the visitor's language. A request with no locale cookie and no Accept-Language
+// (search engine crawlers) always lands on the default locale, so tell them it is permanent (308).
+// Browsers always send Accept-Language, so they keep the 307 and nobody caches a wrong-language redirect.
+function permanentForCrawlers(req: NextRequest, res: NextResponse): NextResponse {
+  const location = res.headers.get("location");
+  if (
+    res.status !== 307 ||
+    !location ||
+    req.headers.has("accept-language") ||
+    req.cookies.has("NEXT_LOCALE")
+  ) {
+    return res;
+  }
+  const redirect = NextResponse.redirect(new URL(location, req.url), 308);
+  for (const cookie of res.cookies.getAll()) redirect.cookies.set(cookie);
+  return redirect;
 }
 
 export const config = {

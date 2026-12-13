@@ -1,0 +1,10 @@
+{"category":"Performance","score":72,"confidence":"low","basis":"Lighthouse 13.8.0 local single runs; no CrUX field data","lighthouse":{"home":{"mobile":[68,79],"desktop":89},"limassol":{"mobile":89,"desktop":83}},
+"cwv":{"lcp":"unmeasured","inp":"unmeasured","cls":"unmeasured"},
+"metrics":{"ttfb_home_s":0.58,"ttfb_limassol_s":[2.64,0.81,1.20,1.16],"home_html_bytes":177970,"home_html_gzip_bytes":29553,"font_preloads":25,"script_tags":48},
+"findings":[
+{"id":"font-preloads","severity":"medium-high","text":"25 font preloads on /en; keep 1-2"},
+{"id":"ttfb-variable","severity":"medium-high","text":"TTFB 0.6-2.6s, above 0.8s threshold on some requests; warm cache/CDN"},
+{"id":"js-html-weight","severity":"medium","text":"178KB HTML, 48 script tags; reduce RSC payload/client components"},
+{"id":"no-brotli-html","severity":"low","text":"HTML served uncompressed for br; gzip only"},
+{"id":"image-sizing","severity":"low-medium","text":"dachi.jpg 116KB at w=1080; verify sizes/quality and LCP not lazy"},
+{"id":"no-field-data","severity":"info","text":"No Google API key; no CrUX/PSI field data"}]}

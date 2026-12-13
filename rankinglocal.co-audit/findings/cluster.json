@@ -1,0 +1,612 @@
+{
+ "data_source": "unmeasured_discovery + WebSearch fallback (7 queries); no measured volume/difficulty",
+ "paa_data_source": "question-mining fallback; live PAA boxes not visible via WebSearch",
+ "keyword_opportunities": [
+  {
+   "keyword": "local SEO Cyprus",
+   "cluster": "Local SEO core",
+   "intent": "Commercial",
+   "est_difficulty": "high",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Agency directories (Clutch/DesignRush/Sortlist), agency pages, Ranktracker guide",
+   "recommended_action": "Create dedicated EN service/pillar page; directories dominate so differentiate on price and AI visibility",
+   "target_url": "https://rankinglocal.co/en"
+  },
+  {
+   "keyword": "local SEO agency Limassol",
+   "cluster": "Local SEO core",
+   "intent": "Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Agency pages, directories",
+   "recommended_action": "Strengthen /en/cities/limassol with pricing, proof, FAQ, LocalBusiness/Service schema",
+   "target_url": "https://rankinglocal.co/en/cities/limassol"
+  },
+  {
+   "keyword": "local SEO Nicosia",
+   "cluster": "City",
+   "intent": "Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Semrush agency partners, directories",
+   "recommended_action": "Expand Nicosia page (240 words is thin) with examples and FAQ",
+   "target_url": "https://rankinglocal.co/en/cities/nicosia"
+  },
+  {
+   "keyword": "local SEO Larnaca / Paphos",
+   "cluster": "City",
+   "intent": "Commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Few dedicated results",
+   "recommended_action": "Expand both city pages to 600+ words with local specifics",
+   "target_url": "https://rankinglocal.co/en/cities/larnaca"
+  },
+  {
+   "keyword": "Google Business Profile optimisation Cyprus",
+   "cluster": "GBP",
+   "intent": "Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Guides, agency pages",
+   "recommended_action": "New GBP service/guide page; ties to core offer",
+   "target_url": "https://rankinglocal.co/en/gbp-optimisation (new)"
+  },
+  {
+   "keyword": "Google Maps ranking Cyprus",
+   "cluster": "GBP",
+   "intent": "Informational/Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Google support, vendor blogs; few Cyprus-specific",
+   "recommended_action": "Cyprus-specific ranking guide (relevance, distance, prominence)",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "how to rank on Google Maps restaurant Cyprus",
+   "cluster": "Industry",
+   "intent": "Informational",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Vendor blogs (SevenRooms, Owner.com), no Cyprus results",
+   "recommended_action": "Expand restaurants page + restaurant blog spoke",
+   "target_url": "https://rankinglocal.co/en/industries/restaurants"
+  },
+  {
+   "keyword": "Google Maps for cafes Cyprus",
+   "cluster": "Industry",
+   "intent": "Commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Sparse",
+   "recommended_action": "Enrich cafes page with checklist",
+   "target_url": "https://rankinglocal.co/en/industries/cafes"
+  },
+  {
+   "keyword": "clinic / dentist Google Maps marketing Cyprus",
+   "cluster": "Industry",
+   "intent": "Commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Sparse",
+   "recommended_action": "Expand clinics page; add medical-review compliance note",
+   "target_url": "https://rankinglocal.co/en/industries/clinics"
+  },
+  {
+   "keyword": "beauty salon Google Maps Cyprus",
+   "cluster": "Industry",
+   "intent": "Commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Sparse",
+   "recommended_action": "Enrich salons page",
+   "target_url": "https://rankinglocal.co/en/industries/beauty-salons"
+  },
+  {
+   "keyword": "how to get more Google reviews Cyprus",
+   "cluster": "Reviews",
+   "intent": "Informational",
+   "est_difficulty": "high (generic) / low (Cyprus)",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "existing post; position unknown",
+   "serp_features": "Google support, restaurant vendor blogs",
+   "recommended_action": "Update existing post with Cyprus angle, QR link, Greek/Russian review requests",
+   "target_url": "https://rankinglocal.co/en/blog/get-more-google-reviews"
+  },
+  {
+   "keyword": "Google review link QR code",
+   "cluster": "Reviews",
+   "intent": "Informational",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Google support, how-to guides",
+   "recommended_action": "New spoke: step-by-step review link + QR tool",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "how to respond to Google reviews",
+   "cluster": "Reviews",
+   "intent": "Informational",
+   "est_difficulty": "high",
+   "opportunity": "low",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Generic guides",
+   "recommended_action": "Optional spoke with Greek/Russian reply templates",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "get recommended by ChatGPT local business",
+   "cluster": "AI search",
+   "intent": "Informational",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "existing post; position unknown",
+   "serp_features": "Birdeye, SEL, BrightLocal, Semrush",
+   "recommended_action": "Differentiate with Cyprus data/tests; refresh existing post",
+   "target_url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses"
+  },
+  {
+   "keyword": "AI search visibility local business Cyprus",
+   "cluster": "AI search",
+   "intent": "Commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "No Cyprus-specific results seen",
+   "recommended_action": "Own this niche: service page + audit CTA",
+   "target_url": "https://rankinglocal.co/en/audit"
+  },
+  {
+   "keyword": "ChatGPT vs Google Maps local recommendations",
+   "cluster": "AI search",
+   "intent": "Informational",
+   "est_difficulty": "medium",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "SOCi/BrightLocal studies",
+   "recommended_action": "Comparison spoke citing third-party studies",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "SEO cost Cyprus small business",
+   "cluster": "Pricing",
+   "intent": "Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Cyprus agency blogs (EUR 400-1,200/mo claims)",
+   "recommended_action": "Pricing explainer contrasting EUR 39-149 plans",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "affordable local SEO Cyprus",
+   "cluster": "Pricing",
+   "intent": "Commercial/Transactional",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Agency pages",
+   "recommended_action": "Pricing section/page with plan comparison",
+   "target_url": "https://rankinglocal.co/en"
+  },
+  {
+   "keyword": "Cyprus business directories citations NAP",
+   "cluster": "Citations",
+   "intent": "Informational",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Ranktracker, Cyprus Mail",
+   "recommended_action": "Guide listing Cyprus directories (Yellow Pages Cyprus, Cyprus.com, chamber)",
+   "target_url": "https://rankinglocal.co/en/blog (new post)"
+  },
+  {
+   "keyword": "τοπικό SEO Κύπρος",
+   "cluster": "Greek",
+   "intent": "Commercial",
+   "est_difficulty": "medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Ranktracker EL, ionos, directories",
+   "recommended_action": "Optimise /el home/city pages; Greek-native copy",
+   "target_url": "https://rankinglocal.co/el"
+  },
+  {
+   "keyword": "Google Maps προβολή επιχείρησης Κύπρος",
+   "cluster": "Greek",
+   "intent": "Commercial",
+   "est_difficulty": "low",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Sparse",
+   "recommended_action": "Target on /el home and city pages",
+   "target_url": "https://rankinglocal.co/el"
+  },
+  {
+   "keyword": "продвижение бизнеса Кипр Google Карты",
+   "cluster": "Russian",
+   "intent": "Commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Mostly English results, few Russian",
+   "recommended_action": "Optimise /ru pages; Russian-language gap",
+   "target_url": "https://rankinglocal.co/ru"
+  },
+  {
+   "keyword": "SEO Лимассол",
+   "cluster": "Russian",
+   "intent": "Commercial",
+   "est_difficulty": "low-medium",
+   "opportunity": "high",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Directories, English guides",
+   "recommended_action": "Expand /ru/cities/limassol",
+   "target_url": "https://rankinglocal.co/ru/cities/limassol"
+  },
+  {
+   "keyword": "RankingLocal alternatives / vs Cyprus SEO agency",
+   "cluster": "Brand/comparison",
+   "intent": "Commercial",
+   "est_difficulty": "low",
+   "opportunity": "medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "not ranking verified",
+   "serp_features": "Directories",
+   "recommended_action": "Comparison page: DIY vs agency vs RankingLocal",
+   "target_url": "https://rankinglocal.co/en/compare (new)"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "How much does SEO cost for a small business in Cyprus?",
+   "source_type": "inferred_question",
+   "intent": "Commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial (pricing on home only)",
+   "target_url": "https://rankinglocal.co/en/blog (new)",
+   "serp_format": "article/table"
+  },
+  {
+   "question": "How do I rank higher on Google Maps in Limassol?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial (city page)",
+   "target_url": "https://rankinglocal.co/en/cities/limassol",
+   "serp_format": "guide"
+  },
+  {
+   "question": "How do I get more Google reviews without breaking the rules?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "yes",
+   "target_url": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+   "serp_format": "how-to"
+  },
+  {
+   "question": "How does ChatGPT decide which local business to recommend?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "yes",
+   "target_url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+   "serp_format": "explainer"
+  },
+  {
+   "question": "How long does local SEO take to work?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://rankinglocal.co/en/blog (new)",
+   "serp_format": "FAQ"
+  },
+  {
+   "question": "Can I pay Google to rank higher in Maps?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "no",
+   "target_url": "https://rankinglocal.co/en/blog (new)",
+   "serp_format": "FAQ"
+  },
+  {
+   "question": "Which Cyprus directories should my business be listed in?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://rankinglocal.co/en/blog (new)",
+   "serp_format": "list"
+  },
+  {
+   "question": "Do I need Greek and English Google Business Profile listings?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "consideration",
+   "answered_on_site": "no",
+   "target_url": "https://rankinglocal.co/en/blog (new)",
+   "serp_format": "FAQ"
+  },
+  {
+   "question": "Is local SEO worth it for a cafe or restaurant?",
+   "source_type": "inferred_question",
+   "intent": "Commercial",
+   "funnel_stage": "consideration",
+   "answered_on_site": "partial",
+   "target_url": "https://rankinglocal.co/en/industries/restaurants",
+   "serp_format": "FAQ"
+  },
+  {
+   "question": "How do I check if ChatGPT recommends my business?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "awareness",
+   "answered_on_site": "partial (audit)",
+   "target_url": "https://rankinglocal.co/en/audit",
+   "serp_format": "tool/how-to"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Top organic/directory results for 'local SEO agency Cyprus Limassol Google Business Profile' and 'SEO Cyprus small business cost'; evidence is search snippets only, pages not fetched, claims unverified.",
+  "competitors": [
+   {
+    "name": "NXDPRO",
+    "url": "https://www.nxdpro.com/en/services/digital-marketing/seo",
+    "observed": "Limassol-based; GBP setup plus technical SEO; EN and EL content; from EUR 750 one-off; no ranking promises"
+   },
+   {
+    "name": "SEO Agency Cyprus",
+    "url": "https://clutch.co/profile/seo-agency-cyprus",
+    "observed": "Clutch/Trustpilot presence; listed packages of $189/$299/$599 (period unclear)"
+   },
+   {
+    "name": "SEO Cyprus (Text directory listing)",
+    "url": "https://www.text.com/partners/directory/profile/seo-cyprus/",
+    "observed": "Remote Limassol team, local SEO focus, listed 25/hr"
+   }
+  ],
+  "dimensions": [
+   {
+    "dimension": "Landing pages",
+    "target": "15 per language: 4 cities, 5 industries, audit",
+    "competitors": "Typically 1 service page; city pages not seen"
+   },
+   {
+    "dimension": "Content depth",
+    "target": "City/industry pages ~215-260 words; 2 posts ~400-490 words",
+    "competitors": "Unknown; competing guides (Ranktracker, Cyprus Mail) longer"
+   },
+   {
+    "dimension": "Proof (reviews/case studies)",
+    "target": "None visible in crawl",
+    "competitors": "Clutch/Trustpilot reviews, directory profiles"
+   },
+   {
+    "dimension": "Pricing clarity",
+    "target": "Clear EUR 39-149/mo plans",
+    "competitors": "One-off from EUR 750 or opaque; blogs cite EUR 400-1,200/mo"
+   },
+   {
+    "dimension": "Languages",
+    "target": "EN/EL/RU",
+    "competitors": "Mostly EN, some EL; RU rare"
+   },
+   {
+    "dimension": "Third-party presence",
+    "target": "No directory/review profiles seen",
+    "competitors": "Clutch, DesignRush, Sortlist, Semrush partners"
+   }
+  ]
+ },
+ "content_gaps": [
+  {
+   "topic": "Pricing vs typical Cyprus agency retainers",
+   "gap_type": "commercial",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Biggest differentiator (EUR 39-149 vs EUR 400-1,200 claimed)",
+   "recommended_format": "comparison article + pricing table",
+   "priority": "high",
+   "effort": "low"
+  },
+  {
+   "topic": "Third-party proof: case studies, reviews, directory profiles",
+   "gap_type": "trust/E-E-A-T",
+   "funnel_stage": "decision",
+   "why_it_matters": "Competitors have Clutch/Trustpilot proof; site has none",
+   "recommended_format": "case study, Clutch/Google profile",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Thin city and industry pages (~240 words x 3 languages)",
+   "gap_type": "depth",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Core local landing pages; near-duplicate templated content risk",
+   "recommended_format": "expand to 600+ words, local FAQ, schema, unique data",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Greek and Russian queries",
+   "gap_type": "language",
+   "funnel_stage": "all",
+   "why_it_matters": "Results mostly English; RU/EL SERPs weakly served",
+   "recommended_format": "native-written pages and posts",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "AI search visibility for Cyprus businesses",
+   "gap_type": "informational/commercial",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Emerging niche, no Cyprus-specific results seen",
+   "recommended_format": "pillar guide + free audit tool",
+   "priority": "high",
+   "effort": "medium"
+  },
+  {
+   "topic": "Cyprus directories and citations",
+   "gap_type": "informational",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Cyprus-specific, referenced in competitor guides",
+   "recommended_format": "list guide",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Review link/QR and reply templates (EL/RU/EN)",
+   "gap_type": "informational",
+   "funnel_stage": "awareness",
+   "why_it_matters": "Practical and multilingual",
+   "recommended_format": "how-to + templates",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Timeline expectations (how long local SEO takes)",
+   "gap_type": "informational",
+   "funnel_stage": "consideration",
+   "why_it_matters": "Common objection",
+   "recommended_format": "FAQ section",
+   "priority": "medium",
+   "effort": "low"
+  },
+  {
+   "topic": "Duplicate meta description (home vs /audit, all languages)",
+   "gap_type": "technical",
+   "funnel_stage": "n/a",
+   "why_it_matters": "Crawl shows duplicates",
+   "recommended_format": "unique audit descriptions",
+   "priority": "medium",
+   "effort": "low"
+  }
+ ],
+ "hub_spoke": {
+  "applicable": true,
+  "pillar": {
+   "title": "The complete guide to getting found on Google Maps and AI search in Cyprus",
+   "url": "https://rankinglocal.co/en/blog/google-maps-ai-search-cyprus (new)",
+   "words": "2500-4000 coverage floor"
+  },
+  "clusters": [
+   {
+    "name": "Google Maps and GBP",
+    "spokes": [
+     "Google Maps ranking factors Cyprus",
+     "GBP optimisation checklist",
+     "Cyprus business directories and NAP"
+    ]
+   },
+   {
+    "name": "Reviews",
+    "spokes": [
+     "get-more-google-reviews (existing, update)",
+     "Review link and QR code",
+     "Reply templates EL/RU/EN"
+    ]
+   },
+   {
+    "name": "AI search",
+    "spokes": [
+     "how-ai-assistants-pick-local-businesses (existing, update)",
+     "Check if ChatGPT recommends you",
+     "ChatGPT vs Google Maps"
+    ]
+   },
+   {
+    "name": "Cost and choosing help",
+    "spokes": [
+     "Local SEO cost in Cyprus",
+     "DIY vs agency vs RankingLocal"
+    ]
+   }
+  ],
+  "links": "Every spoke links to pillar and back; spokes link within cluster; link to city/industry pages and /audit. Each existing post currently has 0-2 inbound links beyond blog index; add 3 each.",
+  "cannibalization": "Keyword tool flags 'google maps' on 32+ pages; target each city/industry page at a distinct primary term (city + local SEO; industry + Google Maps) and avoid generic 'google maps' as primary on multiple pages. Spokes must keep distinct primary keywords."
+ }
+}

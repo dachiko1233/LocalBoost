@@ -1,0 +1,8 @@
+{"category":"Sitemap","score":78,"url":"https://rankinglocal.co/sitemap.xml","stats":{"urls":45,"valid":true,"duplicates":0,"lastmod_count":6,"priority_tags":45,"crawl_pages":48,"hreflang_complete":true},
+"findings":[
+{"severity":"medium","issue":"/en/audit, /el/audit, /ru/audit crawled (200) but absent from sitemap, no canonical, thin (77-82 words), duplicate meta description with homepages"},
+{"severity":"medium","issue":"lastmod on only 6 of 45 URLs"},
+{"severity":"medium","issue":"27 programmatic city/industry pages (12 city, 15 industry) all under 300 words; under 30-page gate but doorway risk; next addition crosses 30"},
+{"severity":"info","issue":"priority tags on all URLs are ignored by Google"},
+{"severity":"info","issue":"/ returns 307 to /en; correctly omitted from sitemap; x-default is /en"}],
+"passed":["valid XML","no duplicates","hreflang alternates complete and reciprocal","locale homepages listed and 200","all sitemap URLs 200 in crawl","robots.txt declares sitemap"]}

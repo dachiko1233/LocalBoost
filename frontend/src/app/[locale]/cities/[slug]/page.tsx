@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { JsonLd } from "@/components/json-ld";
 import { LandingPage } from "@/components/landing/landing-page";
 import { cities, getCity, industries } from "@/content/landing";
 import { routing, type Locale } from "@/i18n/routing";
 import { fromPrice } from "@/lib/pricing";
+import { service } from "@/lib/schema";
 import { localePath, pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -38,24 +40,35 @@ export default async function CityPage({ params }: Props) {
   const t = await getTranslations("landing");
 
   return (
-    <LandingPage
-      crumbs={[
-        [t("home"), localePath(locale)],
-        [city.name[l], localePath(locale, `/cities/${slug}`)],
-      ]}
-      eyebrow={t("cityEyebrow", { city: city.name[l] })}
-      title={t("cityH1", { in: city.in[l] })}
-      intro={city.intro[l]}
-      searchesTitle={t("citySearchesTitle", { in: city.in[l] })}
-      searches={city.searches}
-      list={{ title: t("areasTitle"), items: city.areas[l], icon: "pin" }}
-      links={{
-        title: t("industriesTitle"),
-        items: industries.map((i) => ({
-          href: localePath(locale, `/industries/${i.slug}`),
-          label: i.name[l],
-        })),
-      }}
-    />
+    <>
+      <JsonLd
+        data={service({
+          locale: l,
+          path: `/cities/${slug}`,
+          name: t("cityH1", { in: city.in[l] }),
+          description: t("cityMetaDescription", { in: city.in[l], price: fromPrice(locale) }),
+          areaServed: [city.name.en],
+        })}
+      />
+      <LandingPage
+        crumbs={[
+          [t("home"), localePath(locale)],
+          [city.name[l], localePath(locale, `/cities/${slug}`)],
+        ]}
+        eyebrow={t("cityEyebrow", { city: city.name[l] })}
+        title={t("cityH1", { in: city.in[l] })}
+        intro={city.intro[l]}
+        searchesTitle={t("citySearchesTitle", { in: city.in[l] })}
+        searches={city.searches}
+        list={{ title: t("areasTitle"), items: city.areas[l], icon: "pin" }}
+        links={{
+          title: t("industriesTitle"),
+          items: industries.map((i) => ({
+            href: localePath(locale, `/industries/${i.slug}`),
+            label: i.name[l],
+          })),
+        }}
+      />
+    </>
   );
 }

@@ -18,6 +18,22 @@ const nextConfig: NextConfig = {
     const target = process.env.API_PROXY_TARGET?.replace(/\/$/, "");
     return target ? [{ source: "/api/v1/:path*", destination: `${target}/api/v1/:path*` }] : [];
   },
+  // Security headers on every response. HSTS leaves out includeSubDomains on purpose: other
+  // subdomains (mail, DNS verification hosts) may not all serve HTTPS. Browsers ignore HSTS on http://localhost.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
 };
 
 // NEXT_PUBLIC_SITE_URL is baked into every canonical/OG/sitemap URL at build time. A wrong value

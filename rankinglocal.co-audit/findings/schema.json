@@ -1,0 +1,10 @@
+{"score":72,"detected":{"home":["ProfessionalService","FAQPage"],"posts":["Article","BreadcrumbList"],"cities_industries":["BreadcrumbList"],"audit":[]},
+"findings":[
+{"severity":"medium","issue":"Publisher Organization reuses @id #business already typed ProfessionalService; reference by @id only"},
+{"severity":"medium","issue":"No Service schema on city/industry pages"},
+{"severity":"low","issue":"SVG logo; no publisher logo"},
+{"severity":"low","issue":"Person nodes lack shared @id"},
+{"severity":"low","issue":"No WebSite node or sameAs"},
+{"severity":"info","issue":"FAQPage retired as rich result May 7 2026"}],
+"unconfirmed_facts":["sameAs profiles","raster logo URL","founder jobTitle/email","foundingDate"],
+"fixes":["fixes/01-organization-schema.jsonld","fixes/02-page-schema.jsonld"]}

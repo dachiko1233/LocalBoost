@@ -6,6 +6,8 @@ import { absoluteUrl, localePath } from "./seo";
 import { site } from "./site";
 
 export const businessId = absoluteUrl("/#business");
+// One Person node for the founder, shared by the business schema and every Article author.
+export const founderId = absoluteUrl("/#founder");
 
 type PlanText = { name: string; description: string };
 
@@ -33,7 +35,7 @@ export function professionalService(opts: {
       ? { priceRange: `€${Math.min(...prices)}–€${Math.max(...prices)} / month` }
       : {}),
     availableLanguage: ["en", "el", "ru"],
-    founder: { "@type": "Person", name: opts.founder },
+    founder: { "@type": "Person", "@id": founderId, name: opts.founder },
     areaServed: cities.map((c) => ({
       "@type": "City",
       name: c.name.en,
@@ -48,7 +50,7 @@ export function professionalService(opts: {
           "@type": "Offer",
           name: text.name,
           description: text.description,
-          url: p.checkoutUrl || pricingUrl,
+          url: pricingUrl,
           price: p.price,
           priceCurrency: currency,
           priceSpecification: {
@@ -118,14 +120,48 @@ export function article(opts: {
     image: `${url}/opengraph-image`,
     author: {
       "@type": "Person",
+      "@id": founderId,
       name: opts.author,
       url: absoluteUrl(`${localePath(opts.locale)}#about`),
     },
+    // Same type as the homepage's #business node (it was "Organization", which conflicted).
+    // Name and url stay inline because search engines don't resolve @id across pages.
     publisher: {
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "@id": businessId,
       name: site.name,
       url: absoluteUrl("/"),
     },
+  };
+}
+
+/** A Service offered on a city or industry landing page, provided by the business. */
+export function service(opts: {
+  locale: Locale;
+  path: string;
+  name: string;
+  description: string;
+  /** English city names; defaults to every city served. */
+  areaServed?: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${absoluteUrl(localePath(opts.locale, opts.path))}#service`,
+    name: opts.name,
+    description: opts.description,
+    url: absoluteUrl(localePath(opts.locale, opts.path)),
+    inLanguage: opts.locale,
+    provider: {
+      "@type": "ProfessionalService",
+      "@id": businessId,
+      name: site.name,
+      url: absoluteUrl("/"),
+    },
+    areaServed: (opts.areaServed ?? cities.map((c) => c.name.en)).map((name) => ({
+      "@type": "City",
+      name,
+      containedInPlace: { "@type": "Country", name: "Cyprus" },
+    })),
   };
 }

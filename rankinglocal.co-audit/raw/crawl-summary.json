@@ -1,0 +1,1486 @@
+{
+  "meta": {
+    "start_url": "https://rankinglocal.co/",
+    "canonical_host": "rankinglocal.co",
+    "pages_crawled": 48,
+    "max_pages": 100,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 45,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 48
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [
+      {
+        "meta_description": "We help caf\u00e9s, restaurants, salons, clinics and shops in Limassol, Nicosia, Larnaca and Paphos get found on Google Maps, earn genuine reviews and get recommended by AI assistants.",
+        "urls": [
+          "https://rankinglocal.co/",
+          "https://rankinglocal.co/en/audit"
+        ]
+      },
+      {
+        "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03b5 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc, \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1, \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1 \u03ba\u03b1\u03b9 \u03a0\u03ac\u03c6\u03bf \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bd\u03b1 \u03ba\u03b5\u03c1\u03b4\u03af\u03b6\u03bf\u03c5\u03bd \u03b3\u03bd\u03ae\u03c3\u03b9\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03bd\u03b1 \u03c4\u03b1 \u03c0\u03c1\u03bf\u03c4\u03b5\u03af\u03bd\u03bf\u03c5\u03bd \u03bf\u03b9 \u03b2\u03bf\u03b7\u03b8\u03bf\u03af AI.",
+        "urls": [
+          "https://rankinglocal.co/el",
+          "https://rankinglocal.co/el/audit"
+        ]
+      },
+      {
+        "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435, \u041d\u0438\u043a\u043e\u0441\u0438\u0438, \u041b\u0430\u0440\u043d\u0430\u043a\u0435 \u0438 \u041f\u0430\u0444\u043e\u0441\u0435 \u043f\u043e\u044f\u0432\u043b\u044f\u0442\u044c\u0441\u044f \u0432 Google \u041a\u0430\u0440\u0442\u0430\u0445, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u043f\u043e\u043f\u0430\u0434\u0430\u0442\u044c \u0432 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI-\u0430\u0441\u0441\u0438\u0441\u0442\u0435\u043d\u0442\u043e\u0432.",
+        "urls": [
+          "https://rankinglocal.co/ru",
+          "https://rankinglocal.co/ru/audit"
+        ]
+      }
+    ],
+    "duplicate_h1s": [
+      {
+        "h1": "Blog",
+        "urls": [
+          "https://rankinglocal.co/el/blog",
+          "https://rankinglocal.co/en/blog"
+        ]
+      }
+    ],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://rankinglocal.co/el/audit",
+      "https://rankinglocal.co/el/blog",
+      "https://rankinglocal.co/el/cities/larnaca",
+      "https://rankinglocal.co/el/cities/limassol",
+      "https://rankinglocal.co/el/cities/nicosia",
+      "https://rankinglocal.co/el/cities/paphos",
+      "https://rankinglocal.co/el/industries/beauty-salons",
+      "https://rankinglocal.co/el/industries/cafes",
+      "https://rankinglocal.co/el/industries/clinics",
+      "https://rankinglocal.co/el/industries/restaurants",
+      "https://rankinglocal.co/el/industries/shops",
+      "https://rankinglocal.co/en/audit",
+      "https://rankinglocal.co/en/blog",
+      "https://rankinglocal.co/en/cities/larnaca",
+      "https://rankinglocal.co/en/cities/limassol",
+      "https://rankinglocal.co/en/cities/nicosia",
+      "https://rankinglocal.co/en/cities/paphos",
+      "https://rankinglocal.co/en/industries/beauty-salons",
+      "https://rankinglocal.co/en/industries/cafes",
+      "https://rankinglocal.co/en/industries/clinics",
+      "https://rankinglocal.co/en/industries/restaurants",
+      "https://rankinglocal.co/en/industries/shops",
+      "https://rankinglocal.co/ru/audit",
+      "https://rankinglocal.co/ru/blog",
+      "https://rankinglocal.co/ru/cities/larnaca",
+      "https://rankinglocal.co/ru/cities/limassol",
+      "https://rankinglocal.co/ru/cities/nicosia",
+      "https://rankinglocal.co/ru/cities/paphos",
+      "https://rankinglocal.co/ru/industries/beauty-salons",
+      "https://rankinglocal.co/ru/industries/cafes",
+      "https://rankinglocal.co/ru/industries/clinics",
+      "https://rankinglocal.co/ru/industries/restaurants",
+      "https://rankinglocal.co/ru/industries/shops"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://rankinglocal.co/",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/blog",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/cities/larnaca",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/cities/limassol",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/cities/nicosia",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/cities/paphos",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/industries/beauty-salons",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/industries/cafes",
+        "inlinks": 17
+      },
+      {
+        "url": "https://rankinglocal.co/el/industries/clinics",
+        "inlinks": 17
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://rankinglocal.co/el/audit",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/en/audit",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/ru/audit",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/ru/blog/how-ai-assistants-pick-local-businesses",
+        "inlinks": 3
+      },
+      {
+        "url": "https://rankinglocal.co/el/blog/get-more-google-reviews",
+        "inlinks": 4
+      },
+      {
+        "url": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+        "inlinks": 4
+      },
+      {
+        "url": "https://rankinglocal.co/ru/blog/get-more-google-reviews",
+        "inlinks": 4
+      },
+      {
+        "url": "https://rankinglocal.co/",
+        "inlinks": 17
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://rankinglocal.co/",
+      "final_url": "https://rankinglocal.co/en",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 1,
+      "title": "RankingLocal \u2014 Get found on Google Maps and in AI search",
+      "title_len": 56,
+      "meta_description": "We help caf\u00e9s, restaurants, salons, clinics and shops in Limassol, Nicosia, Larnaca and Paphos get found on Google Maps, earn genuine reviews and get recommended by AI assistants.",
+      "desc_len": 179,
+      "h1": [
+        "Found on Google Maps. Recommended by AI."
+      ],
+      "h1_count": 1,
+      "word_count": 1033,
+      "canonical": "https://rankinglocal.co/en",
+      "inlinks": 17,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el",
+      "final_url": "https://rankinglocal.co/el",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "RankingLocal \u2014 \u039d\u03b1 \u03c3\u03b1\u03c2 \u03b2\u03c1\u03af\u03c3\u03ba\u03bf\u03c5\u03bd \u03c3\u03c4\u03bf Google Maps \u03ba\u03b1\u03b9 \u03c3\u03c4\u03b7\u03bd \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 \u03bc\u03b5 AI",
+      "title_len": 71,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03b5 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc, \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1, \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1 \u03ba\u03b1\u03b9 \u03a0\u03ac\u03c6\u03bf \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bd\u03b1 \u03ba\u03b5\u03c1\u03b4\u03af\u03b6\u03bf\u03c5\u03bd \u03b3\u03bd\u03ae\u03c3\u03b9\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03bd\u03b1 \u03c4\u03b1 \u03c0\u03c1\u03bf\u03c4\u03b5\u03af\u03bd\u03bf\u03c5\u03bd \u03bf\u03b9 \u03b2\u03bf\u03b7\u03b8\u03bf\u03af AI.",
+      "desc_len": 204,
+      "h1": [
+        "\u03a3\u03c4\u03bf Google Maps. \u039a\u03b1\u03b9 \u03c3\u03c4\u03b9\u03c2 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03c4\u03bf\u03c5 AI."
+      ],
+      "h1_count": 1,
+      "word_count": 1017,
+      "canonical": "https://rankinglocal.co/el",
+      "inlinks": 17,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/audit",
+      "final_url": "https://rankinglocal.co/el/audit",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0394\u03c9\u03c1\u03b5\u03ac\u03bd \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2 \u03bf\u03c1\u03b1\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2 \u00b7 RankingLocal",
+      "title_len": 40,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03b5 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc, \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1, \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1 \u03ba\u03b1\u03b9 \u03a0\u03ac\u03c6\u03bf \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bd\u03b1 \u03ba\u03b5\u03c1\u03b4\u03af\u03b6\u03bf\u03c5\u03bd \u03b3\u03bd\u03ae\u03c3\u03b9\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03bd\u03b1 \u03c4\u03b1 \u03c0\u03c1\u03bf\u03c4\u03b5\u03af\u03bd\u03bf\u03c5\u03bd \u03bf\u03b9 \u03b2\u03bf\u03b7\u03b8\u03bf\u03af AI.",
+      "desc_len": 204,
+      "h1": [
+        "\u0394\u03c9\u03c1\u03b5\u03ac\u03bd \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf\u03c2 \u03bf\u03c1\u03b1\u03c4\u03cc\u03c4\u03b7\u03c4\u03b1\u03c2"
+      ],
+      "h1_count": 1,
+      "word_count": 78,
+      "canonical": null,
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/blog",
+      "final_url": "https://rankinglocal.co/el/blog",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Blog: Google Maps, \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 AI \u03b3\u03b9\u03b1 \u03c4\u03bf\u03c0\u03b9\u03ba\u03ad\u03c2 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u00b7 RankingLocal",
+      "title_len": 84,
+      "meta_description": "\u03a0\u03c1\u03b1\u03ba\u03c4\u03b9\u03ba\u03bf\u03af \u03bf\u03b4\u03b7\u03b3\u03bf\u03af \u03b3\u03b9\u03b1 \u03b9\u03b4\u03b9\u03bf\u03ba\u03c4\u03ae\u03c4\u03b5\u03c2 \u03c4\u03bf\u03c0\u03b9\u03ba\u03ce\u03bd \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03c9\u03bd: \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini.",
+      "desc_len": 139,
+      "h1": [
+        "Blog"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": "https://rankinglocal.co/el/blog",
+      "inlinks": 17,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/blog/get-more-google-reviews",
+      "final_url": "https://rankinglocal.co/el/blog/get-more-google-reviews",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u03a0\u03ce\u03c2 \u03bd\u03b1 \u03b1\u03c0\u03bf\u03ba\u03c4\u03ae\u03c3\u03b5\u03c4\u03b5 \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03c3\u03c4\u03bf Google \u03c7\u03c9\u03c1\u03af\u03c2 \u03bd\u03b1 \u03c0\u03b1\u03c1\u03b1\u03b2\u03b5\u03af\u03c4\u03b5 \u03c4\u03bf\u03c5\u03c2 \u03ba\u03b1\u03bd\u03cc\u03bd\u03b5\u03c2 \u00b7 RankingLocal",
+      "title_len": 97,
+      "meta_description": "\u039c\u03b9\u03b1 \u03b1\u03c0\u03bb\u03ae \u03ba\u03b1\u03b9 \u03c4\u03af\u03bc\u03b9\u03b1 \u03c1\u03bf\u03c5\u03c4\u03af\u03bd\u03b1 \u03b3\u03b9\u03b1 \u03bd\u03b1 \u03bc\u03b1\u03b6\u03b5\u03cd\u03b5\u03c4\u03b5 \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03c3\u03c4\u03bf Google \u03b1\u03c0\u03cc \u03c0\u03c1\u03b1\u03b3\u03bc\u03b1\u03c4\u03b9\u03ba\u03bf\u03cd\u03c2 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2, \u03ba\u03b1\u03b9 \u03bf\u03b9 \u00ab\u03c3\u03c5\u03bd\u03c4\u03bf\u03bc\u03b5\u03cd\u03c3\u03b5\u03b9\u03c2\u00bb \u03c0\u03bf\u03c5 \u03bc\u03c0\u03bf\u03c1\u03bf\u03cd\u03bd \u03bd\u03b1 \u03b2\u03bb\u03ac\u03c8\u03bf\u03c5\u03bd \u03c4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2.",
+      "desc_len": 161,
+      "h1": [
+        "\u03a0\u03ce\u03c2 \u03bd\u03b1 \u03b1\u03c0\u03bf\u03ba\u03c4\u03ae\u03c3\u03b5\u03c4\u03b5 \u03c0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03b5\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03c3\u03c4\u03bf Google \u03c7\u03c9\u03c1\u03af\u03c2 \u03bd\u03b1 \u03c0\u03b1\u03c1\u03b1\u03b2\u03b5\u03af\u03c4\u03b5 \u03c4\u03bf\u03c5\u03c2 \u03ba\u03b1\u03bd\u03cc\u03bd\u03b5\u03c2"
+      ],
+      "h1_count": 1,
+      "word_count": 486,
+      "canonical": "https://rankinglocal.co/el/blog/get-more-google-reviews",
+      "inlinks": 4,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+      "final_url": "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u03a0\u03ce\u03c2 \u03b1\u03c0\u03bf\u03c6\u03b1\u03c3\u03af\u03b6\u03bf\u03c5\u03bd \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini \u03c0\u03bf\u03b9\u03b1 \u03c4\u03bf\u03c0\u03b9\u03ba\u03ae \u03b5\u03c0\u03b9\u03c7\u03b5\u03af\u03c1\u03b7\u03c3\u03b7 \u03b8\u03b1 \u03c0\u03c1\u03bf\u03c4\u03b5\u03af\u03bd\u03bf\u03c5\u03bd \u00b7 RankingLocal",
+      "title_len": 92,
+      "meta_description": "\u038c\u03c4\u03b1\u03bd \u03ba\u03ac\u03c0\u03bf\u03b9\u03bf\u03c2 \u03c1\u03c9\u03c4\u03ac \u03ad\u03bd\u03b1\u03bd \u03c8\u03b7\u03c6\u03b9\u03b1\u03ba\u03cc \u03b2\u03bf\u03b7\u03b8\u03cc AI \u03c0\u03bf\u03cd \u03bd\u03b1 \u03c6\u03ac\u03b5\u03b9 \u03ae \u03c0\u03bf\u03b9\u03bf\u03bd \u03bd\u03b1 \u03ba\u03b1\u03bb\u03ad\u03c3\u03b5\u03b9, \u03b1\u03c0\u03cc \u03c0\u03bf\u03cd \u03ad\u03c1\u03c7\u03b5\u03c4\u03b1\u03b9 \u03b7 \u03b1\u03c0\u03ac\u03bd\u03c4\u03b7\u03c3\u03b7; \u03a4\u03b9 \u03be\u03ad\u03c1\u03bf\u03c5\u03bc\u03b5, \u03ba\u03b1\u03b9 \u03c0\u03ad\u03bd\u03c4\u03b5 \u03c0\u03c1\u03ac\u03b3\u03bc\u03b1\u03c4\u03b1 \u03c0\u03bf\u03c5 \u03bc\u03c0\u03bf\u03c1\u03b5\u03af\u03c4\u03b5 \u03bd\u03b1 \u03ba\u03ac\u03bd\u03b5\u03c4\u03b5.",
+      "desc_len": 154,
+      "h1": [
+        "\u03a0\u03ce\u03c2 \u03b1\u03c0\u03bf\u03c6\u03b1\u03c3\u03af\u03b6\u03bf\u03c5\u03bd \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini \u03c0\u03bf\u03b9\u03b1 \u03c4\u03bf\u03c0\u03b9\u03ba\u03ae \u03b5\u03c0\u03b9\u03c7\u03b5\u03af\u03c1\u03b7\u03c3\u03b7 \u03b8\u03b1 \u03c0\u03c1\u03bf\u03c4\u03b5\u03af\u03bd\u03bf\u03c5\u03bd"
+      ],
+      "h1_count": 1,
+      "word_count": 463,
+      "canonical": "https://rankinglocal.co/el/blog/how-ai-assistants-pick-local-businesses",
+      "inlinks": 3,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/cities/larnaca",
+      "final_url": "https://rankinglocal.co/el/cities/larnaca",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 AI \u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7 \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1 \u00b7 RankingLocal",
+      "title_len": 70,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03c4\u03b7 \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1 \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bc\u03b5 \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 204,
+      "h1": [
+        "\u0395\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf Google Maps \u03c3\u03c4\u03b7 \u039b\u03ac\u03c1\u03bd\u03b1\u03ba\u03b1"
+      ],
+      "h1_count": 1,
+      "word_count": 243,
+      "canonical": "https://rankinglocal.co/el/cities/larnaca",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/cities/limassol",
+      "final_url": "https://rankinglocal.co/el/cities/limassol",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 AI \u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc \u00b7 RankingLocal",
+      "title_len": 69,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03c4\u03b7 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bc\u03b5 \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 203,
+      "h1": [
+        "\u0395\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf Google Maps \u03c3\u03c4\u03b7 \u039b\u03b5\u03bc\u03b5\u03c3\u03cc"
+      ],
+      "h1_count": 1,
+      "word_count": 247,
+      "canonical": "https://rankinglocal.co/el/cities/limassol",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/cities/nicosia",
+      "final_url": "https://rankinglocal.co/el/cities/nicosia",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 AI \u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7 \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1 \u00b7 RankingLocal",
+      "title_len": 71,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03c4\u03b7 \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1 \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bc\u03b5 \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 205,
+      "h1": [
+        "\u0395\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf Google Maps \u03c3\u03c4\u03b7 \u039b\u03b5\u03c5\u03ba\u03c9\u03c3\u03af\u03b1"
+      ],
+      "h1_count": 1,
+      "word_count": 241,
+      "canonical": "https://rankinglocal.co/el/cities/nicosia",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/cities/paphos",
+      "final_url": "https://rankinglocal.co/el/cities/paphos",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03b1\u03bd\u03b1\u03b6\u03ae\u03c4\u03b7\u03c3\u03b7 AI \u03b3\u03b9\u03b1 \u03b5\u03c0\u03b9\u03c7\u03b5\u03b9\u03c1\u03ae\u03c3\u03b5\u03b9\u03c2 \u03c3\u03c4\u03b7\u03bd \u03a0\u03ac\u03c6\u03bf \u00b7 RankingLocal",
+      "title_len": 68,
+      "meta_description": "\u0392\u03bf\u03b7\u03b8\u03ac\u03bc\u03b5 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1, \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u03c3\u03c4\u03b7\u03bd \u03a0\u03ac\u03c6\u03bf \u03bd\u03b1 \u03b5\u03bc\u03c6\u03b1\u03bd\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9 \u03c3\u03c4\u03bf Google Maps, \u03bc\u03b5 \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf ChatGPT \u03ba\u03b1\u03b9 \u03c4\u03bf Gemini. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 202,
+      "h1": [
+        "\u0395\u03bc\u03c6\u03b1\u03bd\u03b9\u03c3\u03c4\u03b5\u03af\u03c4\u03b5 \u03c3\u03c4\u03bf Google Maps \u03c3\u03c4\u03b7\u03bd \u03a0\u03ac\u03c6\u03bf"
+      ],
+      "h1_count": 1,
+      "word_count": 247,
+      "canonical": "https://rankinglocal.co/el/cities/paphos",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/industries/beauty-salons",
+      "final_url": "https://rankinglocal.co/el/industries/beauty-salons",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1 \u03ba\u03b1\u03b9 \u03ba\u03ad\u03bd\u03c4\u03c1\u03b1 \u03b1\u03b9\u03c3\u03b8\u03b7\u03c4\u03b9\u03ba\u03ae\u03c2 \u00b7 RankingLocal",
+      "title_len": 81,
+      "meta_description": "\u03a4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2 \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1 \u03ba\u03b1\u03b9 \u03ba\u03ad\u03bd\u03c4\u03c1\u03b1 \u03b1\u03b9\u03c3\u03b8\u03b7\u03c4\u03b9\u03ba\u03ae\u03c2, \u03ba\u03ac\u03b8\u03b5 \u03bc\u03ae\u03bd\u03b1 \u03b1\u03c0\u03cc \u03b5\u03bc\u03ac\u03c2. \u03a3\u03c4\u03b1 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac, \u03b1\u03b3\u03b3\u03bb\u03b9\u03ba\u03ac \u03ae \u03c1\u03c9\u03c3\u03b9\u03ba\u03ac. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 189,
+      "h1": [
+        "\u03a0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf Google Maps \u03b3\u03b9\u03b1 \u03ba\u03bf\u03bc\u03bc\u03c9\u03c4\u03ae\u03c1\u03b9\u03b1 \u03ba\u03b1\u03b9 \u03ba\u03ad\u03bd\u03c4\u03c1\u03b1 \u03b1\u03b9\u03c3\u03b8\u03b7\u03c4\u03b9\u03ba\u03ae\u03c2"
+      ],
+      "h1_count": 1,
+      "word_count": 252,
+      "canonical": "https://rankinglocal.co/el/industries/beauty-salons",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/industries/cafes",
+      "final_url": "https://rankinglocal.co/el/industries/cafes",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2 \u00b7 RankingLocal",
+      "title_len": 59,
+      "meta_description": "\u03a4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2 \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2, \u03ba\u03ac\u03b8\u03b5 \u03bc\u03ae\u03bd\u03b1 \u03b1\u03c0\u03cc \u03b5\u03bc\u03ac\u03c2. \u03a3\u03c4\u03b1 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac, \u03b1\u03b3\u03b3\u03bb\u03b9\u03ba\u03ac \u03ae \u03c1\u03c9\u03c3\u03b9\u03ba\u03ac. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 167,
+      "h1": [
+        "\u03a0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf Google Maps \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c6\u03b5\u03c4\u03ad\u03c1\u03b9\u03b5\u03c2"
+      ],
+      "h1_count": 1,
+      "word_count": 245,
+      "canonical": "https://rankinglocal.co/el/industries/cafes",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/industries/clinics",
+      "final_url": "https://rankinglocal.co/el/industries/clinics",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03b9\u03b1\u03c4\u03c1\u03b5\u03af\u03b1 \u00b7 RankingLocal",
+      "title_len": 69,
+      "meta_description": "\u03a4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2 \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03b9\u03b1\u03c4\u03c1\u03b5\u03af\u03b1, \u03ba\u03ac\u03b8\u03b5 \u03bc\u03ae\u03bd\u03b1 \u03b1\u03c0\u03cc \u03b5\u03bc\u03ac\u03c2. \u03a3\u03c4\u03b1 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac, \u03b1\u03b3\u03b3\u03bb\u03b9\u03ba\u03ac \u03ae \u03c1\u03c9\u03c3\u03b9\u03ba\u03ac. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 177,
+      "h1": [
+        "\u03a0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf Google Maps \u03b3\u03b9\u03b1 \u03ba\u03bb\u03b9\u03bd\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03b9\u03b1\u03c4\u03c1\u03b5\u03af\u03b1"
+      ],
+      "h1_count": 1,
+      "word_count": 236,
+      "canonical": "https://rankinglocal.co/el/industries/clinics",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/industries/restaurants",
+      "final_url": "https://rankinglocal.co/el/industries/restaurants",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1 \u00b7 RankingLocal",
+      "title_len": 59,
+      "meta_description": "\u03a4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2 \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1, \u03ba\u03ac\u03b8\u03b5 \u03bc\u03ae\u03bd\u03b1 \u03b1\u03c0\u03cc \u03b5\u03bc\u03ac\u03c2. \u03a3\u03c4\u03b1 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac, \u03b1\u03b3\u03b3\u03bb\u03b9\u03ba\u03ac \u03ae \u03c1\u03c9\u03c3\u03b9\u03ba\u03ac. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 167,
+      "h1": [
+        "\u03a0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf Google Maps \u03b3\u03b9\u03b1 \u03b5\u03c3\u03c4\u03b9\u03b1\u03c4\u03cc\u03c1\u03b9\u03b1"
+      ],
+      "h1_count": 1,
+      "word_count": 254,
+      "canonical": "https://rankinglocal.co/el/industries/restaurants",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/industries/shops",
+      "final_url": "https://rankinglocal.co/el/industries/shops",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps & \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae \u03c3\u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1 \u00b7 RankingLocal",
+      "title_len": 60,
+      "meta_description": "\u03a4\u03bf \u03c0\u03c1\u03bf\u03c6\u03af\u03bb \u03c3\u03b1\u03c2 \u03c3\u03c4\u03bf Google Maps, \u03b1\u03bb\u03b7\u03b8\u03b9\u03bd\u03ad\u03c2 \u03ba\u03c1\u03b9\u03c4\u03b9\u03ba\u03ad\u03c2 \u03ba\u03b1\u03b9 \u03c0\u03c1\u03bf\u03c4\u03ac\u03c3\u03b5\u03b9\u03c2 \u03b1\u03c0\u03cc \u03c4\u03b7\u03bd AI \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1, \u03ba\u03ac\u03b8\u03b5 \u03bc\u03ae\u03bd\u03b1 \u03b1\u03c0\u03cc \u03b5\u03bc\u03ac\u03c2. \u03a3\u03c4\u03b1 \u03b5\u03bb\u03bb\u03b7\u03bd\u03b9\u03ba\u03ac, \u03b1\u03b3\u03b3\u03bb\u03b9\u03ba\u03ac \u03ae \u03c1\u03c9\u03c3\u03b9\u03ba\u03ac. \u03a0\u03b1\u03ba\u03ad\u03c4\u03b1 \u03b1\u03c0\u03cc 39\u00a0\u20ac \u03c4\u03bf\u03bd \u03bc\u03ae\u03bd\u03b1.",
+      "desc_len": 168,
+      "h1": [
+        "\u03a0\u03b5\u03c1\u03b9\u03c3\u03c3\u03cc\u03c4\u03b5\u03c1\u03bf\u03b9 \u03c0\u03b5\u03bb\u03ac\u03c4\u03b5\u03c2 \u03b1\u03c0\u03cc \u03c4\u03bf Google Maps \u03b3\u03b9\u03b1 \u03ba\u03b1\u03c4\u03b1\u03c3\u03c4\u03ae\u03bc\u03b1\u03c4\u03b1"
+      ],
+      "h1_count": 1,
+      "word_count": 239,
+      "canonical": "https://rankinglocal.co/el/industries/shops",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/privacy",
+      "final_url": "https://rankinglocal.co/el/privacy",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u03a0\u03bf\u03bb\u03b9\u03c4\u03b9\u03ba\u03ae \u0391\u03c0\u03bf\u03c1\u03c1\u03ae\u03c4\u03bf\u03c5 \u00b7 RankingLocal",
+      "title_len": 33,
+      "meta_description": "\u03a0\u03bf\u03b9\u03b1 \u03b4\u03b5\u03b4\u03bf\u03bc\u03ad\u03bd\u03b1 \u03c3\u03c5\u03bb\u03bb\u03ad\u03b3\u03b5\u03b9 \u03c4\u03bf RankingLocal \u03cc\u03c4\u03b1\u03bd \u03c7\u03c1\u03b7\u03c3\u03b9\u03bc\u03bf\u03c0\u03bf\u03b9\u03b5\u03af\u03c4\u03b5 \u03c4\u03bf\u03bd \u03b4\u03c9\u03c1\u03b5\u03ac\u03bd \u03ad\u03bb\u03b5\u03b3\u03c7\u03bf, \u03b5\u03c0\u03b9\u03ba\u03bf\u03b9\u03bd\u03c9\u03bd\u03b5\u03af\u03c4\u03b5 \u03bc\u03b1\u03b6\u03af \u03bc\u03b1\u03c2 \u03ae \u03b5\u03b3\u03b3\u03c1\u03ac\u03c6\u03b5\u03c3\u03c4\u03b5, \u03b3\u03b9\u03b1\u03c4\u03af, \u03bc\u03b5 \u03c0\u03bf\u03b9\u03bf\u03c5\u03c2 \u03c4\u03b1 \u03bc\u03bf\u03b9\u03c1\u03b1\u03b6\u03cc\u03bc\u03b1\u03c3\u03c4\u03b5 \u03ba\u03b1\u03b9 \u03c0\u03ce\u03c2 \u03b1\u03c3\u03ba\u03b5\u03af\u03c4\u03b5 \u03c4\u03b1 \u03b4\u03b9\u03ba\u03b1\u03b9\u03ce\u03bc\u03b1\u03c4\u03ac \u03c3\u03b1\u03c2 \u03b2\u03ac\u03c3\u03b5\u03b9 GDPR.",
+      "desc_len": 193,
+      "h1": [
+        "\u03a0\u03bf\u03bb\u03b9\u03c4\u03b9\u03ba\u03ae \u0391\u03c0\u03bf\u03c1\u03c1\u03ae\u03c4\u03bf\u03c5"
+      ],
+      "h1_count": 1,
+      "word_count": 956,
+      "canonical": "https://rankinglocal.co/el/privacy",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/el/terms",
+      "final_url": "https://rankinglocal.co/el/terms",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u038c\u03c1\u03bf\u03b9 \u03a7\u03c1\u03ae\u03c3\u03b7\u03c2 \u00b7 RankingLocal",
+      "title_len": 26,
+      "meta_description": "\u039f\u03b9 \u03cc\u03c1\u03bf\u03b9 \u03c7\u03c1\u03ae\u03c3\u03b7\u03c2 \u03c4\u03bf\u03c5 rankinglocal.co, \u03c4\u03bf\u03c5 \u03b4\u03c9\u03c1\u03b5\u03ac\u03bd \u03b5\u03bb\u03ad\u03b3\u03c7\u03bf\u03c5 \u03c0\u03c1\u03bf\u03b2\u03bf\u03bb\u03ae\u03c2 \u03ba\u03b1\u03b9 \u03c4\u03c9\u03bd \u03bc\u03b7\u03bd\u03b9\u03b1\u03af\u03c9\u03bd \u03c0\u03b1\u03ba\u03ad\u03c4\u03c9\u03bd \u03c4\u03bf\u03c0\u03b9\u03ba\u03bf\u03cd \u03bc\u03ac\u03c1\u03ba\u03b5\u03c4\u03b9\u03bd\u03b3\u03ba \u03c4\u03bf\u03c5 RankingLocal: \u03c7\u03c1\u03ad\u03c9\u03c3\u03b7, \u03b1\u03ba\u03cd\u03c1\u03c9\u03c3\u03b7, \u03c5\u03c0\u03bf\u03c7\u03c1\u03b5\u03ce\u03c3\u03b5\u03b9\u03c2 \u03ba\u03b1\u03b9 \u03b5\u03c5\u03b8\u03cd\u03bd\u03b7.",
+      "desc_len": 166,
+      "h1": [
+        "\u038c\u03c1\u03bf\u03b9 \u03a7\u03c1\u03ae\u03c3\u03b7\u03c2"
+      ],
+      "h1_count": 1,
+      "word_count": 860,
+      "canonical": "https://rankinglocal.co/el/terms",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/audit",
+      "final_url": "https://rankinglocal.co/en/audit",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Free visibility check \u00b7 RankingLocal",
+      "title_len": 36,
+      "meta_description": "We help caf\u00e9s, restaurants, salons, clinics and shops in Limassol, Nicosia, Larnaca and Paphos get found on Google Maps, earn genuine reviews and get recommended by AI assistants.",
+      "desc_len": 179,
+      "h1": [
+        "Free visibility check"
+      ],
+      "h1_count": 1,
+      "word_count": 82,
+      "canonical": null,
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/blog",
+      "final_url": "https://rankinglocal.co/en/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Blog: Google Maps, reviews and AI search for local businesses \u00b7 RankingLocal",
+      "title_len": 76,
+      "meta_description": "Practical guides for local business owners: Google Maps profiles, genuine reviews and getting recommended by ChatGPT and Gemini.",
+      "desc_len": 128,
+      "h1": [
+        "Blog"
+      ],
+      "h1_count": 1,
+      "word_count": 116,
+      "canonical": "https://rankinglocal.co/en/blog",
+      "inlinks": 17,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+      "final_url": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to get more Google reviews without breaking the rules \u00b7 RankingLocal",
+      "title_len": 72,
+      "meta_description": "A simple, honest routine for collecting more Google reviews from real customers, and the shortcuts that can get your profile penalised.",
+      "desc_len": 135,
+      "h1": [
+        "How to get more Google reviews without breaking the rules"
+      ],
+      "h1_count": 1,
+      "word_count": 472,
+      "canonical": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+      "inlinks": 4,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+      "final_url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How ChatGPT and Gemini decide which local business to recommend \u00b7 RankingLocal",
+      "title_len": 78,
+      "meta_description": "When someone asks an AI assistant where to eat or who to call, where does the answer come from? What we know, and five things you can do about it.",
+      "desc_len": 146,
+      "h1": [
+        "How ChatGPT and Gemini decide which local business to recommend"
+      ],
+      "h1_count": 1,
+      "word_count": 447,
+      "canonical": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+      "inlinks": 3,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/cities/larnaca",
+      "final_url": "https://rankinglocal.co/en/cities/larnaca",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI search for businesses in Larnaca \u00b7 RankingLocal",
+      "title_len": 64,
+      "meta_description": "We get caf\u00e9s, restaurants, salons, clinics and shops in Larnaca found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from \u20ac39 a month.",
+      "desc_len": 175,
+      "h1": [
+        "Get found on Google Maps in Larnaca"
+      ],
+      "h1_count": 1,
+      "word_count": 236,
+      "canonical": "https://rankinglocal.co/en/cities/larnaca",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/cities/limassol",
+      "final_url": "https://rankinglocal.co/en/cities/limassol",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI search for businesses in Limassol \u00b7 RankingLocal",
+      "title_len": 65,
+      "meta_description": "We get caf\u00e9s, restaurants, salons, clinics and shops in Limassol found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from \u20ac39 a month.",
+      "desc_len": 176,
+      "h1": [
+        "Get found on Google Maps in Limassol"
+      ],
+      "h1_count": 1,
+      "word_count": 238,
+      "canonical": "https://rankinglocal.co/en/cities/limassol",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/cities/nicosia",
+      "final_url": "https://rankinglocal.co/en/cities/nicosia",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI search for businesses in Nicosia \u00b7 RankingLocal",
+      "title_len": 64,
+      "meta_description": "We get caf\u00e9s, restaurants, salons, clinics and shops in Nicosia found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from \u20ac39 a month.",
+      "desc_len": 175,
+      "h1": [
+        "Get found on Google Maps in Nicosia"
+      ],
+      "h1_count": 1,
+      "word_count": 235,
+      "canonical": "https://rankinglocal.co/en/cities/nicosia",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/cities/paphos",
+      "final_url": "https://rankinglocal.co/en/cities/paphos",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI search for businesses in Paphos \u00b7 RankingLocal",
+      "title_len": 63,
+      "meta_description": "We get caf\u00e9s, restaurants, salons, clinics and shops in Paphos found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from \u20ac39 a month.",
+      "desc_len": 174,
+      "h1": [
+        "Get found on Google Maps in Paphos"
+      ],
+      "h1_count": 1,
+      "word_count": 239,
+      "canonical": "https://rankinglocal.co/en/cities/paphos",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/industries/beauty-salons",
+      "final_url": "https://rankinglocal.co/en/industries/beauty-salons",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI visibility for beauty salons \u00b7 RankingLocal",
+      "title_len": 60,
+      "meta_description": "Your Google Maps profile, genuine reviews and AI recommendations for beauty salons, done for you every month. In English, Greek or Russian. Plans from \u20ac39 a month.",
+      "desc_len": 163,
+      "h1": [
+        "More customers from Google Maps for beauty salons"
+      ],
+      "h1_count": 1,
+      "word_count": 248,
+      "canonical": "https://rankinglocal.co/en/industries/beauty-salons",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/industries/cafes",
+      "final_url": "https://rankinglocal.co/en/industries/cafes",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI visibility for caf\u00e9s \u00b7 RankingLocal",
+      "title_len": 52,
+      "meta_description": "Your Google Maps profile, genuine reviews and AI recommendations for caf\u00e9s, done for you every month. In English, Greek or Russian. Plans from \u20ac39 a month.",
+      "desc_len": 155,
+      "h1": [
+        "More customers from Google Maps for caf\u00e9s"
+      ],
+      "h1_count": 1,
+      "word_count": 245,
+      "canonical": "https://rankinglocal.co/en/industries/cafes",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/industries/clinics",
+      "final_url": "https://rankinglocal.co/en/industries/clinics",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI visibility for clinics \u00b7 RankingLocal",
+      "title_len": 54,
+      "meta_description": "Your Google Maps profile, genuine reviews and AI recommendations for clinics, done for you every month. In English, Greek or Russian. Plans from \u20ac39 a month.",
+      "desc_len": 157,
+      "h1": [
+        "More customers from Google Maps for clinics"
+      ],
+      "h1_count": 1,
+      "word_count": 241,
+      "canonical": "https://rankinglocal.co/en/industries/clinics",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/industries/restaurants",
+      "final_url": "https://rankinglocal.co/en/industries/restaurants",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI visibility for restaurants \u00b7 RankingLocal",
+      "title_len": 58,
+      "meta_description": "Your Google Maps profile, genuine reviews and AI recommendations for restaurants, done for you every month. In English, Greek or Russian. Plans from \u20ac39 a month.",
+      "desc_len": 161,
+      "h1": [
+        "More customers from Google Maps for restaurants"
+      ],
+      "h1_count": 1,
+      "word_count": 259,
+      "canonical": "https://rankinglocal.co/en/industries/restaurants",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/industries/shops",
+      "final_url": "https://rankinglocal.co/en/industries/shops",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Google Maps & AI visibility for shops \u00b7 RankingLocal",
+      "title_len": 52,
+      "meta_description": "Your Google Maps profile, genuine reviews and AI recommendations for shops, done for you every month. In English, Greek or Russian. Plans from \u20ac39 a month.",
+      "desc_len": 155,
+      "h1": [
+        "More customers from Google Maps for shops"
+      ],
+      "h1_count": 1,
+      "word_count": 250,
+      "canonical": "https://rankinglocal.co/en/industries/shops",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/privacy",
+      "final_url": "https://rankinglocal.co/en/privacy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy \u00b7 RankingLocal",
+      "title_len": 29,
+      "meta_description": "What RankingLocal collects when you use the free visibility check, contact us or subscribe, why, who we share it with and how to use your GDPR rights.",
+      "desc_len": 150,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 993,
+      "canonical": "https://rankinglocal.co/en/privacy",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/en/terms",
+      "final_url": "https://rankinglocal.co/en/terms",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Terms of Service \u00b7 RankingLocal",
+      "title_len": 31,
+      "meta_description": "The terms for using rankinglocal.co, the free visibility check and RankingLocal's monthly local-marketing plans: billing, cancellation, responsibilities and liability.",
+      "desc_len": 167,
+      "h1": [
+        "Terms of Service"
+      ],
+      "h1_count": 1,
+      "word_count": 905,
+      "canonical": "https://rankinglocal.co/en/terms",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru",
+      "final_url": "https://rankinglocal.co/ru",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "RankingLocal \u2014 \u0412\u0430\u0441 \u043d\u0430\u0445\u043e\u0434\u044f\u0442 \u0432 Google \u041a\u0430\u0440\u0442\u0430\u0445 \u0438 \u0432 AI-\u043f\u043e\u0438\u0441\u043a\u0435",
+      "title_len": 56,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435, \u041d\u0438\u043a\u043e\u0441\u0438\u0438, \u041b\u0430\u0440\u043d\u0430\u043a\u0435 \u0438 \u041f\u0430\u0444\u043e\u0441\u0435 \u043f\u043e\u044f\u0432\u043b\u044f\u0442\u044c\u0441\u044f \u0432 Google \u041a\u0430\u0440\u0442\u0430\u0445, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u043f\u043e\u043f\u0430\u0434\u0430\u0442\u044c \u0432 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI-\u0430\u0441\u0441\u0438\u0441\u0442\u0435\u043d\u0442\u043e\u0432.",
+      "desc_len": 191,
+      "h1": [
+        "\u0412 Google \u041a\u0430\u0440\u0442\u0430\u0445. \u0418 \u0432 \u0441\u043e\u0432\u0435\u0442\u0430\u0445 AI."
+      ],
+      "h1_count": 1,
+      "word_count": 927,
+      "canonical": "https://rankinglocal.co/ru",
+      "inlinks": 17,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_content_total": 1,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "FAQPage",
+        "ProfessionalService"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/audit",
+      "final_url": "https://rankinglocal.co/ru/audit",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u0438 \u00b7 RankingLocal",
+      "title_len": 44,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435, \u041d\u0438\u043a\u043e\u0441\u0438\u0438, \u041b\u0430\u0440\u043d\u0430\u043a\u0435 \u0438 \u041f\u0430\u0444\u043e\u0441\u0435 \u043f\u043e\u044f\u0432\u043b\u044f\u0442\u044c\u0441\u044f \u0432 Google \u041a\u0430\u0440\u0442\u0430\u0445, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u043f\u043e\u043f\u0430\u0434\u0430\u0442\u044c \u0432 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI-\u0430\u0441\u0441\u0438\u0441\u0442\u0435\u043d\u0442\u043e\u0432.",
+      "desc_len": 191,
+      "h1": [
+        "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0430\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u0438"
+      ],
+      "h1_count": 1,
+      "word_count": 77,
+      "canonical": null,
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/blog",
+      "final_url": "https://rankinglocal.co/ru/blog",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0411\u043b\u043e\u0433: Google Maps, \u043e\u0442\u0437\u044b\u0432\u044b \u0438 AI-\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u043c\u0435\u0441\u0442\u043d\u043e\u0433\u043e \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u00b7 RankingLocal",
+      "title_len": 72,
+      "meta_description": "\u041f\u0440\u0430\u043a\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0430 \u0434\u043b\u044f \u0432\u043b\u0430\u0434\u0435\u043b\u044c\u0446\u0435\u0432 \u043c\u0435\u0441\u0442\u043d\u043e\u0433\u043e \u0431\u0438\u0437\u043d\u0435\u0441\u0430: \u043f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043e\u0442 ChatGPT \u0438 Gemini.",
+      "desc_len": 133,
+      "h1": [
+        "\u0411\u043b\u043e\u0433"
+      ],
+      "h1_count": 1,
+      "word_count": 109,
+      "canonical": "https://rankinglocal.co/ru/blog",
+      "inlinks": 17,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/blog/get-more-google-reviews",
+      "final_url": "https://rankinglocal.co/ru/blog/get-more-google-reviews",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u041a\u0430\u043a \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043e\u0442\u0437\u044b\u0432\u043e\u0432 \u0432 Google \u0438 \u043d\u0435 \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u044c \u043f\u0440\u0430\u0432\u0438\u043b\u0430 \u00b7 RankingLocal",
+      "title_len": 73,
+      "meta_description": "\u041f\u0440\u043e\u0441\u0442\u0430\u044f \u0438 \u0447\u0435\u0441\u0442\u043d\u0430\u044f \u0441\u0445\u0435\u043c\u0430, \u043a\u0430\u043a \u0441\u043e\u0431\u0438\u0440\u0430\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043e\u0442\u0437\u044b\u0432\u043e\u0432 \u0432 Google \u043e\u0442 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0445 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432, \u0438 \u00ab\u043a\u043e\u0440\u043e\u0442\u043a\u0438\u0435 \u043f\u0443\u0442\u0438\u00bb, \u0437\u0430 \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u043f\u0440\u043e\u0444\u0438\u043b\u044c \u043c\u043e\u0433\u0443\u0442 \u043d\u0430\u043a\u0430\u0437\u0430\u0442\u044c.",
+      "desc_len": 138,
+      "h1": [
+        "\u041a\u0430\u043a \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u0431\u043e\u043b\u044c\u0448\u0435 \u043e\u0442\u0437\u044b\u0432\u043e\u0432 \u0432 Google \u0438 \u043d\u0435 \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u044c \u043f\u0440\u0430\u0432\u0438\u043b\u0430"
+      ],
+      "h1_count": 1,
+      "word_count": 400,
+      "canonical": "https://rankinglocal.co/ru/blog/get-more-google-reviews",
+      "inlinks": 4,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/blog/how-ai-assistants-pick-local-businesses",
+      "final_url": "https://rankinglocal.co/ru/blog/how-ai-assistants-pick-local-businesses",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u041a\u0430\u043a ChatGPT \u0438 Gemini \u0440\u0435\u0448\u0430\u044e\u0442, \u043a\u0430\u043a\u043e\u0439 \u043c\u0435\u0441\u0442\u043d\u044b\u0439 \u0431\u0438\u0437\u043d\u0435\u0441 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u043e\u0432\u0430\u0442\u044c \u00b7 RankingLocal",
+      "title_len": 78,
+      "meta_description": "\u041a\u043e\u0433\u0434\u0430 \u0447\u0435\u043b\u043e\u0432\u0435\u043a \u0441\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0435\u0442 AI-\u0430\u0441\u0441\u0438\u0441\u0442\u0435\u043d\u0442\u0430, \u0433\u0434\u0435 \u043f\u043e\u0435\u0441\u0442\u044c \u0438\u043b\u0438 \u043a \u043a\u043e\u043c\u0443 \u043e\u0431\u0440\u0430\u0442\u0438\u0442\u044c\u0441\u044f, \u043e\u0442\u043a\u0443\u0434\u0430 \u0431\u0435\u0440\u0451\u0442\u0441\u044f \u043e\u0442\u0432\u0435\u0442? \u0427\u0442\u043e \u0438\u0437\u0432\u0435\u0441\u0442\u043d\u043e, \u0438 \u043f\u044f\u0442\u044c \u0448\u0430\u0433\u043e\u0432, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u0432\u044b \u043c\u043e\u0436\u0435\u0442\u0435 \u0441\u0434\u0435\u043b\u0430\u0442\u044c.",
+      "desc_len": 150,
+      "h1": [
+        "\u041a\u0430\u043a ChatGPT \u0438 Gemini \u0440\u0435\u0448\u0430\u044e\u0442, \u043a\u0430\u043a\u043e\u0439 \u043c\u0435\u0441\u0442\u043d\u044b\u0439 \u0431\u0438\u0437\u043d\u0435\u0441 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u043e\u0432\u0430\u0442\u044c"
+      ],
+      "h1_count": 1,
+      "word_count": 416,
+      "canonical": "https://rankinglocal.co/ru/blog/how-ai-assistants-pick-local-businesses",
+      "inlinks": 3,
+      "outlinks": 16,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/cities/larnaca",
+      "final_url": "https://rankinglocal.co/ru/cities/larnaca",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 AI-\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u0432 \u041b\u0430\u0440\u043d\u0430\u043a\u0435 \u00b7 RankingLocal",
+      "title_len": 59,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041b\u0430\u0440\u043d\u0430\u043a\u0435 \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0432 Google Maps, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043e\u0442 ChatGPT \u0438 Gemini. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 175,
+      "h1": [
+        "\u0412\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430 Google Maps \u0432 \u041b\u0430\u0440\u043d\u0430\u043a\u0435"
+      ],
+      "h1_count": 1,
+      "word_count": 218,
+      "canonical": "https://rankinglocal.co/ru/cities/larnaca",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/cities/limassol",
+      "final_url": "https://rankinglocal.co/ru/cities/limassol",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 AI-\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435 \u00b7 RankingLocal",
+      "title_len": 61,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435 \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0432 Google Maps, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043e\u0442 ChatGPT \u0438 Gemini. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 177,
+      "h1": [
+        "\u0412\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430 Google Maps \u0432 \u041b\u0438\u043c\u0430\u0441\u0441\u043e\u043b\u0435"
+      ],
+      "h1_count": 1,
+      "word_count": 223,
+      "canonical": "https://rankinglocal.co/ru/cities/limassol",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/cities/nicosia",
+      "final_url": "https://rankinglocal.co/ru/cities/nicosia",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 AI-\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u0432 \u041d\u0438\u043a\u043e\u0441\u0438\u0438 \u00b7 RankingLocal",
+      "title_len": 59,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041d\u0438\u043a\u043e\u0441\u0438\u0438 \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0432 Google Maps, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043e\u0442 ChatGPT \u0438 Gemini. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 175,
+      "h1": [
+        "\u0412\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430 Google Maps \u0432 \u041d\u0438\u043a\u043e\u0441\u0438\u0438"
+      ],
+      "h1_count": 1,
+      "word_count": 216,
+      "canonical": "https://rankinglocal.co/ru/cities/nicosia",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/cities/paphos",
+      "final_url": "https://rankinglocal.co/ru/cities/paphos",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 AI-\u043f\u043e\u0438\u0441\u043a \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u0432 \u041f\u0430\u0444\u043e\u0441\u0435 \u00b7 RankingLocal",
+      "title_len": 58,
+      "meta_description": "\u041f\u043e\u043c\u043e\u0433\u0430\u0435\u043c \u043a\u0430\u0444\u0435, \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u0430\u043c, \u0441\u0430\u043b\u043e\u043d\u0430\u043c, \u043a\u043b\u0438\u043d\u0438\u043a\u0430\u043c \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u0430\u043c \u0432 \u041f\u0430\u0444\u043e\u0441\u0435 \u043f\u043e\u043f\u0430\u0441\u0442\u044c \u0432 Google Maps, \u043f\u043e\u043b\u0443\u0447\u0430\u0442\u044c \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 \u043e\u0442 ChatGPT \u0438 Gemini. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 174,
+      "h1": [
+        "\u0412\u0430\u0448 \u0431\u0438\u0437\u043d\u0435\u0441 \u043d\u0430 Google Maps \u0432 \u041f\u0430\u0444\u043e\u0441\u0435"
+      ],
+      "h1_count": 1,
+      "word_count": 216,
+      "canonical": "https://rankinglocal.co/ru/cities/paphos",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/industries/beauty-salons",
+      "final_url": "https://rankinglocal.co/ru/industries/beauty-salons",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u0441\u0430\u043b\u043e\u043d\u043e\u0432 \u043a\u0440\u0430\u0441\u043e\u0442\u044b \u00b7 RankingLocal",
+      "title_len": 64,
+      "meta_description": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u0441\u0430\u043b\u043e\u043d\u043e\u0432 \u043a\u0440\u0430\u0441\u043e\u0442\u044b \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u043c\u0435\u0441\u044f\u0446 \u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0451 \u0437\u0430 \u0432\u0430\u0441. \u041d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u043c, \u0433\u0440\u0435\u0447\u0435\u0441\u043a\u043e\u043c \u0438\u043b\u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 173,
+      "h1": [
+        "\u0411\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 Google Maps \u0434\u043b\u044f \u0441\u0430\u043b\u043e\u043d\u043e\u0432 \u043a\u0440\u0430\u0441\u043e\u0442\u044b"
+      ],
+      "h1_count": 1,
+      "word_count": 217,
+      "canonical": "https://rankinglocal.co/ru/industries/beauty-salons",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/industries/cafes",
+      "final_url": "https://rankinglocal.co/ru/industries/cafes",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043a\u0430\u0444\u0435 \u00b7 RankingLocal",
+      "title_len": 53,
+      "meta_description": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043a\u0430\u0444\u0435 \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u043c\u0435\u0441\u044f\u0446 \u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0451 \u0437\u0430 \u0432\u0430\u0441. \u041d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u043c, \u0433\u0440\u0435\u0447\u0435\u0441\u043a\u043e\u043c \u0438\u043b\u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 162,
+      "h1": [
+        "\u0411\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 Google Maps \u0434\u043b\u044f \u043a\u0430\u0444\u0435"
+      ],
+      "h1_count": 1,
+      "word_count": 225,
+      "canonical": "https://rankinglocal.co/ru/industries/cafes",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/industries/clinics",
+      "final_url": "https://rankinglocal.co/ru/industries/clinics",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043a\u043b\u0438\u043d\u0438\u043a \u00b7 RankingLocal",
+      "title_len": 55,
+      "meta_description": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043a\u043b\u0438\u043d\u0438\u043a \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u043c\u0435\u0441\u044f\u0446 \u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0451 \u0437\u0430 \u0432\u0430\u0441. \u041d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u043c, \u0433\u0440\u0435\u0447\u0435\u0441\u043a\u043e\u043c \u0438\u043b\u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 164,
+      "h1": [
+        "\u0411\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 Google Maps \u0434\u043b\u044f \u043a\u043b\u0438\u043d\u0438\u043a"
+      ],
+      "h1_count": 1,
+      "word_count": 218,
+      "canonical": "https://rankinglocal.co/ru/industries/clinics",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/industries/restaurants",
+      "final_url": "https://rankinglocal.co/ru/industries/restaurants",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043e\u0432 \u00b7 RankingLocal",
+      "title_len": 59,
+      "meta_description": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043e\u0432 \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u043c\u0435\u0441\u044f\u0446 \u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0451 \u0437\u0430 \u0432\u0430\u0441. \u041d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u043c, \u0433\u0440\u0435\u0447\u0435\u0441\u043a\u043e\u043c \u0438\u043b\u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 168,
+      "h1": [
+        "\u0411\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 Google Maps \u0434\u043b\u044f \u0440\u0435\u0441\u0442\u043e\u0440\u0430\u043d\u043e\u0432"
+      ],
+      "h1_count": 1,
+      "word_count": 228,
+      "canonical": "https://rankinglocal.co/ru/industries/restaurants",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/industries/shops",
+      "final_url": "https://rankinglocal.co/ru/industries/shops",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Google Maps \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u043e\u0432 \u00b7 RankingLocal",
+      "title_len": 58,
+      "meta_description": "\u041f\u0440\u043e\u0444\u0438\u043b\u044c \u0432 Google Maps, \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0435 \u043e\u0442\u0437\u044b\u0432\u044b \u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0438 AI \u0434\u043b\u044f \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u043e\u0432 \u2014 \u043a\u0430\u0436\u0434\u044b\u0439 \u043c\u0435\u0441\u044f\u0446 \u0434\u0435\u043b\u0430\u0435\u043c \u0432\u0441\u0451 \u0437\u0430 \u0432\u0430\u0441. \u041d\u0430 \u0430\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u043e\u043c, \u0433\u0440\u0435\u0447\u0435\u0441\u043a\u043e\u043c \u0438\u043b\u0438 \u0440\u0443\u0441\u0441\u043a\u043e\u043c. \u0422\u0430\u0440\u0438\u0444\u044b \u043e\u0442 39\u00a0\u20ac \u0432 \u043c\u0435\u0441\u044f\u0446.",
+      "desc_len": 167,
+      "h1": [
+        "\u0411\u043e\u043b\u044c\u0448\u0435 \u043a\u043b\u0438\u0435\u043d\u0442\u043e\u0432 \u0438\u0437 Google Maps \u0434\u043b\u044f \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u043e\u0432"
+      ],
+      "h1_count": 1,
+      "word_count": 219,
+      "canonical": "https://rankinglocal.co/ru/industries/shops",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/privacy",
+      "final_url": "https://rankinglocal.co/ru/privacy",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u043a\u043e\u043d\u0444\u0438\u0434\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438 \u00b7 RankingLocal",
+      "title_len": 42,
+      "meta_description": "\u041a\u0430\u043a\u0438\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442 RankingLocal, \u043a\u043e\u0433\u0434\u0430 \u0432\u044b \u043f\u0440\u043e\u0445\u043e\u0434\u0438\u0442\u0435 \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u0443\u044e \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443, \u043f\u0438\u0448\u0435\u0442\u0435 \u043d\u0430\u043c \u0438\u043b\u0438 \u043e\u0444\u043e\u0440\u043c\u043b\u044f\u0435\u0442\u0435 \u043f\u043e\u0434\u043f\u0438\u0441\u043a\u0443, \u0437\u0430\u0447\u0435\u043c, \u043a\u043e\u043c\u0443 \u043c\u044b \u0438\u0445 \u043f\u0435\u0440\u0435\u0434\u0430\u0451\u043c \u0438 \u043a\u0430\u043a \u0432\u043e\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u044c\u0441\u044f \u043f\u0440\u0430\u0432\u0430\u043c\u0438 \u043f\u043e GDPR.",
+      "desc_len": 177,
+      "h1": [
+        "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 \u043a\u043e\u043d\u0444\u0438\u0434\u0435\u043d\u0446\u0438\u0430\u043b\u044c\u043d\u043e\u0441\u0442\u0438"
+      ],
+      "h1_count": 1,
+      "word_count": 841,
+      "canonical": "https://rankinglocal.co/ru/privacy",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://rankinglocal.co/ru/terms",
+      "final_url": "https://rankinglocal.co/ru/terms",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0423\u0441\u043b\u043e\u0432\u0438\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u00b7 RankingLocal",
+      "title_len": 36,
+      "meta_description": "\u0423\u0441\u043b\u043e\u0432\u0438\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f rankinglocal.co, \u0431\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e\u0439 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438 \u0432\u0438\u0434\u0438\u043c\u043e\u0441\u0442\u0438 \u0438 \u0435\u0436\u0435\u043c\u0435\u0441\u044f\u0447\u043d\u044b\u0445 \u0442\u0430\u0440\u0438\u0444\u043e\u0432 RankingLocal \u043f\u043e \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u043e\u043c\u0443 \u043c\u0430\u0440\u043a\u0435\u0442\u0438\u043d\u0433\u0443: \u043e\u043f\u043b\u0430\u0442\u0430, \u043e\u0442\u043c\u0435\u043d\u0430, \u043e\u0431\u044f\u0437\u0430\u043d\u043d\u043e\u0441\u0442\u0438 \u0438 \u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0441\u0442\u044c.",
+      "desc_len": 176,
+      "h1": [
+        "\u0423\u0441\u043b\u043e\u0432\u0438\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f"
+      ],
+      "h1_count": 1,
+      "word_count": 774,
+      "canonical": "https://rankinglocal.co/ru/terms",
+      "inlinks": 17,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_content_total": 0,
+      "images_missing_alt": 0,
+      "images_control_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

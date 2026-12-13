@@ -1,0 +1,1291 @@
+{
+  "meta": {
+    "domain": "rankinglocal.co",
+    "url": "https://rankinglocal.co/",
+    "audit_date": "2026-12-13",
+    "pages_crawled": 48,
+    "html_pages": 48,
+    "sitemap_urls": 45,
+    "data_sources": [
+      "render_page",
+      "crawl_site",
+      "sitemap_discovery",
+      "transport_check",
+      "page_checks",
+      "content_quality",
+      "Lighthouse (lab)",
+      "Playwright screenshots",
+      "WebSearch",
+      "Common Crawl"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PSI (quota 429)",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster"
+    ]
+  },
+  "summary": {
+    "health_score": 72,
+    "business_type": "Local Service (service-area agency: local SEO / GBP / AI visibility, Cyprus)",
+    "top_findings": [
+      "No off-site entity: no GBP link, no reviews, no sameAs, 0/5 grounding queries",
+      "27 thin, ~50%-templated city/industry pages (215-260 words)",
+      "No proof of results (case studies/testimonials) and no founder bio",
+      "24 font preloads drag mobile performance (Lighthouse 68-79)",
+      "Temporary 307 root redirect and no HSTS"
+    ],
+    "quick_wins": [
+      "Trim fonts in layout.tsx",
+      "Shorten meta descriptions (fixes/04 CSV)",
+      "Fix Article publisher @id and add Service schema",
+      "Permanent root redirect + HSTS/security headers",
+      "Add primary CTA above the fold on city pages"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 84,
+      "weight": 22,
+      "what_works": [
+        "All 48 crawled pages 200, no broken links",
+        "robots.txt open; sitemap valid (45 URLs) and fully crawled",
+        "Reciprocal hreflang en/el/ru + x-default in head and sitemap",
+        "Self-referencing canonicals; SSR content in HTML",
+        "TLS 1.3; www 301 to apex",
+        "/audit pages correctly noindex and excluded from sitemap"
+      ],
+      "findings": [
+        {
+          "title": "Root / redirects with 307 (temporary) to /en",
+          "severity": "Medium",
+          "description": "https://rankinglocal.co/ returns 307 to /en (next-intl locale redirect); http->https adds a second hop.",
+          "recommendation": "Make the root locale redirect permanent (308/301) for crawlers, or serve x-default content at /.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -sI https://rankinglocal.co/ shows 301/308"
+        },
+        {
+          "title": "No HSTS header",
+          "severity": "Medium",
+          "description": "Strict-Transport-Security absent on HTML responses.",
+          "recommendation": "Add HSTS (max-age=31536000; includeSubDomains) via next.config headers().",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -sI https://rankinglocal.co/en | grep -i strict-transport"
+        },
+        {
+          "title": "Other security headers missing",
+          "severity": "Low",
+          "description": "No X-Content-Type-Options, frame protection, Referrer-Policy, Permissions-Policy, CSP.",
+          "recommendation": "Add nosniff, frame-ancestors/X-Frame-Options, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "transport_check.py shows headers present"
+        },
+        {
+          "title": "HTML not compressed when client accepts only brotli",
+          "severity": "Low",
+          "description": "Accept-Encoding: br returns 178 KB uncompressed; gzip works (browsers send both, so impact is small).",
+          "recommendation": "Enable brotli at the edge/Next compression or leave as is.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -H 'Accept-Encoding: br' shows content-encoding: br"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 58,
+      "weight": 23,
+      "what_works": [
+        "No fact contradictions across pages, schema and llms.txt",
+        "Honest FAQ answers (no fake reviews, no AI-placement promises)",
+        "Illustrative examples clearly labelled",
+        "No AI-filler phrasing detected"
+      ],
+      "findings": [
+        {
+          "title": "Thin, templated city and industry pages",
+          "severity": "High",
+          "description": "27 programmatic pages (4 cities + 5 industries x 3 locales) at ~215-260 words; trigram overlap 0.50-0.54 between siblings. Only intro, sample searches and districts differ.",
+          "recommendation": "Expand each to 500+ words of genuinely local content (local competition notes, district specifics, a real or permissioned example, city FAQ). Do not add more cities/industries before this (30-page warning threshold).",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Word count >=500 and trigram overlap <0.35 between siblings; pages indexed in GSC"
+        },
+        {
+          "title": "No proof of experience or results",
+          "severity": "High",
+          "description": "No case studies, testimonials or reviews; only 'Illustrative — not a real client' cards.",
+          "recommendation": "Publish 1-3 real (permissioned) before/after case studies and show genuine Google reviews once they exist.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "At least one case study page live and linked from home/city pages"
+        },
+        {
+          "title": "Weak founder authority",
+          "severity": "High",
+          "description": "Founder named but no bio, credentials or external profiles; /en/about is 404 (bio intentionally hidden); author URL is /en#about.",
+          "recommendation": "Write the founder bio/About page and link LinkedIn/GBP profiles via sameAs.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "About page 200 with Person schema + sameAs"
+        },
+        {
+          "title": "Blog is shallow",
+          "severity": "Medium",
+          "description": "2 posts of ~450 words; no topical cluster.",
+          "recommendation": "Build the Cyprus Google Maps & AI search pillar plus spokes (see cluster findings).",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Posts indexed; impressions for Cyprus queries in GSC"
+        },
+        {
+          "title": "'We' voice vs one-person business",
+          "severity": "Low",
+          "description": "Copy says 'we/our team' while also promising you talk to one person.",
+          "recommendation": "Pick one voice; a named solo expert is a trust asset.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Copy review"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 74,
+      "weight": 20,
+      "what_works": [
+        "One H1 per page",
+        "Unique titles per page and locale",
+        "Descriptive internal links between city/industry pages"
+      ],
+      "findings": [
+        {
+          "title": "Meta descriptions too long",
+          "severity": "Medium",
+          "description": "Homepage 179 chars (all locales), city pages 174-205 chars; truncated in SERPs.",
+          "recommendation": "Use rows in fixes/04-titles-and-descriptions.csv (<=160 chars).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "All descriptions <=160 chars in re-crawl"
+        },
+        {
+          "title": "'google maps' targeted by 32+ pages",
+          "severity": "Medium",
+          "description": "Every city and industry page leads with the same Google Maps phrasing - keyword cannibalisation risk.",
+          "recommendation": "Give each page a distinct primary term (e.g. 'Google Maps for restaurants in Cyprus', 'local SEO Limassol').",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "GSC: one URL per query cluster"
+        },
+        {
+          "title": "/el/blog H1 untranslated",
+          "severity": "Low",
+          "description": "Greek blog index H1 reads 'Blog'.",
+          "recommendation": "Translate the H1.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View /el/blog"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 72,
+      "weight": 10,
+      "what_works": [
+        "Valid server-rendered JSON-LD on every indexable page",
+        "ProfessionalService with areaServed, OfferCatalog, founder",
+        "Article + BreadcrumbList on posts"
+      ],
+      "findings": [
+        {
+          "title": "Article publisher conflicts with #business @id",
+          "severity": "Medium",
+          "description": "Blog Article publisher is typed Organization with @id #business, which the homepage types as ProfessionalService.",
+          "recommendation": "Reference publisher as {\"@id\": \"https://rankinglocal.co/#business\"} only.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema validator shows one entity type for #business"
+        },
+        {
+          "title": "No Service schema on city/industry pages",
+          "severity": "Medium",
+          "description": "Those pages carry BreadcrumbList only.",
+          "recommendation": "Add Service with provider @id and areaServed (template: fixes/02-page-schema.jsonld).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test parses Service"
+        },
+        {
+          "title": "No sameAs / WebSite node; SVG logo",
+          "severity": "Low",
+          "description": "Entity has no sameAs links; logo is icon.svg (Google prefers raster).",
+          "recommendation": "Add sameAs once profiles exist; add a 512px PNG logo and a WebSite node.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema validator"
+        },
+        {
+          "title": "FAQPage present on homepage",
+          "severity": "Info",
+          "description": "FAQ rich results retired for all sites on May 7 2026; markup is harmless.",
+          "recommendation": "No action needed.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 72,
+      "weight": 10,
+      "what_works": [
+        "Static chunks immutable 1y",
+        "Lighthouse desktop 83-89",
+        "Edge cache HIT on prerendered pages"
+      ],
+      "findings": [
+        {
+          "title": "24 font files preloaded",
+          "severity": "High",
+          "description": "layout.tsx loads Commissioner (5 weights, latin/latin-ext/greek/cyrillic) and Poppins (5 weights x normal/italic); homepage HTML preloads 24 woff2 files. Mobile Lighthouse 68-79.",
+          "recommendation": "Trim to the weights actually used, drop italic unless used, and set preload: false on the fallback family (Commissioner) or per-locale subsets.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "<=4 font preloads in HTML; mobile Lighthouse >=85"
+        },
+        {
+          "title": "Variable TTFB on cache miss",
+          "severity": "Medium",
+          "description": "TTFB 0.58s-2.64s; first Limassol request 2.64s.",
+          "recommendation": "Keep pages statically prerendered (they are) and consider a CDN in front of Railway.",
+          "effort": "Medium",
+          "surface": "Hosting/DNS",
+          "verify_check": "Repeated cold TTFB <0.8s"
+        },
+        {
+          "title": "No field data",
+          "severity": "Info",
+          "description": "No CrUX/PSI key; LCP/INP/CLS unmeasured.",
+          "recommendation": "Configure a Google API key / Search Console.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "CrUX report available"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 66,
+      "weight": 10,
+      "what_works": [
+        "All AI search/user bots allowed in robots.txt",
+        "llms.txt present and well formed",
+        "SSR content readable without JS",
+        "Audit form fully labelled for agents"
+      ],
+      "findings": [
+        {
+          "title": "Brand not found in any grounding query",
+          "severity": "High",
+          "description": "0/5 WebSearch proxy queries surfaced rankinglocal.co; founder-name query returns unrelated people.",
+          "recommendation": "Build off-site entity: GBP, LinkedIn, Cyprus directories, all with identical name/phone/URL, then add sameAs.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Re-run 5 queries on 2027-01-12"
+        },
+        {
+          "title": "Low citability content",
+          "severity": "Medium",
+          "description": "Few self-contained answer passages, no sourced stats or Cyprus data.",
+          "recommendation": "Add answer-first sections and Cyprus-specific data to city pages and blog.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Citability score >=70 on recheck"
+        },
+        {
+          "title": "No Content-Signal in robots.txt",
+          "severity": "Low",
+          "description": "Draft standard; training currently allowed for all AI bots.",
+          "recommendation": "Optional: decide ai-train policy deliberately (fixes/03-robots-content-signal.txt).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "robots.txt contains Content-Signal"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 88,
+      "weight": 5,
+      "what_works": [
+        "3 content images, all with alt text",
+        "next/image responsive srcset",
+        "OG image generated per locale"
+      ],
+      "findings": [
+        {
+          "title": "Founder photo lazy-loaded",
+          "severity": "Low",
+          "description": "/dachi.jpg uses fill + loading=lazy; ~116 KB at w=1080. Fine if below the fold.",
+          "recommendation": "If it is ever above the fold, set priority; otherwise lower quality to ~70.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Lighthouse LCP element is not the photo"
+        },
+        {
+          "title": "City and industry pages have no images",
+          "severity": "Low",
+          "description": "No visual content on 27 programmatic pages.",
+          "recommendation": "Add one real local photo/screenshot per page with descriptive alt.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "images_total >0 per page in crawl"
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Monthly search volume, difficulty and position are unmeasured without GSC or a paid keyword tool.",
+    "items": [
+      {
+        "keyword": "local SEO Cyprus",
+        "cluster": "Local SEO core",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Agency directories (Clutch/DesignRush/Sortlist), agency pages, Ranktracker guide"
+        ],
+        "recommended_action": "Create dedicated EN service/pillar page; directories dominate so differentiate on price and AI visibility",
+        "target_url": "https://rankinglocal.co/en"
+      },
+      {
+        "keyword": "local SEO agency Limassol",
+        "cluster": "Local SEO core",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Agency pages, directories"
+        ],
+        "recommended_action": "Strengthen /en/cities/limassol with pricing, proof, FAQ, LocalBusiness/Service schema",
+        "target_url": "https://rankinglocal.co/en/cities/limassol"
+      },
+      {
+        "keyword": "local SEO Nicosia",
+        "cluster": "City",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Semrush agency partners, directories"
+        ],
+        "recommended_action": "Expand Nicosia page (240 words is thin) with examples and FAQ",
+        "target_url": "https://rankinglocal.co/en/cities/nicosia"
+      },
+      {
+        "keyword": "local SEO Larnaca / Paphos",
+        "cluster": "City",
+        "intent": "Commercial",
+        "est_difficulty": "Low-medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Few dedicated results"
+        ],
+        "recommended_action": "Expand both city pages to 600+ words with local specifics",
+        "target_url": "https://rankinglocal.co/en/cities/larnaca"
+      },
+      {
+        "keyword": "Google Business Profile optimisation Cyprus",
+        "cluster": "GBP",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Guides, agency pages"
+        ],
+        "recommended_action": "New GBP service/guide page; ties to core offer",
+        "target_url": "https://rankinglocal.co/en/gbp-optimisation (new)"
+      },
+      {
+        "keyword": "Google Maps ranking Cyprus",
+        "cluster": "GBP",
+        "intent": "Informational/Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Google support, vendor blogs; few Cyprus-specific"
+        ],
+        "recommended_action": "Cyprus-specific ranking guide (relevance, distance, prominence)",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "how to rank on Google Maps restaurant Cyprus",
+        "cluster": "Industry",
+        "intent": "Informational",
+        "est_difficulty": "Low-medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Vendor blogs (SevenRooms, Owner.com), no Cyprus results"
+        ],
+        "recommended_action": "Expand restaurants page + restaurant blog spoke",
+        "target_url": "https://rankinglocal.co/en/industries/restaurants"
+      },
+      {
+        "keyword": "Google Maps for cafes Cyprus",
+        "cluster": "Industry",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Sparse"
+        ],
+        "recommended_action": "Enrich cafes page with checklist",
+        "target_url": "https://rankinglocal.co/en/industries/cafes"
+      },
+      {
+        "keyword": "clinic / dentist Google Maps marketing Cyprus",
+        "cluster": "Industry",
+        "intent": "Commercial",
+        "est_difficulty": "Low-medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Sparse"
+        ],
+        "recommended_action": "Expand clinics page; add medical-review compliance note",
+        "target_url": "https://rankinglocal.co/en/industries/clinics"
+      },
+      {
+        "keyword": "beauty salon Google Maps Cyprus",
+        "cluster": "Industry",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Sparse"
+        ],
+        "recommended_action": "Enrich salons page",
+        "target_url": "https://rankinglocal.co/en/industries/beauty-salons"
+      },
+      {
+        "keyword": "how to get more Google reviews Cyprus",
+        "cluster": "Reviews",
+        "intent": "Informational",
+        "est_difficulty": "High (generic) / low (cyprus)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Google support, restaurant vendor blogs"
+        ],
+        "recommended_action": "Update existing post with Cyprus angle, QR link, Greek/Russian review requests",
+        "target_url": "https://rankinglocal.co/en/blog/get-more-google-reviews"
+      },
+      {
+        "keyword": "Google review link QR code",
+        "cluster": "Reviews",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Google support, how-to guides"
+        ],
+        "recommended_action": "New spoke: step-by-step review link + QR tool",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "how to respond to Google reviews",
+        "cluster": "Reviews",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Low",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Generic guides"
+        ],
+        "recommended_action": "Optional spoke with Greek/Russian reply templates",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "get recommended by ChatGPT local business",
+        "cluster": "AI search",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Birdeye, SEL, BrightLocal, Semrush"
+        ],
+        "recommended_action": "Differentiate with Cyprus data/tests; refresh existing post",
+        "target_url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses"
+      },
+      {
+        "keyword": "AI search visibility local business Cyprus",
+        "cluster": "AI search",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "No Cyprus-specific results seen"
+        ],
+        "recommended_action": "Own this niche: service page + audit CTA",
+        "target_url": "https://rankinglocal.co/en/audit"
+      },
+      {
+        "keyword": "ChatGPT vs Google Maps local recommendations",
+        "cluster": "AI search",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "SOCi/BrightLocal studies"
+        ],
+        "recommended_action": "Comparison spoke citing third-party studies",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "SEO cost Cyprus small business",
+        "cluster": "Pricing",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Cyprus agency blogs (EUR 400-1,200/mo claims)"
+        ],
+        "recommended_action": "Pricing explainer contrasting EUR 39-149 plans",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "affordable local SEO Cyprus",
+        "cluster": "Pricing",
+        "intent": "Commercial/Transactional",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Agency pages"
+        ],
+        "recommended_action": "Pricing section/page with plan comparison",
+        "target_url": "https://rankinglocal.co/en"
+      },
+      {
+        "keyword": "Cyprus business directories citations NAP",
+        "cluster": "Citations",
+        "intent": "Informational",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Ranktracker, Cyprus Mail"
+        ],
+        "recommended_action": "Guide listing Cyprus directories (Yellow Pages Cyprus, Cyprus.com, chamber)",
+        "target_url": "https://rankinglocal.co/en/blog (new post)"
+      },
+      {
+        "keyword": "τοπικό SEO Κύπρος",
+        "cluster": "Greek",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Ranktracker EL, ionos, directories"
+        ],
+        "recommended_action": "Optimise /el home/city pages; Greek-native copy",
+        "target_url": "https://rankinglocal.co/el"
+      },
+      {
+        "keyword": "Google Maps προβολή επιχείρησης Κύπρος",
+        "cluster": "Greek",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Sparse"
+        ],
+        "recommended_action": "Target on /el home and city pages",
+        "target_url": "https://rankinglocal.co/el"
+      },
+      {
+        "keyword": "продвижение бизнеса Кипр Google Карты",
+        "cluster": "Russian",
+        "intent": "Commercial",
+        "est_difficulty": "Low-medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Mostly English results, few Russian"
+        ],
+        "recommended_action": "Optimise /ru pages; Russian-language gap",
+        "target_url": "https://rankinglocal.co/ru"
+      },
+      {
+        "keyword": "SEO Лимассол",
+        "cluster": "Russian",
+        "intent": "Commercial",
+        "est_difficulty": "Low-medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Directories, English guides"
+        ],
+        "recommended_action": "Expand /ru/cities/limassol",
+        "target_url": "https://rankinglocal.co/ru/cities/limassol"
+      },
+      {
+        "keyword": "RankingLocal alternatives / vs Cyprus SEO agency",
+        "cluster": "Brand/comparison",
+        "intent": "Commercial",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not observed in top results (WebSearch)",
+        "serp_features": [
+          "Directories"
+        ],
+        "recommended_action": "Comparison page: DIY vs agency vs RankingLocal",
+        "target_url": "https://rankinglocal.co/en/compare (new)"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "How much does SEO cost for a small business in Cyprus?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "partial (pricing on home only)",
+        "target_url": "https://rankinglocal.co/en/blog (new)",
+        "serp_format": "article/table"
+      },
+      {
+        "question": "How do I rank higher on Google Maps in Limassol?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "partial (city page)",
+        "target_url": "https://rankinglocal.co/en/cities/limassol",
+        "serp_format": "guide"
+      },
+      {
+        "question": "How do I get more Google reviews without breaking the rules?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "yes",
+        "target_url": "https://rankinglocal.co/en/blog/get-more-google-reviews",
+        "serp_format": "how-to"
+      },
+      {
+        "question": "How does ChatGPT decide which local business to recommend?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "yes",
+        "target_url": "https://rankinglocal.co/en/blog/how-ai-assistants-pick-local-businesses",
+        "serp_format": "explainer"
+      },
+      {
+        "question": "How long does local SEO take to work?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "https://rankinglocal.co/en/blog (new)",
+        "serp_format": "FAQ"
+      },
+      {
+        "question": "Can I pay Google to rank higher in Maps?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "no",
+        "target_url": "https://rankinglocal.co/en/blog (new)",
+        "serp_format": "FAQ"
+      },
+      {
+        "question": "Which Cyprus directories should my business be listed in?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "https://rankinglocal.co/en/blog (new)",
+        "serp_format": "list"
+      },
+      {
+        "question": "Do I need Greek and English Google Business Profile listings?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": "no",
+        "target_url": "https://rankinglocal.co/en/blog (new)",
+        "serp_format": "FAQ"
+      },
+      {
+        "question": "Is local SEO worth it for a cafe or restaurant?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": "partial",
+        "target_url": "https://rankinglocal.co/en/industries/restaurants",
+        "serp_format": "FAQ"
+      },
+      {
+        "question": "How do I check if ChatGPT recommends my business?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": "partial (audit)",
+        "target_url": "https://rankinglocal.co/en/audit",
+        "serp_format": "tool/how-to"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Top organic/directory results for 'local SEO agency Cyprus Limassol Google Business Profile' and 'SEO Cyprus small business cost'; evidence is search snippets only, pages not fetched, claims unverified.",
+    "competitors": [
+      "NXDPRO",
+      "SEO Agency Cyprus",
+      "SEO Cyprus (Text directory listing)"
+    ],
+    "dimensions": [
+      {
+        "dimension": "Landing pages",
+        "target": "15 per language: 4 cities, 5 industries, audit",
+        "competitors": "Typically 1 service page; city pages not seen"
+      },
+      {
+        "dimension": "Content depth",
+        "target": "City/industry pages ~215-260 words; 2 posts ~400-490 words",
+        "competitors": "Unknown; competing guides (Ranktracker, Cyprus Mail) longer"
+      },
+      {
+        "dimension": "Proof (reviews/case studies)",
+        "target": "None visible in crawl",
+        "competitors": "Clutch/Trustpilot reviews, directory profiles"
+      },
+      {
+        "dimension": "Pricing clarity",
+        "target": "Clear EUR 39-149/mo plans",
+        "competitors": "One-off from EUR 750 or opaque; blogs cite EUR 400-1,200/mo"
+      },
+      {
+        "dimension": "Languages",
+        "target": "EN/EL/RU",
+        "competitors": "Mostly EN, some EL; RU rare"
+      },
+      {
+        "dimension": "Third-party presence",
+        "target": "No directory/review profiles seen",
+        "competitors": "Clutch, DesignRush, Sortlist, Semrush partners"
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Pricing vs typical Cyprus agency retainers",
+      "gap_type": "commercial",
+      "funnel_stage": "consideration",
+      "why_it_matters": "Biggest differentiator (EUR 39-149 vs EUR 400-1,200 claimed)",
+      "recommended_format": "comparison article + pricing table",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Third-party proof: case studies, reviews, directory profiles",
+      "gap_type": "trust/E-E-A-T",
+      "funnel_stage": "decision",
+      "why_it_matters": "Competitors have Clutch/Trustpilot proof; site has none",
+      "recommended_format": "case study, Clutch/Google profile",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Thin city and industry pages (~240 words x 3 languages)",
+      "gap_type": "depth",
+      "funnel_stage": "consideration",
+      "why_it_matters": "Core local landing pages; near-duplicate templated content risk",
+      "recommended_format": "expand to 600+ words, local FAQ, schema, unique data",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Greek and Russian queries",
+      "gap_type": "language",
+      "funnel_stage": "all",
+      "why_it_matters": "Results mostly English; RU/EL SERPs weakly served",
+      "recommended_format": "native-written pages and posts",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "AI search visibility for Cyprus businesses",
+      "gap_type": "informational/commercial",
+      "funnel_stage": "awareness",
+      "why_it_matters": "Emerging niche, no Cyprus-specific results seen",
+      "recommended_format": "pillar guide + free audit tool",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Cyprus directories and citations",
+      "gap_type": "informational",
+      "funnel_stage": "consideration",
+      "why_it_matters": "Cyprus-specific, referenced in competitor guides",
+      "recommended_format": "list guide",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Review link/QR and reply templates (EL/RU/EN)",
+      "gap_type": "informational",
+      "funnel_stage": "awareness",
+      "why_it_matters": "Practical and multilingual",
+      "recommended_format": "how-to + templates",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Timeline expectations (how long local SEO takes)",
+      "gap_type": "informational",
+      "funnel_stage": "consideration",
+      "why_it_matters": "Common objection",
+      "recommended_format": "FAQ section",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Duplicate meta description (home vs /audit, all languages)",
+      "gap_type": "technical",
+      "funnel_stage": "n/a",
+      "why_it_matters": "Crawl shows duplicates",
+      "recommended_format": "unique audit descriptions",
+      "priority": "Medium",
+      "effort": "Low"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Technically open to every AI crawler with good llms.txt and SSR, but the entity is invisible off-site.",
+    "score": 66,
+    "citability_score": 56,
+    "agentic_fraction": "Unavailable (PSI 429)",
+    "llms_txt": "Present",
+    "crawlers": {
+      "OAI-SearchBot": "allowed",
+      "Claude-SearchBot": "allowed",
+      "PerplexityBot": "allowed",
+      "GPTBot": "allowed (training)",
+      "ClaudeBot": "allowed (training)",
+      "Google-Extended": "allowed (training/grounding)",
+      "Applebot-Extended": "allowed (training)",
+      "CCBot": "allowed"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-13",
+    "recheck_date": "2027-01-12",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot; LLM answers vary by model, session, and location.",
+    "queries": [
+      {
+        "query": "RankingLocal Cyprus local SEO",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "None"
+      },
+      {
+        "query": "Dachi Maisashvili RankingLocal",
+        "query_type": "Brand",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "None"
+      },
+      {
+        "query": "Google Maps optimization for restaurants in Limassol",
+        "query_type": "Use-case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "None"
+      },
+      {
+        "query": "local SEO agency Cyprus Google Business Profile small business",
+        "query_type": "Category",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "None"
+      },
+      {
+        "query": "how to get my business recommended by ChatGPT in Cyprus",
+        "query_type": "Use-case",
+        "appeared": false,
+        "domain_cited": false,
+        "sources_cited": [],
+        "factual_errors": "None"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "RankingLocal",
+    "alternate_names": [],
+    "profiles": [],
+    "fact_contradictions": []
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: sameAs profile URLs (GBP, LinkedIn, Facebook) - none exist/verified yet",
+      "TO CONFIRM: raster logo URL (512px PNG)",
+      "TO CONFIRM: founder jobTitle, email, foundingDate",
+      "TO CONFIRM: Greek and Russian meta descriptions need native review",
+      "TO CONFIRM: whether a Google Business Profile exists for RankingLocal"
+    ],
+    "files": [
+      {
+        "filename": "01-organization-schema.jsonld",
+        "type": "jsonld",
+        "title": "ProfessionalService entity JSON-LD",
+        "target": "Homepage <head>",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-page-schema.jsonld",
+        "type": "jsonld",
+        "title": "Service JSON-LD template (city/industry)",
+        "target": "City and industry pages",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": true
+      },
+      {
+        "filename": "03-robots-content-signal.txt",
+        "type": "txt",
+        "title": "Optional Content-Signal line",
+        "target": "robots.ts",
+        "impact": "Low",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Titles and descriptions",
+        "target": "messages/*.json meta",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Copy and off-site profile setup",
+        "target": "About page, GBP, LinkedIn, directories",
+        "impact": "High",
+        "effort": "Medium",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "06-fonts-and-headers.md",
+        "type": "md",
+        "title": "Font trimming + redirect/security headers",
+        "target": "layout.tsx, next.config, middleware",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": true
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "domain": "rankinglocal.co",
+      "tier": 0,
+      "health_score": null,
+      "status": "INSUFFICIENT_DATA",
+      "sources": {
+        "commoncrawl": {
+          "status": "timeout",
+          "confidence": 0.5
+        },
+        "moz": null,
+        "bing": null,
+        "dataforseo": null,
+        "verify": "no_links_supplied"
+      },
+      "homepage_external_links": {
+        "count": 4,
+        "hosts": [
+          "wa.me"
+        ],
+        "confidence": 0.95
+      },
+      "findings": [
+        {
+          "priority": "Medium",
+          "issue": "No backlink data available; profile unmeasured"
+        },
+        {
+          "priority": "Medium",
+          "issue": "No Moz/Bing keys configured"
+        },
+        {
+          "priority": "Low",
+          "issue": "No outbound authority citations on homepage"
+        }
+      ]
+    },
+    "sxo": {
+      "gap_score_home": 58,
+      "gap_score_city": 52,
+      "gap_score_industry": 52,
+      "note": "SERPs for core terms are ~60% guides, ~30% agency directories; trust is the weakest persona dimension."
+    },
+    "visual_mobile": {
+      "note": "Mobile hero fits with 48px CTAs; at 1366x768 hero CTAs fall below the fold; city pages lack an above-fold CTA; floating chat button overlaps hero microcopy on mobile."
+    }
+  },
+  "limitations": [
+    "No GSC/GA4/CrUX credentials: traffic, indexation and field CWV unavailable.",
+    "PSI returned 429: Lighthouse Agentic fraction unavailable; lab scores from local Lighthouse single runs (mobile home varied 68-79).",
+    "Keyword volumes and rankings unmeasured (WebSearch fallback).",
+    "GBP, citations and third-party reviews not verified (no DataForSEO).",
+    "Greek and Russian copy judged from metadata only.",
+    "Pages rendered without Chromium sandbox on this system (Ubuntu user-namespace restriction)."
+  ],
+  "recheck": {
+    "target_date": "2027-01-12",
+    "checks": [
+      "Re-run the 5 grounding queries",
+      "Validate JSON-LD in Rich Results Test",
+      "Count font preloads and re-run mobile Lighthouse",
+      "curl -sI / for 301/308 and HSTS",
+      "Word count/overlap of city pages"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          {
+            "task": "Trim fonts in layout.tsx (weights/subsets/preload)",
+            "priority": "High",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "<=4 font preloads; mobile LH >=85"
+          },
+          {
+            "task": "Permanent root redirect + HSTS + security headers",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "curl -sI headers"
+          },
+          {
+            "task": "Shorten meta descriptions per fixes/04",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "<=160 chars in re-crawl"
+          },
+          {
+            "task": "Fix publisher @id; add Service schema to city/industry pages",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "Rich Results Test"
+          }
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          {
+            "task": "Create/verify Google Business Profile (SAB, 4 service areas) and link it",
+            "priority": "High",
+            "surface": "Off-Site Accounts",
+            "effort": "Medium",
+            "verify": "GBP live; linked in footer and sameAs"
+          },
+          {
+            "task": "LinkedIn + Cyprus directory listings with identical NAP",
+            "priority": "High",
+            "surface": "Off-Site Accounts",
+            "effort": "Medium",
+            "verify": "Profiles indexed"
+          },
+          {
+            "task": "Write founder About page; add sameAs",
+            "priority": "High",
+            "surface": "Codebase/CMS",
+            "effort": "Medium",
+            "verify": "About 200; Person schema"
+          },
+          {
+            "task": "Above-fold CTA on city/industry pages; fix 1366x768 hero",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "Screenshot check"
+          }
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          {
+            "task": "Expand 27 city/industry pages to 500+ unique words",
+            "priority": "High",
+            "surface": "Codebase/CMS",
+            "effort": "High",
+            "verify": "Overlap <0.35"
+          },
+          {
+            "task": "Publish first real case study and collect client reviews",
+            "priority": "High",
+            "surface": "Off-Site Accounts",
+            "effort": "Medium",
+            "verify": "Case study live; reviews on GBP"
+          },
+          {
+            "task": "Cyprus pillar + pricing comparison article",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "High",
+            "verify": "Indexed; impressions in GSC"
+          }
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          {
+            "task": "Connect Search Console + Google API key",
+            "priority": "Medium",
+            "surface": "Off-Site Accounts",
+            "effort": "Low",
+            "verify": "GSC data flowing"
+          },
+          {
+            "task": "30-day recheck on 2027-01-12",
+            "priority": "Medium",
+            "surface": "Codebase/CMS",
+            "effort": "Low",
+            "verify": "Recheck checklist"
+          }
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

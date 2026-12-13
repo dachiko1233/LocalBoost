@@ -3,6 +3,7 @@ import NextLink from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { CtaButtons } from "@/components/cta-buttons";
 import { FinalCta } from "@/components/sections/final-cta";
 import { fromPrice } from "@/lib/pricing";
 import { localePath } from "@/lib/seo";
@@ -40,6 +41,7 @@ export function LandingPage(p: Props) {
         </p>
         <h1 className="h1 mt-4 max-w-[900px] text-ink">{p.title}</h1>
         <p className="mt-6 max-w-[680px] text-xl leading-relaxed">{p.intro}</p>
+        <CtaButtons className="mt-8" />
         {from && (
           <p className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-[17px] font-semibold text-ink">
             {t("pricingLine", { price: from })}

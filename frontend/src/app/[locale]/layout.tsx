@@ -11,18 +11,22 @@ import { routing } from "@/i18n/routing";
 import { site } from "@/lib/site";
 import "../globals.css";
 
+// Commissioner is a variable font: no `weight` list means one file per subset, not five.
+// Not preloaded: it only renders Greek/Cyrillic glyphs (Poppins lacks them), and
+// unicode-range makes the browser fetch those files only on pages that use them.
 const commissioner = Commissioner({
   subsets: ["latin", "latin-ext", "greek", "cyrillic"],
-  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
+  preload: false,
   variable: "--font-commissioner",
 });
 
 // Poppins has no Greek/Cyrillic glyphs; Commissioner covers EL/RU as fallback.
+// Latin covers the site's copy (incl. é, €). Italic is only used in /admin (synthesized there).
 const poppins = Poppins({
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
-  style: ["normal", "italic"],
+  style: ["normal"],
   display: "swap",
   variable: "--font-poppins",
 });

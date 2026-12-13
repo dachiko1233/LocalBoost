@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RankingLocal — Get found on Google Maps and in AI search",
-    "description": "We help cafés, restaurants, salons, clinics and shops in Limassol, Nicosia, Larnaca and Paphos get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
+    "description": "We help cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -357,10 +357,10 @@
     "cityEyebrow": "Local SEO · {city}",
     "industryEyebrow": "Who we help",
     "cityMetaTitle": "Google Maps & AI search for businesses {in}",
-    "cityMetaDescription": "We get cafés, restaurants, salons, clinics and shops {in} found on Google Maps, with genuine reviews and recommendations from ChatGPT and Gemini. Plans from {price} a month.",
+    "cityMetaDescription": "We get cafés, restaurants, salons, clinics and shops {in} found on Google Maps, with genuine reviews and AI recommendations. Plans from {price} a month.",
     "cityH1": "Get found on Google Maps {in}",
     "industryMetaTitle": "Google Maps & AI visibility {for}",
-    "industryMetaDescription": "Your Google Maps profile, genuine reviews and AI recommendations {for}, done for you every month. In English, Greek or Russian. Plans from {price} a month.",
+    "industryMetaDescription": "Your Google Maps profile, genuine reviews and AI recommendations {for}, done for you. In English, Greek or Russian. Plans from {price} a month.",
     "industryH1": "More customers from Google Maps {for}",
     "citySearchesTitle": "What people search for {in}",
     "industrySearchesTitle": "What your customers search for",

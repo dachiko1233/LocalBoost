@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://rankinglocal.co/en/cities/limassol#service",
+      "name": "Local SEO and Google Maps optimisation in Limassol",
+      "serviceType": "Local SEO",
+      "url": "https://rankinglocal.co/en/cities/limassol",
+      "provider": {"@id": "https://rankinglocal.co/#business"},
+      "areaServed": {"@type": "City", "name": "Limassol", "containedInPlace": {"@type": "Country", "name": "Cyprus"}}
+    }
+  ]
+}
