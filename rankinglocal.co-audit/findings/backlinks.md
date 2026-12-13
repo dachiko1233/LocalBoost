@@ -1,3 +1,5 @@
+> Carried forward from the v1 audit (2026-12-13, about an hour earlier). Off-site and SERP data; not affected by the deployed code changes.
+
 # Backlinks: rankinglocal.co
 
 Tier 0 (no Moz/Bing/DataForSEO keys). Date: 2026-12-13.

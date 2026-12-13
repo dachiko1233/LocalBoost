@@ -1,0 +1,12 @@
+{"category":"Local SEO","score":38,"business_type":"SAB","vertical":"professional services (marketing agency)",
+"dimensions":{"gbp":3,"reviews":2,"local_onpage":11,"nap_citations":6,"schema":7,"links_authority":2},
+"findings":[
+{"severity":"critical","issue":"No GBP signals on site (no Maps link/embed/reviews); existence unverified"},
+{"severity":"critical","issue":"No reviews, testimonials, or case studies anywhere"},
+{"severity":"high","issue":"City pages ~240 words, ~70% templated boilerplate (12 pages), thin/doorway risk"},
+{"severity":"high","issue":"No sameAs in schema; no social/directory links"},
+{"severity":"high","issue":"NAP minimal: phone only in schema/WhatsApp links, no email or plain-text phone"},
+{"severity":"medium","issue":"Schema lacks address/country, contactPoint, hours"},
+{"severity":"medium","issue":"Cyprus citations unverified/likely absent"},
+{"severity":"medium","issue":"Duplicate meta descriptions home vs /audit in each language"}],
+"limitations":"No DataForSEO; free on-page signals only"}

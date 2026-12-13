@@ -1,3 +1,5 @@
+> Carried forward from the v1 audit (2026-12-13, about an hour earlier). Off-site and SERP data; not affected by the deployed code changes.
+
 # SXO Findings: rankinglocal.co
 
 SXO Gap Score (separate from SEO Health Score): **58/100** (homepage). City page ~52, industry page ~52.

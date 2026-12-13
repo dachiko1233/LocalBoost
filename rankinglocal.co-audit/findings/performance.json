@@ -1,10 +1,6 @@
-{"category":"Performance","score":72,"confidence":"low","basis":"Lighthouse 13.8.0 local single runs; no CrUX field data","lighthouse":{"home":{"mobile":[68,79],"desktop":89},"limassol":{"mobile":89,"desktop":83}},
-"cwv":{"lcp":"unmeasured","inp":"unmeasured","cls":"unmeasured"},
-"metrics":{"ttfb_home_s":0.58,"ttfb_limassol_s":[2.64,0.81,1.20,1.16],"home_html_bytes":177970,"home_html_gzip_bytes":29553,"font_preloads":25,"script_tags":48},
-"findings":[
-{"id":"font-preloads","severity":"medium-high","text":"25 font preloads on /en; keep 1-2"},
-{"id":"ttfb-variable","severity":"medium-high","text":"TTFB 0.6-2.6s, above 0.8s threshold on some requests; warm cache/CDN"},
-{"id":"js-html-weight","severity":"medium","text":"178KB HTML, 48 script tags; reduce RSC payload/client components"},
-{"id":"no-brotli-html","severity":"low","text":"HTML served uncompressed for br; gzip only"},
-{"id":"image-sizing","severity":"low-medium","text":"dachi.jpg 116KB at w=1080; verify sizes/quality and LCP not lazy"},
-{"id":"no-field-data","severity":"info","text":"No Google API key; no CrUX/PSI field data"}]}
+{"category":"Performance","score":88,"v1_score":72,"confidence":"medium-lab-only","field_data":false,"cwv":{"LCP":"unmeasured","INP":"unmeasured","CLS":"unmeasured"},
+"lighthouse_median":{"en_mobile":90,"en_desktop":99,"limassol_mobile":96,"limassol_desktop":100},
+"lighthouse_runs":{"en_mobile":[89,98,90],"en_desktop":[99,99,100],"limassol_mobile":[96,96,99],"limassol_desktop":[100,100,100]},
+"ttfb_median_s":{"en":0.55,"limassol":0.38},"ttfb_max_s":{"en":3.30,"limassol":0.51},"font_preloads":{"before":25,"after":5},
+"before_after":{"en_mobile":"68/79->90","en_desktop":"89->99","limassol_mobile":"89->96","limassol_desktop":"83->100"},
+"findings":[{"id":1,"sev":"resolved","t":"Font preloads cut to 5"},{"id":2,"sev":"medium","t":"TTFB tail spikes (3.30s, 0.86s on /en)"},{"id":3,"sev":"low","t":"HTML not compressed with br"},{"id":4,"sev":"low-medium","t":"Large RSC/JS payload on /en, mobile variance 89-98"}]}

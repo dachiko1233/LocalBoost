@@ -1,5 +1,5 @@
-{"category":"AI Search Readiness","lighthouse_agentic":"unavailable (PSI 429)","agent_ux_score":100,"findings":[
-{"title":"No Content-Signal in robots.txt","severity":"low","description":"AI training is allowed in every group and no preference is declared (draft standard).","recommendation":"Add Content-Signal per group; see fixes/03-robots-content-signal.txt."},
-{"title":"No Markdown delivery","severity":"info","description":"Pages served as HTML only.","recommendation":"Optional Accept: text/markdown with Vary: Accept."},
-{"title":"No WebMCP tools for /en/audit form","severity":"info","description":"Draft proposal; static scan found none.","recommendation":"Optional: annotate the audit form with toolname/tooldescription."},
-{"title":"Lighthouse Agentic fraction unavailable","severity":"info","description":"PSI quota 429.","recommendation":"Configure a Google API key and rerun."}]}
+{"category":"AI Search Readiness","lighthouse_agentic":"unavailable (PSI HTTP 429)","agent_ux_score":100,"findings":[
+{"title":"Lighthouse Agentic Browsing not measured","severity":"info","description":"PSI quota 429 on mobile and desktop.","recommendation":"Configure a Google API key and rerun."},
+{"title":"No Content-Signal in robots.txt","severity":"low","description":"Optional draft preference; not declared.","recommendation":"Optionally add Content-Signal lines per group."},
+{"title":"No WebMCP, Markdown delivery or ai-catalog","severity":"low","description":"Opportunities, not defects; audit form is unannotated.","recommendation":"Optional: annotate the audit form for WebMCP; offer Markdown alternates."},
+{"title":"City CTAs and /en/audit form well-labelled","severity":"pass","description":"Visible link text, labelled inputs, named submit; Agent-UX 100.","recommendation":"None."}]}

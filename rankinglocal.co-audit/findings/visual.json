@@ -1,10 +1,57 @@
-{"sandbox":false,"pages":{"home":{"atf_cta_desktop_1920":true,"atf_cta_laptop_1366":false,"atf_cta_mobile":true,"h1_visible":true,"horizontal_scroll":false,"value_prop_clear":true},"limassol":{"atf_primary_cta_desktop":false,"atf_primary_cta_mobile":false,"h1_visible":true,"horizontal_scroll":false,"value_prop_clear":true}},
-"supplementary":{"visual_mobile":{"viewport":"375x812","touch_targets_wcag_2_5_8_pass":true,"estimated":true,"below_48px":["See pricing link (~24px)","Home breadcrumb (~24px)"],"nav":"hamburger","base_font_px":"18+"}},
-"findings":[
-{"severity":"medium","issue":"Hero CTAs below the fold at 1366x768 on the homepage","page":"/en"},
-{"severity":"medium","issue":"Limassol hero has no primary CTA; only a text link to pricing","page":"/en/cities/limassol"},
-{"severity":"low","issue":"Chat widget overlaps and clips hero microcopy on mobile","page":"/en"},
-{"severity":"low","issue":"Text-link targets about 24px, below the 44-48px guideline","page":"/en/cities/limassol"},
-{"severity":"low","issue":"First desktop capture timed out at 30s (possible slow load)","page":"/en"}],
-"images":{"observations":["Hero mock card is CSS/SVG-like, with no raster hero image observed","Decorative awning strip is repeated on every page","Image alt/size/lazy data was not collected because the DOM script could not run"]},
-"screenshots":["home_desktop_atf.png","home_laptop.png","home_tablet.png","home_mobile_atf.png","limassol_desktop_atf.png","limassol_mobile_atf.png"]}
+{
+ "rendered_without_sandbox": true,
+ "screenshots": [
+  "screenshots/home_desktop.png",
+  "screenshots/home_laptop.png",
+  "screenshots/home_tablet.png",
+  "screenshots/home_mobile.png",
+  "screenshots/limassol_desktop.png",
+  "screenshots/limassol_laptop.png",
+  "screenshots/limassol_tablet.png",
+  "screenshots/limassol_mobile.png"
+ ],
+ "supplementary": {
+  "visual_mobile": {
+   "home": {
+    "ctas_above_fold": true,
+    "hamburger": true,
+    "horizontal_scroll": false,
+    "overlap": false
+   },
+   "limassol": {
+    "ctas_above_fold": true,
+    "hamburger": true,
+    "horizontal_scroll": false,
+    "overlap": false
+   }
+  }
+ },
+ "fixed_since_v1": [
+  "home laptop CTAs above fold at 1366x768",
+  "limassol WhatsApp + Free online check CTAs added above fold",
+  "home mobile microcopy no longer overlapped by chat button",
+  "no capture timeout"
+ ],
+ "findings": [
+  {
+   "severity": "low",
+   "page": "limassol",
+   "issue": "See pricing link ~24px target, just below fold on mobile"
+  },
+  {
+   "severity": "low",
+   "page": "limassol",
+   "issue": "empty right half of hero on desktop/laptop"
+  },
+  {
+   "severity": "low",
+   "page": "both",
+   "issue": "decorative awning ~125px header on mobile"
+  },
+  {
+   "severity": "info",
+   "page": "both",
+   "issue": "breadcrumb Home link ~24px, borderline pass WCAG 2.5.8"
+  }
+ ]
+}

@@ -1,3 +1,5 @@
+> Carried forward from the v1 audit (2026-12-13, about an hour earlier). Off-site and SERP data; not affected by the deployed code changes.
+
 # GEO findings: rankinglocal.co (2026-12-13)
 Heuristic checklist score, not a predicted citation rate.
 

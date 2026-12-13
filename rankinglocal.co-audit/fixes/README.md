@@ -1,22 +1,15 @@
-# Ready-to-Paste Fix Kit: rankinglocal.co (2026-12-13)
+# Fix Kit v2: rankinglocal.co (2026-12-13, after the week-one fixes)
 
 | File | Where it goes | Ready? |
 |---|---|---|
-| 01-organization-schema.jsonld | Homepage JSON-LD: replaces the ProfessionalService node (keep OfferCatalog) | Partly. Add sameAs once the profiles exist. |
-| 02-page-schema.jsonld | Service JSON-LD template: copy it for each city and industry page | Yes |
-| 03-robots-content-signal.txt | `frontend/src/app/robots.ts` | Optional, your policy choice |
-| 04-titles-and-descriptions.csv | Translation files (`messages/*.json`, meta keys) | EN yes. EL and RU need native review. |
-| 05-copy-and-offsite.md | About page copy and off-site profiles | Needs your facts |
-| 06-fonts-and-headers.md | layout.tsx, proxy.ts, next.config.ts | Yes |
+| 01-organization-schema.jsonld | Homepage JSON-LD. Merge it in and keep the live OfferCatalog (see 01-README.txt). | Partly: needs a PNG logo URL |
+| 04-titles-and-descriptions.csv | `frontend/src/content` legal docs and the Greek blog post front-matter | EN: yes. EL/RU: native review |
+| 05-copy-and-offsite.md | About page copy and off-site profiles (carried over from v1) | Needs your facts |
+
+The v1 fixes that are now live (fonts, headers, redirect, Service schema, main descriptions) were removed from this kit.
 
 ## TO CONFIRM
-- sameAs profile URLs (Google Business Profile, LinkedIn, Facebook). None were found.
-- Whether a Google Business Profile for RankingLocal exists.
-- A raster logo URL (512px PNG).
-- Founder jobTitle, contact email, foundingDate.
-- Greek and Russian meta descriptions need native-speaker review.
-
-## How to verify
-- Rich Results Test or validator.schema.org for each changed page.
-- `curl -sI https://rankinglocal.co/` should show 301 or 308, plus HSTS.
-- Re-run `/seo audit https://rankinglocal.co` on 2027-01-12.
+- sameAs profile URLs (none exist yet)
+- Raster logo URL (512px PNG)
+- Founder jobTitle and email
+- Greek and Russian copy: native review

@@ -1,3 +1,5 @@
+> Carried forward from the v1 audit (2026-12-13, about an hour earlier). Off-site and SERP data; not affected by the deployed code changes.
+
 # Cluster / Keyword & Gap Findings: rankinglocal.co
 
 Data: on-site keyword discovery + 7 WebSearch queries. Search volume, difficulty and positions are null (no measured tool). Competitor evidence from snippets only.

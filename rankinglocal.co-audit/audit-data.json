@@ -16,7 +16,8 @@
       "Lighthouse (lab)",
       "Playwright screenshots",
       "WebSearch",
-      "Common Crawl"
+      "Common Crawl",
+      "v1 audit carried forward: cluster, SXO, backlinks, GEO grounding"
     ],
     "unavailable": [
       "GSC",
@@ -29,27 +30,27 @@
     ]
   },
   "summary": {
-    "health_score": 72,
+    "health_score": 79,
     "business_type": "Local Service (service-area agency: local SEO / GBP / AI visibility, Cyprus)",
     "top_findings": [
-      "No off-site entity: no GBP link, no reviews, no sameAs, 0/5 grounding queries",
-      "27 thin, ~50%-templated city/industry pages (215-260 words)",
-      "No proof of results (case studies/testimonials) and no founder bio",
-      "24 font preloads drag mobile performance (Lighthouse 68-79)",
-      "Temporary 307 root redirect and no HSTS"
+      "No off-site entity: no GBP, reviews or sameAs; 0/5 grounding queries (unchanged, owner deferred GBP)",
+      "27 thin, templated city/industry pages (222-266 words)",
+      "No proof of results and no founder bio",
+      "Occasional slow TTFB on cache misses",
+      "Minor: long legal-page descriptions, long Greek titles, no CSP"
     ],
     "quick_wins": [
-      "Trim fonts in layout.tsx",
-      "Shorten meta descriptions (fixes/04 CSV)",
-      "Fix Article publisher @id and add Service schema",
-      "Permanent root redirect + HSTS/security headers",
-      "Add primary CTA above the fold on city pages"
+      "Apply 6 remaining description rows (fixes/04)",
+      "Add PNG logo + WebSite node (fixes/01)",
+      "Translate /el/blog H1",
+      "Add Vary header to root redirect",
+      "Connect Search Console + Bing Webmaster"
     ]
   },
   "categories": [
     {
       "name": "Technical SEO",
-      "score": 84,
+      "score": 92,
       "weight": 22,
       "what_works": [
         "All 48 crawled pages 200, no broken links",
@@ -57,50 +58,43 @@
         "Reciprocal hreflang en/el/ru + x-default in head and sitemap",
         "Self-referencing canonicals; SSR content in HTML",
         "TLS 1.3; www 301 to apex",
-        "/audit pages correctly noindex and excluded from sitemap"
+        "/audit pages correctly noindex and excluded from sitemap",
+        "FIXED: / returns 308 to /en for crawlers (307 to user's language for browsers, intentional)",
+        "FIXED: HSTS, nosniff, X-Frame-Options, Referrer-Policy, Permissions-Policy present"
       ],
       "findings": [
         {
-          "title": "Root / redirects with 307 (temporary) to /en",
-          "severity": "Medium",
-          "description": "https://rankinglocal.co/ returns 307 to /en (next-intl locale redirect); http->https adds a second hop.",
-          "recommendation": "Make the root locale redirect permanent (308/301) for crawlers, or serve x-default content at /.",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "curl -sI https://rankinglocal.co/ shows 301/308"
-        },
-        {
-          "title": "No HSTS header",
-          "severity": "Medium",
-          "description": "Strict-Transport-Security absent on HTML responses.",
-          "recommendation": "Add HSTS (max-age=31536000; includeSubDomains) via next.config headers().",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "curl -sI https://rankinglocal.co/en | grep -i strict-transport"
-        },
-        {
-          "title": "Other security headers missing",
+          "title": "No Content-Security-Policy",
           "severity": "Low",
-          "description": "No X-Content-Type-Options, frame protection, Referrer-Policy, Permissions-Policy, CSP.",
-          "recommendation": "Add nosniff, frame-ancestors/X-Frame-Options, Referrer-Policy strict-origin-when-cross-origin, Permissions-Policy.",
+          "description": "CSP header absent; other security headers now present.",
+          "recommendation": "Roll out CSP in Report-Only mode first.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -sI shows content-security-policy(-report-only)"
+        },
+        {
+          "title": "Root redirect lacks Vary: Accept-Language",
+          "severity": "Low",
+          "description": "/ answers 308 (no Accept-Language) or 307 (with it). Live tests show no cache mixing; redirects carry no cache headers.",
+          "recommendation": "Add Vary: Accept-Language, Cookie to the proxy redirect as a safeguard.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "transport_check.py shows headers present"
+          "verify_check": "curl -sI / shows vary header"
         },
         {
           "title": "HTML not compressed when client accepts only brotli",
           "severity": "Low",
-          "description": "Accept-Encoding: br returns 178 KB uncompressed; gzip works (browsers send both, so impact is small).",
-          "recommendation": "Enable brotli at the edge/Next compression or leave as is.",
+          "description": "Accept-Encoding: br returns 173 KB uncompressed; gzip works.",
+          "recommendation": "Enable brotli at the edge, or leave it.",
           "effort": "Low",
           "surface": "Hosting/DNS",
-          "verify_check": "curl -H 'Accept-Encoding: br' shows content-encoding: br"
+          "verify_check": "content-encoding: br"
         }
       ]
     },
     {
       "name": "Content Quality",
-      "score": 58,
+      "score": 60,
       "weight": 23,
       "what_works": [
         "No fact contradictions across pages, schema and llms.txt",
@@ -158,28 +152,38 @@
     },
     {
       "name": "On-Page SEO",
-      "score": 74,
+      "score": 84,
       "weight": 20,
       "what_works": [
         "One H1 per page",
         "Unique titles per page and locale",
-        "Descriptive internal links between city/industry pages"
+        "Descriptive internal links between city/industry pages",
+        "FIXED: home/city/industry descriptions now 124-157 chars in en/el/ru"
       ],
       "findings": [
         {
-          "title": "Meta descriptions too long",
-          "severity": "Medium",
-          "description": "Homepage 179 chars (all locales), city pages 174-205 chars; truncated in SERPs.",
-          "recommendation": "Use rows in fixes/04-titles-and-descriptions.csv (<=160 chars).",
+          "title": "Descriptions still long on legal pages and one Greek post",
+          "severity": "Low",
+          "description": "terms en 167/el 166/ru 176, privacy el 193/ru 177, /el/blog/get-more-google-reviews 161.",
+          "recommendation": "Use the 6 rows in fixes/04-titles-and-descriptions.csv.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "All descriptions <=160 chars in re-crawl"
+          "verify_check": "All descriptions <=160 in re-crawl"
+        },
+        {
+          "title": "Long titles on Greek blog posts and some el/ru pages",
+          "severity": "Low",
+          "description": "Greek blog titles 92-97 chars; en/ru blog titles 72-78.",
+          "recommendation": "Shorten to ~60-65 chars.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "title_len <=65 in crawl"
         },
         {
           "title": "'google maps' targeted by 32+ pages",
           "severity": "Medium",
-          "description": "Every city and industry page leads with the same Google Maps phrasing - keyword cannibalisation risk.",
-          "recommendation": "Give each page a distinct primary term (e.g. 'Google Maps for restaurants in Cyprus', 'local SEO Limassol').",
+          "description": "City and industry pages lead with the same phrasing.",
+          "recommendation": "Give each page a distinct primary term.",
           "effort": "Medium",
           "surface": "Codebase/CMS",
           "verify_check": "GSC: one URL per query cluster"
@@ -197,45 +201,30 @@
     },
     {
       "name": "Schema / Structured Data",
-      "score": 72,
+      "score": 86,
       "weight": 10,
       "what_works": [
         "Valid server-rendered JSON-LD on every indexable page",
         "ProfessionalService with areaServed, OfferCatalog, founder",
-        "Article + BreadcrumbList on posts"
+        "Article + BreadcrumbList on posts",
+        "FIXED: Article publisher typed ProfessionalService with #business @id",
+        "FIXED: founder/author share Person @id #founder",
+        "FIXED: Service JSON-LD on all 27 city/industry pages"
       ],
       "findings": [
         {
-          "title": "Article publisher conflicts with #business @id",
-          "severity": "Medium",
-          "description": "Blog Article publisher is typed Organization with @id #business, which the homepage types as ProfessionalService.",
-          "recommendation": "Reference publisher as {\"@id\": \"https://rankinglocal.co/#business\"} only.",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "Schema validator shows one entity type for #business"
-        },
-        {
-          "title": "No Service schema on city/industry pages",
-          "severity": "Medium",
-          "description": "Those pages carry BreadcrumbList only.",
-          "recommendation": "Add Service with provider @id and areaServed (template: fixes/02-page-schema.jsonld).",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "Rich Results Test parses Service"
-        },
-        {
-          "title": "No sameAs / WebSite node; SVG logo",
+          "title": "No raster logo, WebSite node or sameAs",
           "severity": "Low",
-          "description": "Entity has no sameAs links; logo is icon.svg (Google prefers raster).",
-          "recommendation": "Add sameAs once profiles exist; add a 512px PNG logo and a WebSite node.",
+          "description": "Logo is icon.svg only; no WebSite node; no sameAs because no profiles exist yet.",
+          "recommendation": "Add a 512px PNG logo and WebSite node now (fixes/01); add sameAs when profiles exist.",
           "effort": "Low",
           "surface": "Codebase/CMS",
-          "verify_check": "Schema validator"
+          "verify_check": "Rich Results Test"
         },
         {
           "title": "FAQPage present on homepage",
           "severity": "Info",
-          "description": "FAQ rich results retired for all sites on May 7 2026; markup is harmless.",
+          "description": "FAQ rich results retired May 7 2026; harmless.",
           "recommendation": "No action needed.",
           "effort": "Low",
           "surface": "Codebase/CMS",
@@ -245,31 +234,31 @@
     },
     {
       "name": "Performance (CWV)",
-      "score": 72,
+      "score": 88,
       "weight": 10,
       "what_works": [
-        "Static chunks immutable 1y",
-        "Lighthouse desktop 83-89",
-        "Edge cache HIT on prerendered pages"
+        "FIXED: font preloads 24 -> 5",
+        "Lighthouse medians: /en mobile 90, desktop 99; Limassol mobile 96, desktop 100",
+        "TTFB median /en 0.55s, Limassol 0.38s"
       ],
       "findings": [
         {
-          "title": "24 font files preloaded",
-          "severity": "High",
-          "description": "layout.tsx loads Commissioner (5 weights, latin/latin-ext/greek/cyrillic) and Poppins (5 weights x normal/italic); homepage HTML preloads 24 woff2 files. Mobile Lighthouse 68-79.",
-          "recommendation": "Trim to the weights actually used, drop italic unless used, and set preload: false on the fallback family (Commissioner) or per-locale subsets.",
-          "effort": "Low",
-          "surface": "Codebase/CMS",
-          "verify_check": "<=4 font preloads in HTML; mobile Lighthouse >=85"
-        },
-        {
-          "title": "Variable TTFB on cache miss",
+          "title": "Occasional slow TTFB on /en",
           "severity": "Medium",
-          "description": "TTFB 0.58s-2.64s; first Limassol request 2.64s.",
-          "recommendation": "Keep pages statically prerendered (they are) and consider a CDN in front of Railway.",
+          "description": "Median 0.55s but outliers of 0.86s and 3.30s on cache misses.",
+          "recommendation": "Put a CDN in front of Railway or keep the edge cache warm.",
           "effort": "Medium",
           "surface": "Hosting/DNS",
-          "verify_check": "Repeated cold TTFB <0.8s"
+          "verify_check": "10 cold requests all <0.8s"
+        },
+        {
+          "title": "Heavy RSC/JS payload",
+          "severity": "Low",
+          "description": "~48 script tags on /en; likely cause of 89-98 mobile variance.",
+          "recommendation": "Move static sections to server components where possible.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Mobile Lighthouse variance <5 points"
         },
         {
           "title": "No field data",
@@ -1045,34 +1034,16 @@
       {
         "filename": "01-organization-schema.jsonld",
         "type": "jsonld",
-        "title": "ProfessionalService entity JSON-LD",
+        "title": "WebSite + ProfessionalService + Person @graph (remaining gaps)",
         "target": "Homepage <head>",
         "impact": "Medium",
         "effort": "Low",
         "ready_to_paste": false
       },
       {
-        "filename": "02-page-schema.jsonld",
-        "type": "jsonld",
-        "title": "Service JSON-LD template (city/industry)",
-        "target": "City and industry pages",
-        "impact": "Medium",
-        "effort": "Low",
-        "ready_to_paste": true
-      },
-      {
-        "filename": "03-robots-content-signal.txt",
-        "type": "txt",
-        "title": "Optional Content-Signal line",
-        "target": "robots.ts",
-        "impact": "Low",
-        "effort": "Low",
-        "ready_to_paste": false
-      },
-      {
         "filename": "04-titles-and-descriptions.csv",
         "type": "csv",
-        "title": "Titles and descriptions",
+        "title": "6 remaining titles/descriptions (legal pages, Greek post)",
         "target": "messages/*.json meta",
         "impact": "Medium",
         "effort": "Low",
@@ -1086,15 +1057,6 @@
         "impact": "High",
         "effort": "Medium",
         "ready_to_paste": false
-      },
-      {
-        "filename": "06-fonts-and-headers.md",
-        "type": "md",
-        "title": "Font trimming + redirect/security headers",
-        "target": "layout.tsx, next.config, middleware",
-        "impact": "High",
-        "effort": "Low",
-        "ready_to_paste": true
       }
     ]
   },
@@ -1143,10 +1105,15 @@
       "note": "SERPs for core terms are ~60% guides, ~30% agency directories; trust is the weakest persona dimension."
     },
     "visual_mobile": {
-      "note": "Mobile hero fits with 48px CTAs; at 1366x768 hero CTAs fall below the fold; city pages lack an above-fold CTA; floating chat button overlaps hero microcopy on mobile."
+      "note": "FIXED: hero CTAs above the fold at 1366x768; city pages have CTAs under the intro; mobile microcopy clear of chat button. Remaining low: 'See pricing' link just below fold on Limassol mobile; empty right half of city hero on desktop."
+    },
+    "local": {
+      "score": 41,
+      "note": "Up from 38: Service schema and city-page CTAs. GBP, reviews, citations deferred by owner."
     }
   },
   "limitations": [
+    "v2 re-audit after deployed fixes. Cluster, SXO, backlinks and GEO grounding carried forward from v1 (same day): off-site data, unaffected by code changes.",
     "No GSC/GA4/CrUX credentials: traffic, indexation and field CWV unavailable.",
     "PSI returned 429: Lighthouse Agentic fraction unavailable; lab scores from local Lighthouse single runs (mobile home varied 68-79).",
     "Keyword volumes and rankings unmeasured (WebSearch fallback).",
@@ -1167,75 +1134,68 @@
   "action_plan": {
     "phases": [
       {
-        "name": "Phase 1: Critical Fixes",
+        "name": "Phase 1: Quick Fixes",
         "timeframe": "Week 1",
         "items": [
           {
-            "task": "Trim fonts in layout.tsx (weights/subsets/preload)",
-            "priority": "High",
+            "task": "Apply remaining 6 description rows + shorten Greek blog titles",
+            "priority": "Low",
             "surface": "Codebase/CMS",
             "effort": "Low",
-            "verify": "<=4 font preloads; mobile LH >=85"
+            "verify": "All <=160 chars"
           },
           {
-            "task": "Permanent root redirect + HSTS + security headers",
-            "priority": "Medium",
-            "surface": "Codebase/CMS",
-            "effort": "Low",
-            "verify": "curl -sI headers"
-          },
-          {
-            "task": "Shorten meta descriptions per fixes/04",
-            "priority": "Medium",
-            "surface": "Codebase/CMS",
-            "effort": "Low",
-            "verify": "<=160 chars in re-crawl"
-          },
-          {
-            "task": "Fix publisher @id; add Service schema to city/industry pages",
-            "priority": "Medium",
+            "task": "PNG logo + WebSite node",
+            "priority": "Low",
             "surface": "Codebase/CMS",
             "effort": "Low",
             "verify": "Rich Results Test"
-          }
-        ]
-      },
-      {
-        "name": "Phase 2: High-Impact Improvements",
-        "timeframe": "Weeks 2-3",
-        "items": [
-          {
-            "task": "Create/verify Google Business Profile (SAB, 4 service areas) and link it",
-            "priority": "High",
-            "surface": "Off-Site Accounts",
-            "effort": "Medium",
-            "verify": "GBP live; linked in footer and sameAs"
           },
           {
-            "task": "LinkedIn + Cyprus directory listings with identical NAP",
-            "priority": "High",
-            "surface": "Off-Site Accounts",
-            "effort": "Medium",
-            "verify": "Profiles indexed"
-          },
-          {
-            "task": "Write founder About page; add sameAs",
-            "priority": "High",
-            "surface": "Codebase/CMS",
-            "effort": "Medium",
-            "verify": "About 200; Person schema"
-          },
-          {
-            "task": "Above-fold CTA on city/industry pages; fix 1366x768 hero",
-            "priority": "Medium",
+            "task": "Translate /el/blog H1; Vary header on root redirect",
+            "priority": "Low",
             "surface": "Codebase/CMS",
             "effort": "Low",
-            "verify": "Screenshot check"
+            "verify": "curl / view"
+          },
+          {
+            "task": "Connect Search Console + Bing Webmaster; submit sitemap",
+            "priority": "Medium",
+            "surface": "Off-Site Accounts",
+            "effort": "Low",
+            "verify": "Sitemap Success"
           }
         ]
       },
       {
-        "name": "Phase 3: Content & Authority",
+        "name": "Phase 2: Proof & Authority",
+        "timeframe": "Weeks 2-4",
+        "items": [
+          {
+            "task": "Founder About page with bio",
+            "priority": "High",
+            "surface": "Codebase/CMS",
+            "effort": "Medium",
+            "verify": "/en/about 200"
+          },
+          {
+            "task": "First real case study (permissioned)",
+            "priority": "High",
+            "surface": "Codebase/CMS",
+            "effort": "Medium",
+            "verify": "Case study live"
+          },
+          {
+            "task": "LinkedIn + Cyprus directories (GBP when ready), then sameAs",
+            "priority": "High",
+            "surface": "Off-Site Accounts",
+            "effort": "Medium",
+            "verify": "Brand appears in 1+ grounding query"
+          }
+        ]
+      },
+      {
+        "name": "Phase 3: Content",
         "timeframe": "Month 2",
         "items": [
           {
@@ -1246,34 +1206,20 @@
             "verify": "Overlap <0.35"
           },
           {
-            "task": "Publish first real case study and collect client reviews",
-            "priority": "High",
-            "surface": "Off-Site Accounts",
-            "effort": "Medium",
-            "verify": "Case study live; reviews on GBP"
-          },
-          {
             "task": "Cyprus pillar + pricing comparison article",
             "priority": "Medium",
             "surface": "Codebase/CMS",
             "effort": "High",
-            "verify": "Indexed; impressions in GSC"
+            "verify": "Indexed"
           }
         ]
       },
       {
-        "name": "Phase 4: Monitoring & Iteration",
+        "name": "Phase 4: Monitoring",
         "timeframe": "Ongoing",
         "items": [
           {
-            "task": "Connect Search Console + Google API key",
-            "priority": "Medium",
-            "surface": "Off-Site Accounts",
-            "effort": "Low",
-            "verify": "GSC data flowing"
-          },
-          {
-            "task": "30-day recheck on 2027-01-12",
+            "task": "30-day recheck 2027-01-12",
             "priority": "Medium",
             "surface": "Codebase/CMS",
             "effort": "Low",

@@ -1,12 +1,12 @@
-{"category":"Local SEO","score":38,"business_type":"SAB","vertical":"professional services (marketing agency)",
-"dimensions":{"gbp":3,"reviews":2,"local_onpage":11,"nap_citations":6,"schema":7,"links_authority":2},
+{"category":"Local SEO","score":41,"previous_score":38,"business_type":"SAB","vertical":"marketing agency (ProfessionalService)",
+"dimensions":{"gbp_signals":{"weight":25,"score":3},"reviews":{"weight":20,"score":2},"local_on_page":{"weight":20,"score":14},"nap_citations":{"weight":15,"score":6},"schema":{"weight":10,"score":8},"links_authority":{"weight":10,"score":2}},
+"fixed_since_v1":["Service schema with areaServed and provider @id on city pages","BreadcrumbList on city pages","Above-fold CTAs on city pages"],
 "findings":[
-{"severity":"critical","issue":"No GBP signals on site (no Maps link/embed/reviews); existence unverified"},
-{"severity":"critical","issue":"No reviews, testimonials, or case studies anywhere"},
-{"severity":"high","issue":"City pages ~240 words, ~70% templated boilerplate (12 pages), thin/doorway risk"},
-{"severity":"high","issue":"No sameAs in schema; no social/directory links"},
-{"severity":"high","issue":"NAP minimal: phone only in schema/WhatsApp links, no email or plain-text phone"},
-{"severity":"medium","issue":"Schema lacks address/country, contactPoint, hours"},
-{"severity":"medium","issue":"Cyprus citations unverified/likely absent"},
-{"severity":"medium","issue":"Duplicate meta descriptions home vs /audit in each language"}],
-"limitations":"No DataForSEO; free on-page signals only"}
+{"severity":"high","title":"No Google Business Profile detected or linked","note":"Owner chose to skip for now"},
+{"severity":"high","title":"No reviews, testimonials or case studies","note":"Owner chose to skip; do not add aggregateRating without real reviews"},
+{"severity":"high","title":"No sameAs profiles in schema or footer"},
+{"severity":"medium","title":"No Tier 1 citations; no email or plain-text phone"},
+{"severity":"medium","title":"City pages templated; thin local uniqueness"},
+{"severity":"medium","title":"Duplicate meta description on / and /en/audit (also el, ru)"},
+{"severity":"low","title":"@id root URL redirects 308 to /en"}],
+"limitations":"Free tier only; GBP, citations, review velocity not verified."}

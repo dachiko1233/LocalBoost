@@ -1,131 +1,104 @@
 {
- "content_quality_score": 58,
+ "content_quality_score": 60,
+ "on_page_seo_score": 84,
+ "v1": {
+  "content_quality_score": 58,
+  "on_page_seo_score": 74
+ },
  "eeat": {
   "experience": 40,
   "expertise": 50,
   "authoritativeness": 25,
-  "trustworthiness": 68,
-  "weighted": 47
+  "trust": 68
  },
- "on_page_seo_score": 74,
  "ai_citation_readiness": 55,
  "metadata_template": {
   "site_risk": "low",
   "templated_ratio": 0.0,
-  "shared_cta_phrases": {},
-  "pages_checked": 48
+  "shared_cta_phrases": {}
  },
  "fact_contradictions": [],
  "findings": [
   {
-   "id": "C1",
    "severity": "high",
-   "title": "Thin, templated city and industry pages",
-   "evidence": "~220-260 words each; trigram Jaccard overlap 0.50-0.54 between any two cities and between any two industries. Unique content per city is only 1 intro sentence, 4 sample searches, 6 district names; the rest (3 service blocks, CTA, industries list) is identical. Same pattern in el/ru (216-254 words). 18 of 27 localized pages x3 locales flagged thin by crawler (9 city+industry pages per locale).",
-   "recommendation": "Add 300+ unique words per page of verified local substance: real examples from the operator's own work or a documented sample audit per city/industry, seasonality, language mix of customers, category/attribute specifics (e.g. clinics: GBP medical-policy limits), a city/industry FAQ with FAQPage-free plain Q&A. Otherwise consolidate or noindex until real content exists.",
+   "title": "Thin, templated city and industry pages (unchanged)",
+   "description": "Still 222-266 words per city/industry page in en/el/ru (crawler lists all 27 as under 300w); body copy was not expanded, so v1 3-gram overlap of ~0.50-0.54 between sibling pages still applies (not re-measured, no sampled HTML in raw/).",
+   "recommendation": "Add 300+ unique words per page of verified local substance (real sample audit per city/industry, category-specific rules, local FAQ) or noindex until it exists.",
    "effort": "L",
-   "surface": "/en/cities/*, /en/industries/* (+el, ru)",
-   "verify_check": "word_count>=450 and pairwise 3-gram overlap <0.35 on city and industry pages"
+   "surface": "/en|/el|/ru cities/*, industries/*",
+   "verify_check": "word_count>=450 and pairwise 3-gram overlap <0.35"
   },
   {
-   "id": "C2",
    "severity": "high",
-   "title": "No proof of experience or results",
-   "evidence": "Only 'Illustrative example — not a real client' (Café Aurora, before/after). No named client, testimonial, case study, screenshot, or measured outcome anywhere; hero claims 'Now suggested by ChatGPT' only in the illustrative card. Blog says 'routine we set up for our clients' with no evidence.",
-   "recommendation": "Publish 1-2 real (permissioned) case studies with before/after Maps metrics and dates, or the operator's own test results (e.g. documented AI-answer checks). If no clients yet, say so honestly and offer a documented self-run pilot.",
+   "title": "No real proof of experience or results (unchanged)",
+   "description": "Homepage still relies on labelled illustrative Cafe Aurora data; no named client, case study or measured outcome found.",
+   "recommendation": "Publish 1-2 permissioned dated case studies, or a documented self-run pilot; say plainly if no clients yet.",
    "effort": "M",
-   "surface": "Homepage, new /case-studies, blog",
-   "verify_check": "At least one real, dated, attributed result on site"
+   "surface": "Homepage, new /case-studies",
+   "verify_check": "At least one real dated attributed result"
   },
   {
-   "id": "C3",
    "severity": "high",
-   "title": "Weak authority and author E-E-A-T",
-   "evidence": "Dachi Maisashvili is named (blog byline, schema Person) but about section is a 3-line 'Why work with me'; no credentials, years of experience, background, photo evidence, LinkedIn/sameAs, or Cyprus business registration detail on page. Author URL points to /en#about anchor. No external citations: blog claims on Google rules and AI sourcing link to no primary source.",
-   "recommendation": "Add a real bio (experience, why Cyprus, languages), link sameAs profiles, and cite Google Business Profile policy/help pages and any AI-vendor docs in both posts. Add legal entity/trading name and address if applicable (TO CONFIRM with owner).",
+   "title": "Weak author authority / no primary-source citations (unchanged)",
+   "description": "Single-person byline with no credentials/sameAs; blog posts (400-486 words) cite no Google or AI-vendor primary sources.",
+   "recommendation": "Add real bio, sameAs links, and >=2 primary-source links per post.",
    "effort": "M",
-   "surface": "Homepage about, /en/blog/*, Person schema",
-   "verify_check": "Bio has verifiable credentials; each blog post has >=2 primary-source links"
+   "surface": "Homepage about, blog, Person schema",
+   "verify_check": "Bio verifiable; posts have >=2 primary links"
   },
   {
-   "id": "C4",
    "severity": "medium",
-   "title": "Descriptions too long / duplicated",
-   "evidence": "Homepage 179 chars, en cities 174-176, el descriptions 189-205 and ru 173-191 chars (truncation risk). Homepage and /audit share an identical description in all 3 locales (6 pages). metadata_template.py: templated_ratio 0.0, site_risk low, no shared CTA phrases (good).",
-   "recommendation": "Apply fixes/04-titles-and-descriptions.csv; keep descriptions <=155 chars and unique per URL.",
+   "title": "Remaining over-length descriptions and titles",
+   "description": "Descriptions >160: en/terms 167, el/privacy 193, el/terms 166, ru/privacy 177, ru/terms 176, el/blog/get-more-google-reviews 161. Greek titles of 92-97 chars on el blog posts (and el home 71, ~70 on el city pages) and 72-78 on en/ru blog posts exceed ~60 chars and will truncate.",
+   "recommendation": "Apply fixes/04-titles-and-descriptions.csv; shorten blog titles (especially el) toward <=65 chars.",
    "effort": "S",
-   "surface": "Metadata (all locales)",
-   "verify_check": "No duplicate descriptions; desc_len<=160 for en"
+   "surface": "privacy, terms (3 locales), el blog, blog titles",
+   "verify_check": "desc_len<=160; title_len<=65 on indexed pages"
   },
   {
-   "id": "C5",
    "severity": "medium",
-   "title": "Blog index untranslated H1 and duplicate",
-   "evidence": "/en/blog and /el/blog both have H1 'Blog'; Greek title uses 'Blog' too.",
-   "recommendation": "Translate H1/title to Ιστολόγιο in el.",
-   "effort": "S",
-   "surface": "/el/blog",
-   "verify_check": "H1s unique across locales"
-  },
-  {
-   "id": "C6",
-   "severity": "medium",
-   "title": "Thin blog index and audit pages; shallow blog",
-   "evidence": "Blog index 106-123 words, audit 74-82 (expected for tool page but no explanatory copy). Only 2 posts of ~440-470 words each, 2 min read, published Dec 10-11 2026, dateModified equal to datePublished. Below the ~1,500-word topical floor and generic ('what to do' lists with no data, screenshots or Cyprus-specific examples).",
-   "recommendation": "Expand posts with Cyprus-specific examples, screenshots of the review-link flow, and sourced data; add 'last reviewed' dates; add audit-page explanation of methodology and scoring thresholds (they exist as list: 4.5 rating, 100+ reviews, 10+ photos; justify them).",
+   "title": "Blog and /el/blog H1 duplicate; blog thin",
+   "description": "Duplicate H1 'Blog' on /en/blog and /el/blog persists. Two posts only (~400-486 words), below 1,500 floor; blog index ~110-123 words. dateModified likely still equals datePublished.",
+   "recommendation": "Translate el H1 to Ιστολόγιο; expand posts with Cyprus examples, sources, last-reviewed dates.",
    "effort": "M",
-   "surface": "/en/blog/*, /en/audit",
-   "verify_check": "Posts >=900 words with sources; audit page explains scoring"
+   "surface": "/el/blog, /*/blog/*",
+   "verify_check": "H1s unique; posts >=900 words with sources"
   },
   {
-   "id": "C7",
    "severity": "medium",
-   "title": "Voice inconsistency: 'we' vs one person",
-   "evidence": "Copy says 'we', 'our clients', 'Working with us' while the same page says 'You talk to one person' and legal pages name a sole trader. Mixed voice can read as inflated agency claim.",
-   "recommendation": "Use first person singular consistently or state plainly 'I and a small toolset'; aligns with trust positioning.",
+   "title": "Voice inconsistency we vs single operator (unverified fixed)",
+   "description": "Not re-sampled; descriptions still use 'We'/'Βοηθάμε'/'Помогаем' while legal pages name a sole trader.",
+   "recommendation": "Use consistent first-person singular or state solo operation.",
    "effort": "S",
-   "surface": "Homepage, city/industry, blog",
+   "surface": "Homepage, city/industry, meta",
    "verify_check": "No 'we/our clients' where solo"
   },
   {
-   "id": "C8",
    "severity": "low",
-   "title": "Cross-page fact consistency: no contradictions found",
-   "evidence": "Prices EUR 39/79/149 consistent between pricing cards, schema priceRange '€39–€149 / month', and 'Plans from €39' on all city/industry pages. Phone +35795195018 in schema matches wa.me link. 4 cities/ 5 industries consistent across homepage, areaServed and lists; email hello@rankinglocal.co consistent in legal pages. Observation: hero says 'across Cyprus' while service is limited to 4 cities (no Famagusta) and coverage lists only those four.",
-   "recommendation": "Change 'across Cyprus' to name the four cities, or add other districts. Re-verify after any price change.",
+   "title": "Homepage description still says Cyprus-wide; service limited to 4 cities",
+   "description": "Homepage description now says 'in Cyprus' (v1 recommendation was to name the four cities or widen coverage). Prices EUR 39 consistent in city descriptions (no fact_contradictions found in metadata).",
+   "recommendation": "Name the four cities in hero/description or confirm wider coverage.",
    "effort": "S",
    "surface": "Homepage",
    "verify_check": "fact_contradictions stays empty"
   },
   {
-   "id": "C9",
-   "severity": "low",
-   "title": "Illustrative content is labelled (positive) but dilutes trust",
-   "evidence": "Both the Café Aurora card and Before/After block are fabricated sample data, clearly marked.",
-   "recommendation": "Keep labels; replace with real data when available (see C2).",
-   "effort": "S",
-   "surface": "Homepage",
-   "verify_check": "Labels remain until replaced"
-  },
-  {
-   "id": "C10",
    "severity": "info",
    "title": "Deterministic metrics",
-   "evidence": "content_quality.py: homepage overall 81, filler 0, AI-pattern 0, density 0.32; city page 78 (thin-content flag), cafes industry 73 (thin-content flag, density 0.26), review blog 75. No AI-typical phrasing hits; text reads plain and human. Advisory only. Greek/Russian were not scored by the script (non-Latin coverage not verified); EN used as proxy.",
+   "description": "content_quality.py on homepage: overall 75 (v1 81), filler 0, AI-pattern 0, density 0.265, repetition 14 (v1 81 used a different extraction; treat as advisory, no AI-typical phrases). metadata_template.py: 45 pages, templated_ratio 0.0, site_risk low, no shared CTAs. Duplicate descriptions: only /en/audit vs homepage (noindex audit, ignored); duplicate_titles none.",
    "recommendation": "None.",
    "effort": "-",
    "surface": "-",
    "verify_check": "-"
-  },
-  {
-   "id": "C11",
-   "severity": "low",
-   "title": "AI citation readiness moderate",
-   "evidence": "Strengths: direct FAQ answers, plain language, FAQPage + ProfessionalService + Article schema, dated posts. Gaps: no stats, no named sources, no definitions blocks, thin entity proof (no sameAs, no reviews of the business itself).",
-   "recommendation": "Add 'key facts' summary blocks, sourced stats, sameAs, and third-party mentions/reviews of RankingLocal.",
-   "effort": "M",
-   "surface": "Homepage, blog",
-   "verify_check": "Posts include cited stats and summary blocks"
   }
+ ],
+ "fixed_since_v1": [
+  "Homepage description shortened (179 to 148 chars) and no longer duplicates /audit (audit duplicate remains only because /audit is noindex)",
+  "en city descriptions 153-155 chars (were 174-176)",
+  "en/el/ru industry descriptions all <=157 chars; ru industries 124-135",
+  "el homepage/city/industry descriptions now 135-157 (were 189-205)",
+  "ru descriptions 124-150 (were 173-191)",
+  "WhatsApp and free-check CTAs above the fold on city/industry pages (conversion/SXO, not content)",
+  "No templated or shared-CTA metadata; 0 missing titles/descriptions, 0 duplicate titles"
  ]
 }

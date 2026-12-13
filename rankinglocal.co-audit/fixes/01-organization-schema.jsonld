@@ -1,17 +1,39 @@
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": "https://rankinglocal.co/#business",
-  "name": "RankingLocal",
-  "url": "https://rankinglocal.co/en",
-  "logo": {"@type": "ImageObject", "url": "https://rankinglocal.co/icon.svg"},
-  "image": "https://rankinglocal.co/en/opengraph-image",
-  "telephone": "+35795195018",
-  "founder": {"@type": "Person", "@id": "https://rankinglocal.co/en#dachi", "name": "Dachi Maisashvili", "url": "https://rankinglocal.co/en#about"},
-  "areaServed": [
-    {"@type": "City", "name": "Limassol", "containedInPlace": {"@type": "Country", "name": "Cyprus"}},
-    {"@type": "City", "name": "Nicosia", "containedInPlace": {"@type": "Country", "name": "Cyprus"}},
-    {"@type": "City", "name": "Larnaca", "containedInPlace": {"@type": "Country", "name": "Cyprus"}},
-    {"@type": "City", "name": "Paphos", "containedInPlace": {"@type": "Country", "name": "Cyprus"}}
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rankinglocal.co/#website",
+      "url": "https://rankinglocal.co/",
+      "name": "RankingLocal",
+      "inLanguage": ["en", "el", "ru"],
+      "publisher": { "@id": "https://rankinglocal.co/#business" }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://rankinglocal.co/#business",
+      "name": "RankingLocal",
+      "url": "https://rankinglocal.co/",
+      "description": "We help cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps, earn genuine reviews and get recommended by AI assistants.",
+      "image": "https://rankinglocal.co/en/opengraph-image",
+      "logo": "https://rankinglocal.co/icon.svg",
+      "telephone": "+35795195018",
+      "priceRange": "€39–€149 / month",
+      "availableLanguage": ["en", "el", "ru"],
+      "founder": { "@id": "https://rankinglocal.co/#founder" },
+      "areaServed": [
+        { "@type": "City", "name": "Limassol", "containedInPlace": { "@type": "Country", "name": "Cyprus" } },
+        { "@type": "City", "name": "Nicosia", "containedInPlace": { "@type": "Country", "name": "Cyprus" } },
+        { "@type": "City", "name": "Larnaca", "containedInPlace": { "@type": "Country", "name": "Cyprus" } },
+        { "@type": "City", "name": "Paphos", "containedInPlace": { "@type": "Country", "name": "Cyprus" } }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://rankinglocal.co/#founder",
+      "name": "Dachi Maisashvili",
+      "url": "https://rankinglocal.co/en#about",
+      "worksFor": { "@id": "https://rankinglocal.co/#business" }
+    }
   ]
 }

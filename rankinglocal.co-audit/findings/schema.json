@@ -1,10 +1,10 @@
-{"score":72,"detected":{"home":["ProfessionalService","FAQPage"],"posts":["Article","BreadcrumbList"],"cities_industries":["BreadcrumbList"],"audit":[]},
-"findings":[
-{"severity":"medium","issue":"Publisher Organization reuses @id #business already typed ProfessionalService; reference by @id only"},
-{"severity":"medium","issue":"No Service schema on city/industry pages"},
-{"severity":"low","issue":"SVG logo; no publisher logo"},
-{"severity":"low","issue":"Person nodes lack shared @id"},
-{"severity":"low","issue":"No WebSite node or sameAs"},
-{"severity":"info","issue":"FAQPage retired as rich result May 7 2026"}],
-"unconfirmed_facts":["sameAs profiles","raster logo URL","founder jobTitle/email","foundingDate"],
-"fixes":["fixes/01-organization-schema.jsonld","fixes/02-page-schema.jsonld"]}
+{"score":86,"v1_score":72,"findings":[
+{"severity":"low","issue":"@id on / but home url is /en; inline provider uses /","recommendation":"Set home url to https://rankinglocal.co/"},
+{"severity":"low","issue":"Logo is SVG only","recommendation":"Provide raster PNG/JPG >=112x112"},
+{"severity":"low","issue":"No WebSite node","recommendation":"Add WebSite (fixes/01)"},
+{"severity":"low","issue":"No sameAs","recommendation":"Add once profiles exist"},
+{"severity":"low","issue":"Founder node on home has name only","recommendation":"Add url (fixes/01)"},
+{"severity":"info","issue":"FAQPage on home; FAQ rich results retired May 7 2026","recommendation":"Optional to keep; no SERP benefit"}],
+"fixed_since_v1":["Publisher typed ProfessionalService with shared @id","Founder/author shared Person @id","Service schema on city/industry pages"],
+"unconfirmed_facts":["sameAs URLs","raster logo URL","founder jobTitle/email"],
+"fix_files":["fixes/01-organization-schema.jsonld"]}
