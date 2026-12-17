@@ -47,12 +47,13 @@ export function checkoutValue(plan: Plan): string {
   return "";
 }
 
-/** Where to send the visitor to pay, or "" when the plan has no checkout. */
+/** Where to send the visitor to pay. */
 export function checkoutTarget(plan: Plan, locale: string): string {
   const v = checkoutValue(plan);
-  // The backend turns the product ID into a Dodo checkout session and redirects to it.
-  if (v.startsWith("pdt_")) return `${site.apiUrl}/checkout/${plan.id}?locale=${locale}`;
-  return v;
+  if (v.startsWith("https://")) return v;
+  // A product ID, or nothing set here: the backend holds the plan's product ID
+  // (DODO_PRODUCT_<PLAN> / NEXT_PUBLIC_DODO_CHECKOUT_<PLAN> on its own service) and redirects to Dodo.
+  return `${site.apiUrl}/checkout/${plan.id}?locale=${locale}`;
 }
 
 /** Lowest plan price, formatted for the locale ("€39"), or "" when no price is set. */

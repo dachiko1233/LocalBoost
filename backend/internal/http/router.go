@@ -93,7 +93,7 @@ func newRouter(cfg config.Config, logger *slog.Logger, deps Deps) *gin.Engine {
 	// Configure in Dodo: Developer → Webhooks → https://rankinglocal.co/api/v1/webhooks/dodo
 	v1.POST("/webhooks/dodo", ph.webhook)
 
-	ch := &checkoutHandlers{logger: logger, api: deps.Checkout, products: cfg.DodoProducts, frontendURL: cfg.FrontendURL}
+	ch := &checkoutHandlers{logger: logger, api: deps.Checkout, products: cfg.DodoProducts, frontendURL: cfg.FrontendURL, mode: cfg.DodoMode}
 	v1.GET("/checkout/:plan", newIPLimiter(30).middleware(), ch.start)
 
 	return r

@@ -4,6 +4,7 @@ import (
 	"context"
 	"log/slog"
 	"net/http"
+	"net/url"
 	"strings"
 
 	"github.com/gin-gonic/gin"
@@ -21,6 +22,17 @@ type checkoutHandlers struct {
 	api         CheckoutCreator   // nil without DODO_API_KEY
 	products    map[string]string // plan → Dodo product ID
 	frontendURL string
+	mode        string // Dodo "test" or "live": picks the payment-link host
+}
+
+// paymentLink is Dodo's static payment link for a product. It needs no API call, so it is the
+// fallback when there is no API key or a checkout session can't be created.
+func (h *checkoutHandlers) paymentLink(productID, returnURL string) string {
+	host := "https://checkout.dodopayments.com"
+	if h.mode == "test" {
+		host = "https://test.checkout.dodopayments.com"
+	}
+	return host + "/buy/" + url.PathEscape(productID) + "?quantity=1&redirect_url=" + url.QueryEscape(returnURL)
 }
 
 // start sends the visitor to Dodo's payment page for a plan ("Get started" links here).
@@ -33,9 +45,13 @@ func (h *checkoutHandlers) start(c *gin.Context) {
 	c.Header("Cache-Control", "no-store")
 
 	productID, ok := h.products[plan]
-	if !ok || h.api == nil {
-		h.logger.WarnContext(ctx, "checkout: plan not configured", "plan", plan, "api", h.api != nil)
+	if !ok {
+		h.logger.WarnContext(ctx, "checkout: plan not configured", "plan", plan)
 		c.Redirect(http.StatusSeeOther, site+"/thanks?status=unavailable")
+		return
+	}
+	if h.api == nil {
+		c.Redirect(http.StatusSeeOther, h.paymentLink(productID, site+"/thanks"))
 		return
 	}
 	url, err := h.api.CreateCheckout(ctx, dodo.CheckoutRequest{
@@ -45,8 +61,8 @@ func (h *checkoutHandlers) start(c *gin.Context) {
 		CancelURL: site + "/#pricing",
 	})
 	if err != nil {
-		h.logger.ErrorContext(ctx, "checkout: create session failed", "plan", plan, "err", err)
-		c.Redirect(http.StatusSeeOther, site+"/thanks?status=unavailable")
+		h.logger.ErrorContext(ctx, "checkout: create session failed, using payment link", "plan", plan, "err", err)
+		c.Redirect(http.StatusSeeOther, h.paymentLink(productID, site+"/thanks"))
 		return
 	}
 	h.logger.InfoContext(ctx, "checkout: session created", "plan", plan)

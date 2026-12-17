@@ -42,10 +42,10 @@ func TestCheckoutStart(t *testing.T) {
 			"https://rankinglocal.co/ru/thanks?status=unavailable", ""},
 		{"unknown locale falls back to en", &fakeCheckout{}, "/api/v1/checkout/lead?locale=xx",
 			"https://rankinglocal.co/en/thanks?status=unavailable", ""},
-		{"Dodo error", &fakeCheckout{err: errors.New("422")}, "/api/v1/checkout/start",
-			"https://rankinglocal.co/en/thanks?status=unavailable", "pdt_start"},
-		{"no API key", nil, "/api/v1/checkout/start",
-			"https://rankinglocal.co/en/thanks?status=unavailable", ""},
+		{"Dodo error falls back to payment link", &fakeCheckout{err: errors.New("422")}, "/api/v1/checkout/start",
+			"https://checkout.dodopayments.com/buy/pdt_start?quantity=1&redirect_url=https%3A%2F%2Frankinglocal.co%2Fen%2Fthanks", "pdt_start"},
+		{"no API key uses payment link", nil, "/api/v1/checkout/start",
+			"https://checkout.dodopayments.com/buy/pdt_start?quantity=1&redirect_url=https%3A%2F%2Frankinglocal.co%2Fen%2Fthanks", ""},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
