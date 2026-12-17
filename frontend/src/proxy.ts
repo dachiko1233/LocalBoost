@@ -9,8 +9,8 @@ import { site } from "./lib/site";
 // 2. Page routes: next-intl locale detection and redirects ("/" -> "/en").
 const intl = createMiddleware(routing);
 const canonical = new URL(site.url);
-// Pages only: not API proxying, admin, Next internals, or files with an extension.
-const pageRoute = /^\/(?!api(?:\/|$)|admin(?:\/|$)|_next|_vercel)(?!.*\.[^/]*$).*$/;
+// Pages only: not API proxying, admin, the /pay checkout redirect, Next internals, or files with an extension.
+const pageRoute = /^\/(?!api(?:\/|$)|admin(?:\/|$)|pay(?:\/|$)|_next|_vercel)(?!.*\.[^/]*$).*$/;
 
 // Never redirected:
 // - Railway's deploy healthcheck, which needs a 2xx;

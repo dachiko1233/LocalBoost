@@ -11,8 +11,8 @@ export type Plan = {
   billing: "once" | "monthly";
   featured: boolean;
   /**
-   * NEXT_PUBLIC_DODO_CHECKOUT_<PLAN>: a Dodo product ID ("pdt_…", checkout created by our backend)
-   * or a full Dodo payment link. Empty: "Get started" opens WhatsApp instead.
+   * Build-time fallback for the plan's checkout: a Dodo product ID ("pdt_…", checkout created by
+   * our backend) or a full Dodo payment link. The runtime value wins; see checkoutTarget.
    */
   checkoutUrl: string;
 };
@@ -25,13 +25,34 @@ export const plans: readonly Plan[] = [
 
 export const currency = "EUR";
 
-/** Where "Get started" sends the visitor to pay, or "" when the plan has no checkout. */
-export function checkoutHref(plan: Plan, locale: string): string {
-  const v = plan.checkoutUrl;
-  if (v.startsWith("https://")) return v;
+/** The page every "Get started" button opens; it redirects to the plan's checkout (app/pay). */
+export function payHref(plan: Plan, locale: string): string {
+  return `/pay/${plan.id}?locale=${locale}`;
+}
+
+/**
+ * The plan's checkout link as configured right now. Read at request time with a computed name so
+ * Next.js doesn't inline it at build: DODO_CHECKOUT_<PLAN> or NEXT_PUBLIC_DODO_CHECKOUT_<PLAN>,
+ * then the value the image was built with. Surrounding quotes and a missing "https://" are forgiven.
+ */
+export function checkoutValue(plan: Plan): string {
+  const key = plan.id.toUpperCase();
+  const env = process.env;
+  const raw =
+    env[`DODO_CHECKOUT_${key}`] || env[`NEXT_PUBLIC_DODO_CHECKOUT_${key}`] || plan.checkoutUrl;
+  const v = (raw ?? "").trim().replace(/^["']|["']$/g, "").trim();
+  if (v.startsWith("pdt_") || /^https:\/\//i.test(v)) return v;
+  if (/^http:\/\//i.test(v)) return v.replace(/^http:/i, "https:");
+  if (/^[a-z0-9-]+(\.[a-z0-9-]+)+\//i.test(v)) return `https://${v}`; // "checkout.dodopayments.com/…"
+  return "";
+}
+
+/** Where to send the visitor to pay, or "" when the plan has no checkout. */
+export function checkoutTarget(plan: Plan, locale: string): string {
+  const v = checkoutValue(plan);
   // The backend turns the product ID into a Dodo checkout session and redirects to it.
   if (v.startsWith("pdt_")) return `${site.apiUrl}/checkout/${plan.id}?locale=${locale}`;
-  return "";
+  return v;
 }
 
 /** Lowest plan price, formatted for the locale ("€39"), or "" when no price is set. */

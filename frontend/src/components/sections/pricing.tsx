@@ -1,6 +1,6 @@
 import { ArrowRight, Check } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { checkoutHref, currency, plans, type Plan } from "@/lib/pricing";
+import { currency, payHref, plans, type Plan } from "@/lib/pricing";
 import { section } from "@/lib/ui";
 import { whatsappHref } from "@/lib/whatsapp";
 import { Link } from "@/i18n/navigation";
@@ -37,9 +37,7 @@ export function Pricing() {
 
         <div className="mt-8 flex flex-col gap-1 text-[15px] text-muted sm:flex-row sm:items-center sm:justify-between">
           <p className="font-medium">{t("footnote")}</p>
-          {plans.some((p) => checkoutHref(p, locale)) && (
-            <p className="text-[14px]">{t("secure")}</p>
-          )}
+          <p className="text-[14px]">{t("secure")}</p>
         </div>
       </div>
     </section>
@@ -51,7 +49,7 @@ function PlanCard({ plan, price }: { plan: Plan; price: string }) {
   const name = t(`plans.${plan.id}.name`);
   const features = t.raw(`plans.${plan.id}.features`) as string[];
   const wa = whatsappHref(t("askMessage", { plan: name }));
-  const pay = checkoutHref(plan, useLocale());
+  const pay = payHref(plan, useLocale());
   const dark = plan.featured;
 
   const button = `group mt-8 inline-flex h-13 w-full cursor-pointer items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold transition-[background-color,color,transform] duration-200 active:scale-[0.98] ${
@@ -66,19 +64,11 @@ function PlanCard({ plan, price }: { plan: Plan; price: string }) {
       />
     </>
   );
-  // Dodo checkout when its link is set; until then, WhatsApp or the contact form.
-  const subscribe = pay ? (
-    <a href={pay} className={button}>
+  // Always the Dodo checkout (via /pay, which reads the link at click time). WhatsApp is only the "ask" link below.
+  const subscribe = (
+    <a href={pay} rel="nofollow" className={button}>
       {buttonInner}
     </a>
-  ) : wa ? (
-    <a href={wa} target="_blank" rel="noopener noreferrer" className={button}>
-      {buttonInner}
-    </a>
-  ) : (
-    <Link href="/#contact" className={button}>
-      {buttonInner}
-    </Link>
   );
 
   const askClass = `mt-4 inline-flex min-h-6 items-center justify-center text-[14px] font-semibold underline underline-offset-4 transition-colors ${
