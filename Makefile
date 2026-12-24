@@ -33,6 +33,7 @@ dev-backend: ## Run backend on the host with hot reload (air); needs `docker com
 	  DATABASE_URL="$(HOST_DATABASE_URL)" SMTP_HOST=localhost go tool air
 
 dev-frontend: ## Run frontend dev server on the host
+	-$(COMPOSE) stop frontend # frees port 3000
 	cd frontend && npm run dev
 
 migrate-up: ## Apply all pending migrations
