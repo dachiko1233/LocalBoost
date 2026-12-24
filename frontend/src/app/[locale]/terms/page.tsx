@@ -10,7 +10,7 @@ type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const doc = legal.terms[locale as Locale];
-  return pageMetadata({ locale, path: "/terms", title: doc.title, description: doc.description });
+  return pageMetadata({ locale, path: "/terms", title: doc.title, description: doc.description, noindex: true });
 }
 
 export default async function TermsPage({ params }: Props) {

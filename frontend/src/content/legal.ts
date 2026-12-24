@@ -46,7 +46,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) is a local-marketing service run by Dachi Maisashvili, a sole trader based in Cyprus. Dachi Maisashvili is the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) helps cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili, who is the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
         ],
       },
       {
@@ -159,7 +159,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal (rankinglocal.co) είναι υπηρεσία τοπικού μάρκετινγκ που λειτουργεί ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ελεύθερος επαγγελματίας με έδρα την Κύπρο. Ο Ντάτσι Μαϊσασβίλι είναι ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
+          "Το RankingLocal (rankinglocal.co) βοηθά καφέ, εστιατόρια, κομμωτήρια, κλινικές και καταστήματα στην Κύπρο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ο οποίος είναι ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
         ],
       },
       {
@@ -272,7 +272,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) — сервис локального маркетинга, которым управляет Дачи Маисашвили (Dachi Maisashvili), индивидуальный предприниматель на Кипре. Контролёром персональных данных, описанных здесь, является Дачи Маисашвили. Связаться с нами можно по адресу hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) помогает кафе, ресторанам, салонам, клиникам и магазинам на Кипре быть заметными в Google Картах и в ответах ИИ-поиска. Сервис работает на Кипре; оператор — индивидуальный предприниматель Дачи Маисашвили (Dachi Maisashvili), он же контролёр персональных данных, описанных здесь. Связаться с нами можно по адресу hello@rankinglocal.co.",
         ],
       },
       {
@@ -390,7 +390,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          'RankingLocal ("we", "us") is a local-marketing service run by Dachi Maisashvili, a sole trader based in Cyprus. Contact: hello@rankinglocal.co.',
+          'RankingLocal ("we", "us") helps local businesses in Cyprus get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili. Contact: hello@rankinglocal.co.',
         ],
       },
       {
@@ -487,7 +487,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal («εμείς») είναι υπηρεσία τοπικού μάρκετινγκ που λειτουργεί ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ελεύθερος επαγγελματίας με έδρα την Κύπρο. Επικοινωνία: hello@rankinglocal.co.",
+          "Το RankingLocal («εμείς») βοηθά τοπικές επιχειρήσεις στην Κύπρο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili). Επικοινωνία: hello@rankinglocal.co.",
         ],
       },
       {
@@ -584,7 +584,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal («мы») — сервис локального маркетинга, которым управляет Дачи Маисашвили (Dachi Maisashvili), индивидуальный предприниматель на Кипре. Контакт: hello@rankinglocal.co.",
+          "RankingLocal («мы») помогает местному бизнесу на Кипре быть заметным в Google Картах и в ответах ИИ-поиска. Оператор сервиса — индивидуальный предприниматель на Кипре Дачи Маисашвили (Dachi Maisashvili). Контакт: hello@rankinglocal.co.",
         ],
       },
       {

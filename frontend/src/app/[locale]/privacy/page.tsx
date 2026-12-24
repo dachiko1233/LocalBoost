@@ -10,7 +10,7 @@ type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const doc = legal.privacy[locale as Locale];
-  return pageMetadata({ locale, path: "/privacy", title: doc.title, description: doc.description });
+  return pageMetadata({ locale, path: "/privacy", title: doc.title, description: doc.description, noindex: true });
 }
 
 export default async function PrivacyPage({ params }: Props) {

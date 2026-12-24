@@ -36,6 +36,8 @@ type PageMeta = {
   type?: "website" | "article";
   publishedTime?: string;
   modifiedTime?: string;
+  /** Keep the page out of search results (links on it are still followed). */
+  noindex?: boolean;
 };
 
 /** Title, description, canonical, hreflang and OpenGraph/Twitter tags for one localized page. */
@@ -45,6 +47,7 @@ export function pageMetadata(p: PageMeta): Metadata {
   return {
     title: p.absoluteTitle ? { absolute: p.title } : p.title,
     description: p.description,
+    ...(p.noindex ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: url, languages: languageAlternates(p.path, locales) },
     openGraph: {
       type: p.type ?? "website",
