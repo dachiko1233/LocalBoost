@@ -85,6 +85,37 @@
   mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%;
 }
 
+/* Seek line of the hero video. --progress is set from the player; the tall box is the touch area. */
+@utility video-seek {
+  --progress: 0%;
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  cursor: pointer;
+  appearance: none;
+  border-radius: 8px;
+  background: linear-gradient(
+      90deg,
+      var(--color-wheat) var(--progress),
+      rgb(255 255 255 / 0.28) var(--progress)
+    )
+    center / 100% 4px no-repeat;
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--color-wheat);
+  }
+  &::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-wheat);
+  }
+}
+
 /* Scroll-linked fade-up. Progressive: only where supported and motion is welcome. */
 @utility reveal {
   @supports (animation-timeline: view()) {

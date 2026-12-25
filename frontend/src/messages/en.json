@@ -38,18 +38,11 @@
       "Shops"
     ],
     "ctaSecondary": "Free online check",
-    "note": {
-      "label": "This month at",
-      "business": "Café Aurora, Limassol",
-      "items": [
-        "Fixed opening hours and phone number",
-        "Uploaded 14 new photos",
-        "Replied to 9 new reviews",
-        "Now suggested by ChatGPT for “brunch in Limassol”",
-        "Sent the monthly report"
-      ],
-      "sign": "— RankingLocal",
-      "example": "Illustrative example — not a real client"
+    "video": {
+      "label": "Promo video: a tourist finds your café on Google Maps and through AI after RankingLocal fixes its Google profile",
+      "play": "Play video",
+      "pause": "Pause video",
+      "seek": "Video position"
     }
   },
   "problem": {

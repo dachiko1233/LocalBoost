@@ -1,11 +1,12 @@
 import { MapPin } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { CtaButtons } from "../cta-buttons";
+import { HeroVideo } from "../hero-video";
 
 export function Hero() {
   const t = useTranslations("hero");
+  const locale = useLocale();
   const marquee = t.raw("marquee") as string[];
-  const log = t.raw("note.items") as string[];
 
   return (
     <section className="relative overflow-x-clip bg-surface">
@@ -29,37 +30,17 @@ export function Hero() {
           <p className="mt-5 pr-16 text-[14px] text-muted sm:pr-0">{t("micro")}</p>
         </div>
 
-        {/* A month's work as a shop receipt — people do the work, not software. */}
-        <div className="relative mx-auto w-full max-w-[420px] lg:mx-0 lg:justify-self-end">
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 translate-x-3 translate-y-5 -rotate-2 rounded-[36px] bg-wheat sm:translate-x-5 sm:translate-y-6 sm:-rotate-3"
+        {/* 30-second silent promo, one file per language. On short laptop screens the sign shrinks so
+            its controls stay on the first screen. */}
+        <div className="mx-auto mb-6 w-full max-w-[320px] lg:mr-5 lg:max-w-[clamp(280px,calc((100svh-310px)*0.5625),350px)] lg:justify-self-end">
+          <HeroVideo
+            src={`/videos/promo-${locale}.mp4`}
+            poster={`/videos/promo-${locale}.jpg`}
+            label={t("video.label")}
+            playLabel={t("video.play")}
+            pauseLabel={t("video.pause")}
+            seekLabel={t("video.seek")}
           />
-          <figure className="relative rotate-1 sm:rotate-2">
-            <div className="receipt-edge bg-surface px-7 pt-7 pb-12 text-ink shadow-[0_30px_50px_-28px_rgb(28_26_23/0.45)] ring-1 ring-line">
-              <p className="mb-5 inline-flex rounded-full bg-wheat px-3 py-1 text-[13px] font-semibold text-ink-deep">
-                {t("note.example")}
-              </p>
-              <p className="text-[14px] text-muted">{t("note.label")}</p>
-              <p className="mt-0.5 text-[22px] leading-tight font-bold">{t("note.business")}</p>
-              <ul className="mt-5 border-t-2 border-dashed border-line-strong pt-2">
-                {log.map((item) => (
-                  <li key={item} className="flex items-start gap-3 py-2 text-[15px] leading-snug">
-                    <span
-                      aria-hidden="true"
-                      className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-leaf text-[11px] font-bold text-white"
-                    >
-                      ✓
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-              <figcaption className="mt-4 border-t-2 border-dashed border-line-strong pt-4 text-[17px] font-semibold text-leaf">
-                {t("note.sign")}
-              </figcaption>
-            </div>
-          </figure>
         </div>
       </div>
 
