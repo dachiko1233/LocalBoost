@@ -243,7 +243,13 @@
     "submit": "Check now",
     "whatsapp": "Message us on WhatsApp",
     "checkTitle": "Prefer to look first?",
-    "checkBody": "Run a free online check of your Google profile. It takes about 30 seconds."
+    "checkBody": "Run a free online check of your Google profile. It takes about 30 seconds.",
+    "video": {
+      "label": "Example on a phone: a café owner checks their business on RankingLocal, gets a score of 53 and asks Dachi for help on WhatsApp",
+      "note": "Illustrative example",
+      "play": "Play video",
+      "pause": "Pause video"
+    }
   },
   "footer": {
     "tagline": "Helping local businesses in Cyprus get found on Google Maps and recommended by AI.",
