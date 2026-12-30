@@ -25,8 +25,8 @@ export type LegalKind = "privacy" | "terms";
 
 /** ISO date of the last change in meaning, shown as "Last updated". */
 export const legalUpdated: Record<LegalKind, string> = {
-  privacy: "2026-12-12",
-  terms: "2026-12-12",
+  privacy: "2026-12-30",
+  terms: "2026-12-30",
 };
 
 export const legalLabels: Record<Locale, { updated: string; contents: string }> = {
@@ -46,7 +46,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) helps cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili, who is the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) helps cafés, restaurants, salons, clinics and shops around the world get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili, who is the data controller for the personal data described here. You can reach us at hello@rankinglocal.co.",
         ],
       },
       {
@@ -159,7 +159,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal (rankinglocal.co) βοηθά καφέ, εστιατόρια, κομμωτήρια, κλινικές και καταστήματα στην Κύπρο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ο οποίος είναι ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
+          "Το RankingLocal (rankinglocal.co) βοηθά καφέ, εστιατόρια, κομμωτήρια, κλινικές και καταστήματα σε όλο τον κόσμο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili), ο οποίος είναι ο υπεύθυνος επεξεργασίας για τα προσωπικά δεδομένα που περιγράφονται εδώ. Μπορείτε να επικοινωνήσετε μαζί μας στο hello@rankinglocal.co.",
         ],
       },
       {
@@ -272,7 +272,7 @@ const privacy: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal (rankinglocal.co) помогает кафе, ресторанам, салонам, клиникам и магазинам на Кипре быть заметными в Google Картах и в ответах ИИ-поиска. Сервис работает на Кипре; оператор — индивидуальный предприниматель Дачи Маисашвили (Dachi Maisashvili), он же контролёр персональных данных, описанных здесь. Связаться с нами можно по адресу hello@rankinglocal.co.",
+          "RankingLocal (rankinglocal.co) помогает кафе, ресторанам, салонам, клиникам и магазинам по всему миру быть заметными в Google Картах и в ответах ИИ-поиска. Сервис работает на Кипре; оператор — индивидуальный предприниматель Дачи Маисашвили (Dachi Maisashvili), он же контролёр персональных данных, описанных здесь. Связаться с нами можно по адресу hello@rankinglocal.co.",
         ],
       },
       {
@@ -390,7 +390,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Who we are",
         paragraphs: [
-          'RankingLocal ("we", "us") helps local businesses in Cyprus get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili. Contact: hello@rankinglocal.co.',
+          'RankingLocal ("we", "us") helps local businesses around the world get found on Google Maps and in AI search. The service is operated from Cyprus by a sole trader, Dachi Maisashvili. Contact: hello@rankinglocal.co.',
         ],
       },
       {
@@ -487,7 +487,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Ποιοι είμαστε",
         paragraphs: [
-          "Το RankingLocal («εμείς») βοηθά τοπικές επιχειρήσεις στην Κύπρο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili). Επικοινωνία: hello@rankinglocal.co.",
+          "Το RankingLocal («εμείς») βοηθά τοπικές επιχειρήσεις σε όλο τον κόσμο να εμφανίζονται στους Χάρτες Google και στην αναζήτηση με τεχνητή νοημοσύνη. Την υπηρεσία λειτουργεί από την Κύπρο ελεύθερος επαγγελματίας, ο Ντάτσι Μαϊσασβίλι (Dachi Maisashvili). Επικοινωνία: hello@rankinglocal.co.",
         ],
       },
       {
@@ -584,7 +584,7 @@ const terms: Record<Locale, LegalDoc> = {
       {
         heading: "Кто мы",
         paragraphs: [
-          "RankingLocal («мы») помогает местному бизнесу на Кипре быть заметным в Google Картах и в ответах ИИ-поиска. Оператор сервиса — индивидуальный предприниматель на Кипре Дачи Маисашвили (Dachi Maisashvili). Контакт: hello@rankinglocal.co.",
+          "RankingLocal («мы») помогает местному бизнесу по всему миру быть заметным в Google Картах и в ответах ИИ-поиска. Оператор сервиса — индивидуальный предприниматель на Кипре Дачи Маисашвили (Dachi Maisashvili). Контакт: hello@rankinglocal.co.",
         ],
       },
       {

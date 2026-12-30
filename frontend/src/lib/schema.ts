@@ -1,5 +1,4 @@
 // schema.org builders. Everything here comes from config or translations, never hard-coded copy.
-import { cities } from "@/content/landing";
 import type { Locale } from "@/i18n/routing";
 import { currency, plans } from "./pricing";
 import { absoluteUrl, localePath } from "./seo";
@@ -8,6 +7,8 @@ import { site } from "./site";
 export const businessId = absoluteUrl("/#business");
 // One Person node for the founder, shared by the business schema and every Article author.
 export const founderId = absoluteUrl("/#founder");
+
+const worldwide = { "@type": "Place", name: "Worldwide" };
 
 type PlanText = { name: string; description: string };
 
@@ -36,11 +37,7 @@ export function professionalService(opts: {
       : {}),
     availableLanguage: ["en", "el", "ru"],
     founder: { "@type": "Person", "@id": founderId, name: opts.founder },
-    areaServed: cities.map((c) => ({
-      "@type": "City",
-      name: c.name.en,
-      containedInPlace: { "@type": "Country", name: "Cyprus" },
-    })),
+    areaServed: worldwide,
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Plans",
@@ -141,7 +138,7 @@ export function service(opts: {
   path: string;
   name: string;
   description: string;
-  /** English city names; defaults to every city served. */
+  /** English names of Cypriot cities; defaults to worldwide. */
   areaServed?: string[];
 }) {
   return {
@@ -158,10 +155,11 @@ export function service(opts: {
       name: site.name,
       url: absoluteUrl("/"),
     },
-    areaServed: (opts.areaServed ?? cities.map((c) => c.name.en)).map((name) => ({
-      "@type": "City",
-      name,
-      containedInPlace: { "@type": "Country", name: "Cyprus" },
-    })),
+    areaServed:
+      opts.areaServed?.map((name) => ({
+        "@type": "City",
+        name,
+        containedInPlace: { "@type": "Country", name: "Cyprus" },
+      })) ?? worldwide,
   };
 }

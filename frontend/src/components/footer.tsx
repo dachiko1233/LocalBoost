@@ -1,5 +1,5 @@
 import { useLocale, useTranslations } from "next-intl";
-import { cities, industries } from "@/content/landing";
+import { industries } from "@/content/landing";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { site } from "@/lib/site";
@@ -13,10 +13,6 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   const columns = [
-    {
-      title: tn("cities"),
-      links: cities.map((c) => ({ href: `/cities/${c.slug}`, label: c.name[locale] })),
-    },
     {
       title: tn("industries"),
       links: industries.map((i) => ({ href: `/industries/${i.slug}`, label: i.name[locale] })),
@@ -34,7 +30,7 @@ export function Footer() {
 
   return (
     <footer className="bg-forest py-14 text-white/80">
-      <div className="container-page grid gap-10 md:grid-cols-[1.2fr_repeat(3,1fr)]">
+      <div className="container-page grid gap-10 md:grid-cols-[2fr_1fr_1fr]">
         <div className="max-w-[360px]">
           <Logo inverted />
           <p className="mt-3 text-[15px]">{t("tagline")}</p>

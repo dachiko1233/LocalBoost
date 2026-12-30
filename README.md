@@ -1,6 +1,6 @@
 # RankingLocal
 
-Marketing website + free Google visibility audit for local businesses in Cyprus.
+Marketing website + free Google visibility audit for local businesses in any country.
 See `PROJECT_BRIEF.md` for the full spec and `VERSIONS.md` for pinned versions.
 
 > Status: **Phase 0 (scaffold)**. Full README (Google Places key, Resend setup, env reference) comes in Phase 5.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RankingLocal — Get found on Google Maps and in AI search",
-    "description": "We help cafés, restaurants, salons, clinics and shops in Cyprus get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
+    "description": "We help cafés, restaurants, salons, clinics and shops anywhere in the world get found on Google Maps, earn genuine reviews and get recommended by AI assistants."
   },
   "common": {
     "skipToContent": "Skip to content",
@@ -21,20 +21,20 @@
     "about": "About"
   },
   "hero": {
-    "badge": "For cafés, restaurants, salons, clinics and shops across Cyprus",
+    "badge": "For cafés, restaurants, salons, clinics and shops, in any country",
     "title": "Found on Google Maps. <accent>Recommended by AI.</accent>",
     "subtitle": "We look after your Google Maps listing and make sure ChatGPT, Gemini and Google's AI know your business and recommend it. Every month, done for you. You run your business. We do the rest.",
     "ctaPrimary": "Message us on WhatsApp",
-    "micro": "We reply the same day, in English, Greek or Russian.",
+    "micro": "We reply the same day, wherever your business is.",
     "marquee": [
       "Cafés",
-      "Limassol",
+      "Dentists",
       "Restaurants",
-      "Nicosia",
+      "Barbershops",
       "Salons",
-      "Larnaca",
+      "Hotels",
       "Clinics",
-      "Paphos",
+      "Gyms",
       "Shops"
     ],
     "ctaSecondary": "Free online check",
@@ -46,7 +46,7 @@
     }
   },
   "problem": {
-    "title": "A tourist searches Google Maps for “best local food”, or asks ChatGPT. Who comes up — you, or the place next door?",
+    "title": "Someone nearby searches Google Maps for “best local food”, or asks ChatGPT. Who comes up — you, or the place next door?",
     "body": "More and more people decide where to go from what Google Maps and AI assistants tell them. If your details are incomplete, out of date or missing online, they choose someone else without ever knowing you exist.",
     "points": {
       "hours": "No opening hours, or a wrong phone number",
@@ -189,7 +189,7 @@
     "eyebrow": "About",
     "title": "Hi, I'm Dachi",
     "bio": "",
-    "languages": "You talk to one person, not a call centre — in English, Greek or Russian.",
+    "languages": "You talk to one person, not a call centre. I work online with businesses in any country.",
     "photoAlt": "Dachi Maisashvili",
     "why": {
       "title": "Why work with me",
@@ -204,6 +204,10 @@
     "eyebrow": "FAQ",
     "title": "Questions owners ask us",
     "items": [
+      {
+        "q": "Do you work with businesses in my country?",
+        "a": "Yes. If your business is on Google Maps, we can help, whatever the country. Everything happens online: you add us as a manager on your profile and we talk by message or video call. You can write to us in English, Greek or Russian. Prices are in euros."
+      },
       {
         "q": "How quickly will I see results?",
         "a": "Profile fixes go live within days. More reviews and better positions on Maps usually build over the first 1–3 months. We show you the progress in your monthly report."
@@ -231,8 +235,8 @@
     "subtitle": "Send us a message and we'll reply the same day. A first look at your profile is always free.",
     "businessLabel": "Business name",
     "businessPlaceholder": "e.g. Café Aurora",
-    "cityLabel": "City",
-    "cityPlaceholder": "e.g. Limassol",
+    "cityLabel": "City and country",
+    "cityPlaceholder": "e.g. Manchester, UK",
     "submit": "Check now",
     "whatsapp": "Message us on WhatsApp",
     "checkTitle": "Prefer to look first?",
@@ -245,7 +249,7 @@
     }
   },
   "footer": {
-    "tagline": "Helping local businesses in Cyprus get found on Google Maps and recommended by AI.",
+    "tagline": "Helping local businesses in any country get found on Google Maps and recommended by AI.",
     "privacy": "Privacy Policy",
     "terms": "Terms",
     "contact": "Contact",
@@ -259,7 +263,7 @@
     "pickTitle": "Which one is your business?",
     "pickHint": "Pick your business from the list below.",
     "pick": "This is mine",
-    "noResults": "We couldn't find a match. Check the spelling or add your town.",
+    "noResults": "We couldn't find a match. Check the spelling or add your city and country.",
     "searching": "Searching Google…",
     "steps": [
       "Finding your business on Google…",
@@ -312,7 +316,7 @@
     "colReviews": "Reviews",
     "colScore": "Score",
     "ctaTitle": "Want us to fix this for you?",
-    "ctaBody": "We handle your Google profile, reviews and AI visibility every month, in English, Greek or Russian.",
+    "ctaBody": "We handle your Google profile, reviews and AI visibility every month, wherever your business is.",
     "ctaPricing": "See prices",
     "checkAnother": "Check another business",
     "attribution": "Business data from Google Maps",
@@ -346,7 +350,7 @@
       },
       "progress": "{done} of {total}",
       "allDone": "Great, your photos cover everything customers look for.",
-      "missing": "Missing photos cost you customers. We can take and post new ones for you.",
+      "missing": "Missing photos cost you customers. Send us a few from your phone and we will choose and post the best ones.",
       "ask": "Ask us about new photos",
       "askMessage": "Hi! I checked {name} and my Google photos are missing: {list}. Can you help?"
     }
@@ -359,7 +363,7 @@
     "cityMetaDescription": "We get cafés, restaurants, salons, clinics and shops {in} found on Google Maps, with genuine reviews and AI recommendations. Plans from {price} a month.",
     "cityH1": "Get found on Google Maps {in}",
     "industryMetaTitle": "Google Maps & AI visibility {for}",
-    "industryMetaDescription": "Your Google Maps profile, genuine reviews and AI recommendations {for}, done for you. In English, Greek or Russian. Plans from {price} a month.",
+    "industryMetaDescription": "Your Google Maps profile, genuine reviews and AI recommendations {for}, done for you, in any country. Plans from {price} a month.",
     "industryH1": "More customers from Google Maps {for}",
     "citySearchesTitle": "What people search for {in}",
     "industrySearchesTitle": "What your customers search for",
@@ -368,7 +372,6 @@
     "checklistTitle": "What we set up on your profile",
     "servicesTitle": "What you get every month",
     "industriesTitle": "Businesses we work with",
-    "citiesTitle": "Cities we cover",
     "pricingLine": "Plans from {price} a month.",
     "seePricing": "See pricing",
     "breadcrumb": "Breadcrumb"
@@ -386,7 +389,6 @@
     "empty": "No articles in this language yet."
   },
   "footerNav": {
-    "cities": "Cities",
     "industries": "Who we help",
     "blog": "Blog",
     "company": "Company"

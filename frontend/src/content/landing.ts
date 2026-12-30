@@ -27,6 +27,8 @@ export type Industry = {
   searches: L<string[]>;
 };
 
+// The service is worldwide. These older pages stay online for the search traffic they get, but the
+// site no longer links to them from the footer or the industry pages.
 export const cities: readonly City[] = [
   {
     slug: "limassol",
@@ -166,13 +168,13 @@ export const industries: readonly Industry[] = [
       ],
     },
     searches: {
-      en: ["restaurant near me open now", "best meze near me", "where to eat tonight with kids"],
+      en: ["restaurant near me open now", "best pizza near me", "where to eat tonight with kids"],
       el: [
         "εστιατόριο κοντά μου ανοιχτό τώρα",
         "καλύτερος μεζές κοντά μου",
         "πού να φάμε απόψε με παιδιά",
       ],
-      ru: ["ресторан рядом открыт сейчас", "лучшее мезе рядом", "где поужинать с детьми"],
+      ru: ["ресторан рядом открыт сейчас", "лучшая пицца рядом", "где поужинать с детьми"],
     },
   },
   {

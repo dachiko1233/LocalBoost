@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { JsonLd } from "@/components/json-ld";
 import { LandingPage } from "@/components/landing/landing-page";
-import { cities, getIndustry, industries } from "@/content/landing";
+import { getIndustry, industries } from "@/content/landing";
 import { routing, type Locale } from "@/i18n/routing";
 import { fromPrice } from "@/lib/pricing";
 import { service } from "@/lib/schema";
@@ -64,11 +64,13 @@ export default async function IndustryPage({ params }: Props) {
         searches={industry.searches[l]}
         list={{ title: t("checklistTitle"), items: industry.checklist[l], icon: "check" }}
         links={{
-          title: t("citiesTitle"),
-          items: cities.map((c) => ({
-            href: localePath(locale, `/cities/${c.slug}`),
-            label: c.name[l],
-          })),
+          title: t("industriesTitle"),
+          items: industries
+            .filter((i) => i.slug !== slug)
+            .map((i) => ({
+              href: localePath(locale, `/industries/${i.slug}`),
+              label: i.name[l],
+            })),
         }}
       />
     </>

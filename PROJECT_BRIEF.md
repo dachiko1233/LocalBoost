@@ -8,7 +8,7 @@
 
 ## 1. What we are building
 
-A web platform for a small digital-marketing service that helps **local businesses in Cyprus** (cafés, restaurants, barbershops, salons, clinics, shops) get found online through:
+A web platform for a small digital-marketing service that helps **local businesses in any country** (originally Cyprus only) (cafés, restaurants, barbershops, salons, clinics, shops) get found online through:
 
 1. **Google Maps / Google Business Profile**: complete profile, photos, weekly posts (Updates), Q&A, services and prices, booking button
 2. **Google reviews**: more genuine reviews, a reply to every review
